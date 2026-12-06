@@ -680,3 +680,5 @@
 .comp-links a { color: var(--primary-700); font-weight: 600; }
 .comp-first-cta { margin: 0; font-weight: 700; color: var(--comp-ink); }
 .comp-teams a { color: var(--primary-700); }
+.comp-lesson { color: var(--comp-ink) !important; }
+.comp-source { font-size: 0.85rem; font-style: italic; }
