@@ -402,6 +402,15 @@
 .comp-process-intro { margin: 0 0 1.25rem; color: var(--comp-muted); line-height: 1.55; }
 .comp-timeline-sub { margin: 0 0 0.5rem; font-size: 0.95rem; font-weight: 700; color: var(--comp-ink); }
 .comp-timeline-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+/* Compact evaluation stages (~25% smaller) */
+#evaluation .comp-eval-grid { grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: 1rem; }
+#evaluation .comp-eval-stages { gap: 0.6rem; }
+#evaluation .comp-process-item { padding: 0.8rem 0.9rem; gap: 0.65rem; }
+#evaluation .comp-process-item strong { font-size: 0.95rem; margin-bottom: 0.1rem; }
+#evaluation .comp-process-item p { font-size: 0.85rem; line-height: 1.4; }
+#evaluation .comp-process-item p + p { margin-top: 0.35rem; }
+#evaluation .comp-process-item .comp-card-ico { transform: scale(0.85); transform-origin: top left; }
+#evaluation .comp-process-intro { margin-bottom: 0.9rem; }
 .comp-criteria {
   padding: 1.25rem 1.3rem;
   border: 1px solid var(--comp-line);
@@ -670,3 +679,4 @@
 .comp-teams li { font-weight: 700; }
 .comp-links a { color: var(--primary-700); font-weight: 600; }
 .comp-first-cta { margin: 0; font-weight: 700; color: var(--comp-ink); }
+.comp-teams a { color: var(--primary-700); }
