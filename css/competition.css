@@ -397,6 +397,11 @@
   font-size: 0.95rem;
   line-height: 1.5;
 }
+.comp-process-item p + p { margin-top: 0.5rem; }
+.comp-process-item .comp-note { color: var(--comp-ink); }
+.comp-process-intro { margin: 0 0 1.25rem; color: var(--comp-muted); line-height: 1.55; }
+.comp-timeline-sub { margin: 0 0 0.5rem; font-size: 0.95rem; font-weight: 700; color: var(--comp-ink); }
+.comp-timeline-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .comp-criteria {
   padding: 1.25rem 1.3rem;
   border: 1px solid var(--comp-line);
@@ -621,7 +626,8 @@
     flex: 1 1 calc(33.333% - 0.75rem);
     max-width: calc(33.333% - 0.75rem);
   }
-  .comp-h-timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .comp-h-timeline,
+  .comp-timeline-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .comp-h-timeline::before { display: none; }
   .comp-h-timeline-dot { display: none; }
   .comp-h-timeline li { padding-top: 0; }
@@ -635,7 +641,32 @@
   .comp-resources,
   .comp-prizes,
   .comp-h-timeline,
+  .comp-timeline-5,
   .comp-flow { grid-template-columns: 1fr; }
   .comp-req-banner { flex-direction: column; }
   .comp-hero { padding-top: 2rem; }
 }
+
+.comp-mistakes { display: grid; gap: 0.7rem; }
+.comp-mistake { border: 1px solid var(--comp-line); border-radius: 12px; background: #fff; }
+.comp-mistake summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: 1rem 1.2rem; cursor: pointer; list-style: none;
+  font-weight: 700; color: var(--comp-ink); font-size: 1.02rem;
+}
+.comp-mistake summary::-webkit-details-marker { display: none; }
+.comp-mistake summary::after {
+  content: "+"; flex: none; width: 1.8rem; height: 1.8rem; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: 1.3rem; line-height: 1; color: var(--primary-700); background: var(--comp-tint);
+}
+.comp-mistake[open] summary::after { content: "\2212"; }
+.comp-mistake summary:hover { color: var(--primary-700); }
+.comp-mistake summary:focus-visible { outline: 2px solid var(--primary-700); outline-offset: 2px; border-radius: 12px; }
+.comp-mistake-body { padding: 0 1.2rem 1.1rem; }
+.comp-mistake-body p { margin: 0 0 0.6rem; color: var(--comp-muted); line-height: 1.55; }
+.comp-mistake-body p:last-child { margin-bottom: 0; }
+.comp-teams, .comp-links { margin: 0 0 1.25rem; padding-left: 1.3rem; line-height: 1.7; }
+.comp-teams li { font-weight: 700; }
+.comp-links a { color: var(--primary-700); font-weight: 600; }
+.comp-first-cta { margin: 0; font-weight: 700; color: var(--comp-ink); }
