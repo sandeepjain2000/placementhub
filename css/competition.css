@@ -274,6 +274,50 @@
   font-size: 0.92rem;
   line-height: 1.45;
 }
+/* Desktop: dates alternate below / above the line, still in left-to-right order */
+@media (min-width: 981px) {
+  .comp-h-timeline { margin-top: 1.25rem; align-items: stretch; }
+  .comp-h-timeline::before { top: 50%; transform: translateY(-50%); }
+  .comp-h-timeline li {
+    padding-top: 0;
+    display: grid;
+    grid-template-rows: 1fr 2.25rem 1fr;
+  }
+  .comp-h-timeline-dot {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    grid-row: 2;
+    align-self: center;
+    justify-self: center;
+  }
+  .comp-h-timeline-card {
+    position: relative;
+    height: auto;
+    grid-row: 3;
+    align-self: start;
+  }
+  .comp-h-timeline li:nth-child(even) .comp-h-timeline-card {
+    grid-row: 1;
+    align-self: end;
+  }
+  /* Short stem joining each card to its dot */
+  .comp-h-timeline-card::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: -0.7rem;
+    width: 2px;
+    height: 0.7rem;
+    transform: translateX(-50%);
+    background: var(--primary-200);
+  }
+  .comp-h-timeline li:nth-child(even) .comp-h-timeline-card::before {
+    top: auto;
+    bottom: -0.7rem;
+  }
+}
 
 .comp-req-banner {
   display: flex;
