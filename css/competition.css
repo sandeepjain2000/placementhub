@@ -2,11 +2,17 @@
 .comp-page {
   --comp-navy: #1e293b;
   --comp-ink: #0f172a;
-  --comp-muted: #64748b;
-  --comp-line: #e2e8f0;
-  --comp-soft: #f1f5f9;
+  /* Readability pass: muted copy darkened from #64748b (4.3:1 on tints) to slate-600 (≥6.5:1) */
+  --comp-muted: #475569;
+  --comp-body: #334155;
+  --comp-line: #d5dde8;
+  --comp-soft: #e9eef5;
   --comp-tint: #eef2ff;
+  --comp-measure: 70ch;
 }
+/* Jump links land below the sticky header instead of under it */
+.comp-page section[id] { scroll-margin-top: 8.5rem; }
+@media (max-width: 800px) { .comp-page section[id] { scroll-margin-top: 15rem; } }
 .comp-page .comp-ico {
   display: inline-flex;
   align-items: center;
@@ -36,26 +42,37 @@
   margin: 0 auto;
   padding: 0 var(--content-pad);
 }
-.comp-section { padding: 3.5rem 0; }
+.comp-section { padding: 4.5rem 0; }
 .comp-section--muted {
   background: var(--comp-soft);
-  border-top: 1px solid var(--comp-line);
-  border-bottom: 1px solid var(--comp-line);
+  border-top: 1px solid #cbd5e1;
+  border-bottom: 1px solid #cbd5e1;
 }
 .comp-title {
-  margin: 0 0 0.5rem;
-  font-size: clamp(1.45rem, 2.5vw, 1.85rem);
+  margin: 0 0 0.85rem;
+  font-size: clamp(1.6rem, 2.9vw, 2.15rem);
   font-weight: 800;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
+  line-height: 1.18;
   color: var(--comp-ink);
+  text-wrap: balance;
 }
 .comp-lead {
-  margin: 0 0 1.75rem;
-  max-width: 40rem;
+  margin: 0 0 2rem;
+  max-width: var(--comp-measure);
   color: var(--comp-muted);
-  font-size: 1.02rem;
+  font-size: 1.05rem;
   line-height: 1.65;
 }
+/* In-text links are underlined, not identified by colour alone */
+.comp-page .comp-section p a,
+.comp-cert-note a,
+.comp-req-item a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.comp-page .comp-section p a:hover { text-decoration-thickness: 2px; }
 
 .comp-hero {
   background: linear-gradient(180deg, #f8fafc 0%, #fff 100%);
@@ -393,48 +410,58 @@
 }
 .comp-process-item p {
   margin: 0;
-  color: var(--comp-muted);
-  font-size: 0.95rem;
-  line-height: 1.5;
+  max-width: var(--comp-measure);
+  color: var(--comp-body);
+  font-size: 0.97rem;
+  line-height: 1.62;
 }
-.comp-process-item p + p { margin-top: 0.5rem; }
-.comp-process-item .comp-note { color: var(--comp-ink); }
-.comp-process-intro { margin: 0 0 1.25rem; color: var(--comp-muted); line-height: 1.55; }
+.comp-process-item p + p { margin-top: 0.7rem; }
+/* Key rule inside a stage: a tinted callout, not just one bold sentence */
+.comp-process-item .comp-note {
+  padding: 0.8rem 0.95rem;
+  border: 1px solid var(--primary-200);
+  border-radius: 0.75rem;
+  background: var(--comp-tint);
+  color: var(--comp-ink);
+}
+#evaluation .comp-process-item .comp-note strong { display: inline; font-size: inherit; line-height: inherit; margin: 0; }
+.comp-process-intro { margin: 0 0 1.4rem; max-width: var(--comp-measure); color: var(--comp-muted); font-size: 1.02rem; line-height: 1.65; }
 .comp-timeline-sub { margin: 0 0 0.5rem; font-size: 0.95rem; font-weight: 700; color: var(--comp-ink); }
 .comp-timeline-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-/* Compact evaluation stages (~25% smaller) */
-#evaluation .comp-eval-grid { grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: 1rem; }
-#evaluation .comp-eval-stages { gap: 0.6rem; }
-#evaluation .comp-process-item { padding: 0.8rem 0.9rem; gap: 0.65rem; }
-#evaluation .comp-process-item strong { font-size: 0.95rem; margin-bottom: 0.1rem; }
-#evaluation .comp-process-item p { font-size: 0.85rem; line-height: 1.4; }
-#evaluation .comp-process-item p + p { margin-top: 0.35rem; }
-#evaluation .comp-process-item .comp-card-ico { transform: scale(0.85); transform-origin: top left; }
-#evaluation .comp-process-intro { margin-bottom: 0.9rem; }
+/* Evaluation stages: full-size, readable text; stage titles carry the structure */
+#evaluation .comp-eval-grid { grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr); gap: 1.25rem; }
+#evaluation .comp-eval-stages { gap: 1rem; }
+#evaluation .comp-process-item { padding: 1.35rem 1.4rem; gap: 1rem; }
+#evaluation .comp-process-item strong { font-size: 1.1rem; line-height: 1.35; margin-bottom: 0.6rem; }
 .comp-criteria {
-  padding: 1.25rem 1.3rem;
-  border: 1px solid var(--comp-line);
+  padding: 1.35rem 1.4rem;
+  border: 1px solid var(--primary-200);
   border-radius: var(--radius-xl);
   background: var(--comp-tint);
 }
 .comp-criteria h3 {
-  margin: 0 0 0.75rem;
-  font-size: 0.95rem;
+  margin: 0 0 0.6rem;
+  font-size: 1.05rem;
   font-weight: 800;
   color: var(--comp-ink);
 }
+.comp-criteria .comp-process-intro { color: var(--comp-body); font-size: 0.95rem; margin-bottom: 0.6rem; }
 .comp-criteria ul {
   margin: 0;
   padding: 0;
   list-style: none;
   display: grid;
-  gap: 0.45rem;
+  gap: 0;
 }
 .comp-criteria li {
-  color: var(--comp-navy);
+  padding: 0.6rem 0;
+  border-top: 1px solid var(--primary-200);
+  color: var(--comp-ink);
   font-size: 0.95rem;
   font-weight: 400;
+  line-height: 1.45;
 }
+.comp-criteria li:first-child { border-top: 0; }
 
 .comp-prizes-layout {
   display: grid;
@@ -542,20 +569,20 @@
 }
 .comp-flow > li > p {
   margin: 0;
-  color: var(--comp-muted);
-  font-size: 0.9rem;
-  line-height: 1.5;
+  color: var(--comp-body);
+  font-size: 0.95rem;
+  line-height: 1.55;
 }
 .comp-flow a { color: var(--primary-700); font-weight: 600; }
 .comp-substeps {
-  margin: 0.55rem 0 0;
-  padding: 0 0 0 1.1rem;
+  margin: 0.65rem 0 0;
+  padding: 0 0 0 1.15rem;
   list-style: decimal;
-  color: var(--comp-muted);
-  font-size: 0.86rem;
-  line-height: 1.35;
+  color: var(--comp-body);
+  font-size: 0.92rem;
+  line-height: 1.45;
 }
-.comp-substeps li { padding: 0.08rem 0; margin: 0; }
+.comp-substeps li { padding: 0.15rem 0; margin: 0; }
 .comp-step-note {
   margin: 0.55rem 0 0;
   color: var(--comp-navy);
@@ -628,6 +655,7 @@
   .comp-h-timeline-dot { display: none; }
   .comp-h-timeline li { padding-top: 0; }
   .comp-eval-grid,
+  #evaluation .comp-eval-grid,
   .comp-prizes-layout { grid-template-columns: 1fr; }
   .comp-flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -640,15 +668,25 @@
   .comp-timeline-5,
   .comp-flow { grid-template-columns: 1fr; }
   .comp-req-banner { flex-direction: column; }
+  #evaluation .comp-process-item { flex-direction: column; gap: 0.7rem; padding: 1.15rem 1.1rem; }
   .comp-hero { padding-top: 2rem; }
 }
 
-.comp-mistakes { display: grid; gap: 0.7rem; }
-.comp-mistake { border: 1px solid var(--comp-line); border-radius: 12px; background: #fff; }
+.comp-mistakes { display: grid; gap: 0.75rem; }
+.comp-mistake {
+  border: 1px solid var(--comp-line);
+  border-radius: 12px;
+  background: #fff;
+  transition: border-color 0.15s ease-out, box-shadow 0.15s ease-out;
+}
+.comp-mistake[open] {
+  border-color: var(--primary-200);
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+}
 .comp-mistake summary {
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
-  padding: 1rem 1.2rem; cursor: pointer; list-style: none;
-  font-weight: 700; color: var(--comp-ink); font-size: 1.02rem;
+  padding: 1.05rem 1.25rem; cursor: pointer; list-style: none;
+  font-weight: 700; color: var(--comp-ink); font-size: 1.04rem; line-height: 1.4;
 }
 .comp-mistake summary::-webkit-details-marker { display: none; }
 .comp-mistake summary::after {
@@ -657,15 +695,50 @@
   font-size: 1.3rem; line-height: 1; color: var(--primary-700); background: var(--comp-tint);
 }
 .comp-mistake[open] summary::after { content: "\2212"; }
+.comp-mistake[open] summary { color: var(--primary-700); border-bottom: 1px solid var(--comp-line); }
 .comp-mistake summary:hover { color: var(--primary-700); }
 .comp-mistake summary:focus-visible { outline: 2px solid var(--primary-700); outline-offset: 2px; border-radius: 12px; }
-.comp-mistake-body { padding: 0 1.2rem 1.1rem; }
-.comp-mistake-body p { margin: 0 0 0.6rem; color: var(--comp-muted); line-height: 1.55; }
+.comp-mistake-body { padding: 1rem 1.25rem 1.2rem; }
+.comp-mistake-body p { margin: 0 0 0.75rem; max-width: var(--comp-measure); color: var(--comp-body); line-height: 1.65; }
+/* First paragraph states the point; the rest explains it */
+#mistakes .comp-mistake-body p:first-child { color: var(--comp-ink); font-weight: 500; }
 .comp-mistake-body p:last-child { margin-bottom: 0; }
-.comp-teams, .comp-links { margin: 0 0 1.25rem; padding-left: 1.3rem; line-height: 1.7; }
-.comp-teams li { font-weight: 700; }
+/* Team links as clear, separate targets */
+.comp-teams { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0 0 1.5rem; padding: 0; list-style: none; }
+.comp-teams a {
+  display: inline-flex; align-items: center;
+  padding: 0.5rem 1.1rem;
+  border: 1px solid var(--primary-200);
+  border-radius: 9999px;
+  background: #fff;
+  color: var(--primary-700);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.15s ease-out, border-color 0.15s ease-out;
+}
+.comp-teams a:hover { background: var(--primary-50); border-color: var(--primary-500); }
+.comp-teams a:focus-visible { outline: 2px solid var(--primary-500); outline-offset: 2px; }
+.comp-links { margin: 0 0 1.25rem; padding-left: 1.3rem; line-height: 1.7; }
 .comp-links a { color: var(--primary-700); font-weight: 600; }
-.comp-first-cta { margin: 0; font-weight: 700; color: var(--comp-ink); }
-.comp-teams a { color: var(--primary-700); }
-.comp-lesson { color: var(--comp-ink) !important; }
-.comp-source { font-size: 0.85rem; font-style: italic; }
+/* The invitation is the point of the First Round section: give it its own block */
+.comp-first-cta {
+  margin: 0.25rem 0 0;
+  max-width: var(--comp-measure);
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--primary-200);
+  border-radius: 0.85rem;
+  background: #fff;
+  font-weight: 700;
+  color: var(--comp-ink);
+}
+/* Story takeaway: a tinted callout so the lesson is visible after a long story */
+.comp-mistake-body p.comp-lesson {
+  margin-top: 1rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--primary-200);
+  border-radius: 0.75rem;
+  background: var(--comp-tint);
+  color: var(--comp-ink);
+  font-weight: 400;
+}
+.comp-mistake-body p.comp-source { color: var(--comp-muted); font-size: 0.86rem; font-style: italic; font-weight: 400; }
