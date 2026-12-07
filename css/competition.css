@@ -496,16 +496,20 @@
   list-style: none;
   display: grid;
   gap: 0;
+  border: 1px solid var(--primary-200);
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background: #fff;
 }
+/* Alternating row shades so each criterion reads as its own line */
 .comp-criteria li {
-  padding: 0.6rem 0;
-  border-top: 1px solid var(--primary-200);
+  padding: 0.65rem 0.9rem;
   color: var(--comp-ink);
   font-size: 0.95rem;
   font-weight: 400;
   line-height: 1.45;
 }
-.comp-criteria li:first-child { border-top: 0; }
+.comp-criteria li:nth-child(even) { background: #e0e7ff; }
 
 .comp-prizes-layout {
   display: grid;
