@@ -839,15 +839,26 @@
   height: 1.05em;
 }
 .comp-li-mark svg { width: 100%; height: 100%; display: block; }
-/* Theme icons on each Previous events team summary row */
+/* Theme icons on each Previous events team summary row — tinted chip so stroke SVGs read clearly */
 .comp-theme-mark {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex: 0 0 auto;
-  width: 1.05rem;
-  height: 1.05rem;
+  flex-shrink: 0;
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 0.45rem;
+  background: var(--comp-tint);
   color: var(--primary-700);
   line-height: 0;
+  overflow: visible;
 }
-.comp-theme-mark svg { width: 100%; height: 100%; display: block; }
+.comp-theme-mark svg {
+  width: 1.05rem;
+  height: 1.05rem;
+  display: block;
+  flex: 0 0 auto;
+  stroke: currentColor;
+  overflow: visible;
+}
