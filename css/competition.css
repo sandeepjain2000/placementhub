@@ -790,3 +790,15 @@
   font-weight: 400;
 }
 .comp-mistake-body p.comp-source { color: var(--comp-muted); font-size: 0.86rem; font-style: italic; font-weight: 400; }
+/* LinkedIn post links inside proposal accordion panels */
+.comp-post-link {
+  display: inline-flex;
+  align-items: center;
+  color: var(--primary-700);
+  font-weight: 600;
+  text-decoration: none;
+}
+.comp-post-link:hover { text-decoration: underline; }
+.comp-post-link:focus-visible { outline: 2px solid var(--primary-500); outline-offset: 2px; border-radius: 4px; }
+/* LinkedIn posts section: keep accordion body text regular weight (same as criteria) */
+#linkedin-posts .comp-mistake-body p { font-weight: 400; color: var(--comp-body); }
