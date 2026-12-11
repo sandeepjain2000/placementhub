@@ -751,7 +751,7 @@
 /* First paragraph states the point; the rest explains it */
 #mistakes .comp-mistake-body p:first-child { color: var(--comp-ink); font-weight: 500; }
 .comp-mistake-body p:last-child { margin-bottom: 0; }
-/* Small in-section jump to Previous events (not a hero badge/pill) */
+/* Small in-section jump to Previous events on LinkedIn (not a hero badge/pill) */
 .comp-jump-line { margin: 0 0 1.4rem; }
 .comp-jump {
   display: inline-flex;
@@ -812,3 +812,34 @@
 .comp-post-link:focus-visible { outline: 2px solid var(--primary-500); outline-offset: 2px; border-radius: 4px; }
 /* Previous events section: keep accordion body text regular weight (same as criteria) */
 #previous-events .comp-mistake-body p { font-weight: 400; color: var(--comp-body); }
+/* LinkedIn in-mark beside section title and team accordion labels */
+.comp-title--li {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+.comp-summary-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+.comp-li-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 1.15em;
+  height: 1.15em;
+  color: #0a66c2;
+  line-height: 0;
+}
+.comp-title--li .comp-li-mark {
+  width: 1.05em;
+  height: 1.05em;
+}
+.comp-li-mark svg { width: 100%; height: 100%; display: block; }
+#previous-events .comp-mistake summary .comp-li-mark {
+  width: 1.05rem;
+  height: 1.05rem;
+}
