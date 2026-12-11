@@ -812,7 +812,7 @@
 .comp-post-link:focus-visible { outline: 2px solid var(--primary-500); outline-offset: 2px; border-radius: 4px; }
 /* Previous events section: keep accordion body text regular weight (same as criteria) */
 #previous-events .comp-mistake-body p { font-weight: 400; color: var(--comp-body); }
-/* LinkedIn in-mark beside section title and team accordion labels */
+/* LinkedIn mark on Previous events section title only */
 .comp-title--li {
   display: flex;
   align-items: center;
@@ -839,7 +839,15 @@
   height: 1.05em;
 }
 .comp-li-mark svg { width: 100%; height: 100%; display: block; }
-#previous-events .comp-mistake summary .comp-li-mark {
+/* Theme icons on each Previous events team summary row */
+.comp-theme-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
   width: 1.05rem;
   height: 1.05rem;
+  color: var(--primary-700);
+  line-height: 0;
 }
+.comp-theme-mark svg { width: 100%; height: 100%; display: block; }
