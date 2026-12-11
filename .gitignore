@@ -1,3 +1,6 @@
+# Local Twitter download name — published copy is videos/bizathon-owner-lesson.mp4
+ssstwitter.com_*.mp4
+
 # Deck build tooling (keep generated PPTX)
 decks/build-docker-kimi.js
 decks/build-implementation-roadmap.js
