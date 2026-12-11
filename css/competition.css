@@ -751,21 +751,31 @@
 /* First paragraph states the point; the rest explains it */
 #mistakes .comp-mistake-body p:first-child { color: var(--comp-ink); font-weight: 500; }
 .comp-mistake-body p:last-child { margin-bottom: 0; }
-/* Team links as clear, separate targets */
-.comp-teams { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0 0 1.5rem; padding: 0; list-style: none; }
-.comp-teams a {
-  display: inline-flex; align-items: center;
-  padding: 0.5rem 1.1rem;
-  border: 1px solid var(--primary-200);
-  border-radius: 9999px;
-  background: #fff;
+/* Small in-section jump to Previous events (not a hero badge/pill) */
+.comp-jump-line { margin: 0 0 1.4rem; }
+.comp-jump {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  max-width: var(--comp-measure);
   color: var(--primary-700);
-  font-weight: 700;
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.5;
   text-decoration: none;
-  transition: background 0.15s ease-out, border-color 0.15s ease-out;
 }
-.comp-teams a:hover { background: var(--primary-50); border-color: var(--primary-500); }
-.comp-teams a:focus-visible { outline: 2px solid var(--primary-500); outline-offset: 2px; }
+.comp-jump:hover { text-decoration: underline; text-underline-offset: 3px; }
+.comp-jump:focus-visible { outline: 2px solid var(--primary-500); outline-offset: 2px; border-radius: 4px; }
+.comp-jump-ico {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1rem;
+  height: 1rem;
+  flex: 0 0 auto;
+  color: var(--primary-700);
+}
+.comp-jump-ico svg { width: 100%; height: 100%; display: block; }
 .comp-links { margin: 0 0 1.25rem; padding-left: 1.3rem; line-height: 1.7; }
 .comp-links a { color: var(--primary-700); font-weight: 600; }
 /* The invitation is the point of the First Round section: give it its own block */
