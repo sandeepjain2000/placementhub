@@ -761,6 +761,154 @@
   .comp-hero { padding-top: 2rem; }
 }
 
+/* Winners and participants — collapsed by default */
+.comp-results-panel {
+  border: 1px solid var(--comp-line);
+  border-radius: 12px;
+  background: #fff;
+}
+.comp-results-panel[open] {
+  border-color: var(--primary-200);
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+}
+.comp-results-panel > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.15rem 1.35rem;
+  cursor: pointer;
+  list-style: none;
+}
+.comp-results-panel > summary::-webkit-details-marker { display: none; }
+.comp-results-panel > summary::after {
+  content: "+";
+  flex: none;
+  width: 1.8rem;
+  height: 1.8rem;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  line-height: 1;
+  color: var(--primary-700);
+  background: var(--comp-tint);
+}
+.comp-results-panel[open] > summary::after { content: "\2212"; }
+.comp-results-panel[open] > summary { border-bottom: 1px solid var(--comp-line); }
+.comp-results-panel > summary:hover .comp-results-title { color: var(--primary-700); }
+.comp-results-panel > summary:focus-visible {
+  outline: 2px solid var(--primary-700);
+  outline-offset: 2px;
+  border-radius: 12px;
+}
+.comp-results-summary { display: flex; flex-direction: column; gap: 0.25rem; min-width: 0; }
+.comp-results-kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--primary-700);
+}
+.comp-results-title {
+  font-size: clamp(1.25rem, 2.4vw, 1.65rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--comp-ink);
+  line-height: 1.25;
+}
+.comp-results-body { padding: 1.25rem 1.35rem 1.5rem; }
+.comp-results-sub {
+  margin: 1.5rem 0 0.85rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--comp-ink);
+}
+.comp-results-body > .comp-results-sub:first-of-type { margin-top: 0.35rem; }
+.comp-winners-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+.comp-winner {
+  border: 1px solid var(--comp-line);
+  border-radius: 10px;
+  padding: 1rem 1.05rem;
+  background: #fff;
+}
+.comp-winner--gold { border-color: #fde68a; background: #fffbeb; }
+.comp-winner--silver { border-color: #cbd5e1; background: #f8fafc; }
+.comp-winner--bronze { border-color: #fdba74; background: #fff7ed; }
+.comp-winner-place {
+  margin: 0 0 0.45rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--comp-muted);
+}
+.comp-winner-team {
+  margin: 0 0 0.25rem;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--comp-ink);
+  letter-spacing: -0.02em;
+}
+.comp-winner-college {
+  margin: 0 0 0.75rem;
+  font-size: 0.9rem;
+  color: var(--comp-body);
+  line-height: 1.45;
+}
+.comp-winner-students {
+  margin: 0 0 0.75rem;
+  padding-left: 1.1rem;
+  color: var(--comp-ink);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+.comp-winner-result {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--comp-muted);
+  line-height: 1.45;
+}
+.comp-results-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--comp-line);
+  border-radius: 10px;
+  background: #fff;
+}
+.comp-results-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+.comp-results-table th,
+.comp-results-table td {
+  padding: 0.75rem 0.9rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--comp-line);
+  line-height: 1.45;
+}
+.comp-results-table th {
+  background: var(--comp-soft);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--comp-muted);
+  white-space: nowrap;
+}
+.comp-results-table tr:last-child td { border-bottom: 0; }
+.comp-results-table td:first-child { font-weight: 700; color: var(--comp-ink); }
+.comp-results-table td { color: var(--comp-body); }
+@media (max-width: 980px) {
+  .comp-winners-grid { grid-template-columns: 1fr; }
+}
+
 .comp-mistakes { display: grid; gap: 0.75rem; }
 .comp-mistake {
   border: 1px solid var(--comp-line);
