@@ -167,6 +167,50 @@
   display: block;
 }
 
+.gg-topics-intro {
+  margin: 0 0 1.25rem;
+  max-width: var(--gg-measure);
+  color: var(--gg-body);
+  line-height: 1.6;
+}
+.gg-topic-cat {
+  margin: 0 0 1.35rem;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid var(--gg-line);
+}
+.gg-topic-cat:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+.gg-topic-cat-title {
+  margin: 0 0 0.65rem;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--gg-ink);
+  line-height: 1.35;
+}
+.gg-topic-cat-title span {
+  color: var(--gg-muted);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.gg-topic-list {
+  margin: 0;
+  padding-left: 1.35rem;
+  color: var(--gg-body);
+  line-height: 1.55;
+  font-size: 0.95rem;
+}
+.gg-topic-list li {
+  margin: 0 0 0.4rem;
+  padding-left: 0.15rem;
+}
+.gg-topic-list li::marker {
+  color: var(--gg-accent);
+  font-weight: 600;
+}
+
 .gg-highlights {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
