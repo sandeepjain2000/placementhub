@@ -840,6 +840,14 @@
 .comp-winner--gold { border-color: #fde68a; background: #fffbeb; }
 .comp-winner--silver { border-color: #cbd5e1; background: #f8fafc; }
 .comp-winner--bronze { border-color: #fdba74; background: #fff7ed; }
+.comp-winner-head {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 0.6rem;
+}
+.comp-winner-head .comp-prize-icon { margin: 0; flex: none; }
+.comp-winner-head .comp-winner-place { margin: 0; }
 .comp-winner-place {
   margin: 0 0 0.45rem;
   font-size: 0.78rem;
