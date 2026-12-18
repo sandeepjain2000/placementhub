@@ -113,41 +113,58 @@
 .gg-hero-visual {
   border-radius: 1.25rem;
   overflow: hidden;
-  border: 1px solid rgba(15, 118, 110, 0.25);
-  box-shadow: 0 16px 36px rgba(4, 47, 46, 0.18);
-  background: linear-gradient(160deg, #042f2e 0%, #0f766e 52%, #14b8a6 100%);
-  min-height: 18rem;
+  border: 1px solid var(--gg-line);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1);
+  background: #0f172a;
+}
+.gg-hero-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: center;
+}
+
+.gg-section--tool {
+  padding: 2.25rem 0;
+  background: #fff;
+  border-bottom: 1px solid var(--gg-line);
+}
+.gg-tool-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem 2.5rem;
+}
+.gg-tool-copy {
+  flex: 1 1 18rem;
+  min-width: 0;
+}
+.gg-tool-copy .gg-title {
+  margin-bottom: 0.55rem;
+  font-size: clamp(1.25rem, 2.2vw, 1.55rem);
+}
+.gg-tool-logos {
   display: flex;
   align-items: center;
-  justify-content: center;
-  padding: 2.25rem 1.75rem;
+  gap: 1rem;
+  flex: none;
+  padding: 0.85rem 1.15rem;
+  border: 1px solid var(--gg-line);
+  border-radius: 12px;
+  background: var(--gg-soft);
 }
-.gg-hero-brand {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: 1.1rem;
-  width: min(100%, 18rem);
-}
-.gg-hero-blossom {
+.gg-tool-blossom {
+  width: 2.4rem;
+  height: 2.4rem;
   display: block;
-  width: min(100%, 9.5rem);
-  height: auto;
-  filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.22));
 }
-.gg-hero-wordmark {
+.gg-tool-wordmark {
+  width: 7.5rem;
+  height: auto;
   display: block;
-  width: min(100%, 11rem);
-  height: auto;
-  opacity: 0.95;
-}
-.gg-hero-brand-note {
-  margin: 0;
-  color: rgba(255, 255, 255, 0.82);
-  font-size: 0.9rem;
-  line-height: 1.45;
-  max-width: 16rem;
 }
 
 .gg-highlights {
@@ -339,6 +356,7 @@
 @media (max-width: 980px) {
   .gg-hero-inner { grid-template-columns: 1fr; gap: 1.75rem; }
   .gg-hero-visual { max-width: 36rem; }
+  .gg-tool-inner { align-items: flex-start; }
   .gg-highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 640px) {
