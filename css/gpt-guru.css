@@ -111,16 +111,43 @@
   gap: 0.75rem;
 }
 .gg-hero-visual {
-  border-radius: 1rem;
+  border-radius: 1.25rem;
   overflow: hidden;
-  border: 1px solid var(--gg-line);
-  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(15, 118, 110, 0.25);
+  box-shadow: 0 16px 36px rgba(4, 47, 46, 0.18);
+  background: linear-gradient(160deg, #042f2e 0%, #0f766e 52%, #14b8a6 100%);
+  min-height: 18rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.25rem 1.75rem;
 }
-.gg-hero-visual img {
+.gg-hero-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.1rem;
+  width: min(100%, 18rem);
+}
+.gg-hero-blossom {
   display: block;
-  width: 100%;
+  width: min(100%, 9.5rem);
   height: auto;
-  object-fit: cover;
+  filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.22));
+}
+.gg-hero-wordmark {
+  display: block;
+  width: min(100%, 11rem);
+  height: auto;
+  opacity: 0.95;
+}
+.gg-hero-brand-note {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.9rem;
+  line-height: 1.45;
+  max-width: 16rem;
 }
 
 .gg-highlights {
