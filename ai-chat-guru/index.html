@@ -1,947 +1,1359 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-  <meta http-equiv="Pragma" content="no-cache" />
-  <title>AI Chat Guru — AI-Powered Problem-Solving Challenge — PlacementHub</title>
-  <meta name="description" content="AI Chat Guru is PlacementHub’s free AI problem-solving challenge. Students use ChatGPT to tackle real-world problems, think critically and build solutions. First prize ₹10,000." />
-  <link rel="canonical" href="https://placementhub.online/ai-chat-guru/" />
-  <meta property="og:title" content="AI Chat Guru — AI-Powered Problem-Solving Challenge" />
-  <meta property="og:description" content="You use ChatGPT. But how well can you really use it? Free AI problem-solving challenge for college students — 180 real-world topics, individual participation." />
-  <meta property="og:url" content="https://placementhub.online/ai-chat-guru/" />
-  <meta property="og:type" content="website" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <script src="/js/refresh.js?v=20261219k"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/site.css?v=20261219j" />
-  <link rel="stylesheet" href="/css/gpt-guru.css?v=20261219x" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Chat Guru — AI-Powered Problem-Solving Challenge — PlacementHub</title>
+<meta name="description" content="AI Chat Guru is PlacementHub’s free AI problem-solving challenge. Students use ChatGPT to tackle real-world problems, think critically and build solutions. First prize ₹10,000.">
+<link rel="canonical" href="https://placementhub.online/ai-chat-guru/">
+<meta property="og:title" content="AI Chat Guru — AI-Powered Problem-Solving Challenge">
+<meta property="og:description" content="You use ChatGPT. But how well can you really use it? Free AI problem-solving challenge for college students — 180 real-world topics, individual participation.">
+<meta property="og:url" content="https://placementhub.online/ai-chat-guru/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<script src="/js/refresh.js?v=20261219k"></script>
+<meta name="theme-color" content="#4F46E5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --indigo:#4F46E5;
+  --indigo-light:#6366F1;
+  --indigo-deep:#312E81;
+  --indigo-tint:#EEF2FF;
+  --indigo-border:#C7D2FE;
+  --teal:#0f766e;
+  --teal-tint:#ecfdf8;
+  --teal-border:#99f6e4;
+  --ink:#111827;
+  --ink-2:#374151;
+  --muted:#475569;
+  --bg:#FFFFFF;
+  --bg-2:#F9FAFB;
+  --line:rgba(0,0,0,0.08);
+  --amber:#b45309;
+  --amber-tint:#fff7ed;
+  --header-h:72px;
+  --jump-h:56px;
+  --max:1200px;
+  --pad:24px;
+  --shadow-sm:0 1px 2px rgba(17,24,39,0.04),0 8px 24px -12px rgba(49,46,129,0.12);
+  --shadow-md:0 2px 4px rgba(17,24,39,0.04),0 24px 60px -24px rgba(49,46,129,0.28);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;line-height:1.6;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+button{font:inherit}
+h1,h2,h3,h4,p,ul,ol,blockquote,figure{margin:0}
+ul,ol{padding:0}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+:focus-visible{outline:3px solid var(--indigo);outline-offset:3px;border-radius:6px}
+.skip-link{position:fixed;top:10px;left:10px;z-index:100;padding:10px 16px;border-radius:10px;background:var(--indigo);color:#fff;font-weight:600;text-decoration:none;transform:translateY(-200%);transition:transform .15s ease}
+.skip-link:focus{transform:translateY(0)}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;height:var(--header-h);background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{max-width:var(--max);height:100%;margin:0 auto;padding:0 var(--pad);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;flex-shrink:0}
+.brand img{height:46px;width:auto}
+.site-nav{display:flex;align-items:center;gap:2px}
+.site-nav a{padding:8px 10px;border-radius:8px;font-size:14px;font-weight:600;color:var(--ink-2);text-decoration:none;white-space:nowrap;transition:background .15s,color .15s}
+.site-nav a:hover{background:var(--bg-2);color:var(--ink)}
+.site-nav a[aria-current="page"]{background:var(--indigo-tint);color:var(--indigo-deep)}
+.menu-btn{display:none;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font-size:14px;font-weight:600;cursor:pointer}
+.menu-icon{display:inline-flex;flex-direction:column;gap:4px;width:18px}
+.menu-icon span{display:block;height:2px;border-radius:2px;background:currentColor;transition:transform .2s,opacity .2s}
+.menu-btn[aria-expanded="true"] .menu-icon span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] .menu-icon span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] .menu-icon span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{padding:72px 0 80px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,0.92fr);gap:56px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:var(--teal-tint);border:1px solid var(--teal-border);color:var(--teal);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.kicker::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--teal)}
+.name-lockup{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:22px}
+.name{font-size:1.375rem;font-weight:800;letter-spacing:-0.02em;color:var(--indigo-deep)}
+.name-sep{width:1px;height:18px;background:var(--indigo-border)}
+.subname{font-size:0.9375rem;font-weight:600;color:var(--muted)}
+.hero h1{margin-top:14px;font-size:clamp(2.6rem,5.6vw,4.6rem);font-weight:800;letter-spacing:-0.045em;line-height:0.98;color:var(--ink);text-wrap:balance}
+.hero h1 .hl{color:var(--indigo);white-space:nowrap}
+.caret{display:inline-block;width:0.1em;height:0.82em;margin-left:0.08em;background:var(--teal);border-radius:2px;vertical-align:-0.04em;animation:blink 1.2s steps(2,start) infinite}
+@keyframes blink{to{visibility:hidden}}
+.hook{margin-top:22px;font-size:clamp(1.125rem,1.8vw,1.3125rem);font-weight:600;line-height:1.4;color:var(--ink);letter-spacing:-0.01em}
+.hero .lead{margin-top:12px;max-width:54ch;font-size:1.0625rem;line-height:1.65;color:var(--muted)}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:12px;border:1px solid transparent;font-size:1rem;font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s,border-color .15s}
+.btn-primary{background:linear-gradient(135deg,#4F46E5,#6366F1);color:#fff;box-shadow:0 10px 24px -12px rgba(79,70,229,.7)}
+.btn-primary:hover{box-shadow:0 14px 28px -12px rgba(79,70,229,.8);transform:translateY(-1px)}
+.btn-ghost{background:#fff;border-color:var(--indigo-border);color:var(--indigo-deep)}
+.btn-ghost:hover{background:var(--indigo-tint)}
+.btn svg{width:18px;height:18px;flex-shrink:0}
+.link-arrow{display:inline-flex;align-items:center;gap:6px;font-size:1rem;font-weight:600;color:var(--indigo);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px}
+.link-arrow:hover{border-bottom-color:var(--indigo)}
+.link-arrow span{transition:transform .15s}
+.link-arrow:hover span{transform:translateX(3px)}
+
+/* Specimen card */
+.specimen{position:relative;overflow:hidden;background:#fff;border:1px solid var(--indigo-border);border-radius:20px;box-shadow:var(--shadow-md);padding:26px 28px 20px}
+.specimen::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:linear-gradient(90deg,var(--indigo),var(--indigo-light))}
+.specimen-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:16px;border-bottom:1px dashed var(--indigo-border)}
+.specimen-label{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+.specimen-count{font-size:13px;font-weight:700;color:var(--indigo-deep);font-variant-numeric:tabular-nums}
+.specimen-body{position:relative;padding:26px 0 22px}
+.specimen-ghost{position:absolute;right:-6px;top:-18px;font-size:9.5rem;font-weight:800;line-height:1;letter-spacing:-0.06em;color:var(--indigo-tint);pointer-events:none;user-select:none}
+.specimen-cat{position:relative;font-size:14px;font-weight:600;color:var(--indigo);letter-spacing:.01em}
+.specimen-q{position:relative;margin-top:12px;font-size:clamp(1.5rem,2.4vw,2rem);font-weight:700;letter-spacing:-0.025em;line-height:1.22;color:var(--ink);text-wrap:balance}
+.specimen-foot{display:flex;align-items:center;gap:8px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.specimen-dot{width:8px;height:8px;border-radius:50%;background:var(--teal);flex-shrink:0}
+
+/* Jump nav */
+.jump{position:sticky;top:var(--header-h);z-index:40;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.jump-inner{display:flex;align-items:center;gap:4px;padding-top:10px;padding-bottom:10px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+.jump-inner::-webkit-scrollbar{display:none}
+.jump a{flex-shrink:0;padding:8px 14px;border-radius:999px;font-size:14px;font-weight:600;color:var(--muted);text-decoration:none;white-space:nowrap;transition:background .15s,color .15s}
+.jump a:hover{background:var(--bg-2);color:var(--ink)}
+.jump a.is-active{background:var(--indigo-tint);color:var(--indigo-deep)}
+
+/* Facts */
+.facts{background:var(--indigo-tint);border-bottom:1px solid var(--indigo-border)}
+.facts-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fact{padding:26px 24px;border-left:1px solid var(--indigo-border)}
+.fact:first-child{border-left:0;padding-left:0}
+.fact strong{display:block;font-size:clamp(1.75rem,3vw,2.5rem);font-weight:800;letter-spacing:-0.035em;line-height:1.05;color:var(--indigo-deep);font-variant-numeric:tabular-nums}
+.fact span{display:block;margin-top:6px;font-size:13px;font-weight:600;color:var(--muted);line-height:1.4}
+
+/* Tool band */
+.tool{padding:26px 0;border-bottom:1px solid var(--line)}
+.tool-inner{display:grid;grid-template-columns:240px minmax(0,1fr);gap:24px;align-items:center}
+.tool-label{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+.tool-label::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--teal)}
+.tool p{font-size:1.0625rem;color:var(--ink-2);max-width:70ch}
+
+/* Sections */
+.section{padding:88px 0}
+.section--muted{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+section[id],#judging,.panel[id],.tile[id]{scroll-margin-top:calc(var(--header-h) + var(--jump-h) + 20px)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+.h2{font-size:clamp(1.75rem,3.2vw,2.5rem);font-weight:800;letter-spacing:-0.03em;line-height:1.12;color:var(--ink);text-wrap:balance}
+.lead{font-size:1.0625rem;line-height:1.65;color:var(--muted);max-width:60ch}
+.section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:40px}
+.section-head .lead{justify-self:end;max-width:52ch}
+
+/* Why */
+.why-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,0.95fr);gap:56px;align-items:start}
+.prose{margin-top:18px;font-size:1.0625rem;line-height:1.7;color:var(--ink-2);max-width:62ch}
+.pull{margin-top:32px;padding:0}
+.pull-mark{display:block;font-size:3.25rem;line-height:0.55;font-weight:800;color:var(--teal);margin-bottom:14px}
+.pull p{font-size:clamp(1.25rem,2vw,1.5rem);font-weight:700;line-height:1.35;letter-spacing:-0.02em;color:var(--indigo-deep);max-width:34ch;text-wrap:balance}
+.q-label{font-size:0.9375rem;font-weight:700;color:var(--ink);margin-bottom:14px}
+.q-grid{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.q-grid li{display:flex;gap:14px;align-items:flex-start;padding:20px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-sm)}
+.q-num{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--indigo-tint);color:var(--indigo-deep);font-size:13px;font-weight:800;flex-shrink:0}
+.q-grid p{font-size:1rem;font-weight:600;line-height:1.45;color:var(--ink)}
+
+/* Steps */
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;position:relative;padding-top:4px}
+.steps::before{content:"";position:absolute;top:24px;left:0;right:0;height:2px;background:var(--indigo-border)}
+.step{position:relative;padding-top:56px}
+.step-num{position:absolute;top:4px;left:0;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#fff;border:2px solid var(--indigo);color:var(--indigo-deep);font-size:13px;font-weight:800;font-variant-numeric:tabular-nums}
+.step h3{font-size:1.125rem;font-weight:700;letter-spacing:-0.015em;color:var(--ink);margin-bottom:6px}
+.step p{font-size:1rem;line-height:1.55;color:var(--muted)}
+.step a{color:var(--indigo);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.dates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:640px;margin-top:48px}
+.date-card{display:flex;flex-direction:column;gap:4px;padding:20px 24px;background:#fff;border:1px solid var(--indigo-border);border-radius:16px;box-shadow:var(--shadow-sm)}
+.date-label{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+.date-card strong{font-size:1.75rem;font-weight:800;letter-spacing:-0.025em;color:var(--ink);line-height:1.15}
+
+/* Prizes */
+.prizes-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
+.total-box{display:inline-flex;flex-direction:column;gap:6px;margin-top:32px;padding:28px 32px;background:var(--amber-tint);border-radius:20px}
+.total-label{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--amber)}
+.total-figure{font-size:clamp(3rem,6vw,4.5rem);font-weight:800;letter-spacing:-0.045em;line-height:1;color:var(--amber);font-variant-numeric:tabular-nums}
+.prize-list{padding-top:8px}
+.prize-row{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px;padding:20px 0;border-top:1px solid var(--line)}
+.prize-row:last-of-type{border-bottom:1px solid var(--line)}
+.prize-rank{font-size:1rem;font-weight:600;color:var(--ink-2)}
+.prize-amt{font-size:1.5rem;font-weight:800;letter-spacing:-0.02em;color:var(--amber);font-variant-numeric:tabular-nums;white-space:nowrap}
+.prize-list .btn{margin-top:28px}
+
+/* Problem bank */
+.bank-note{margin:-16px 0 24px;font-size:0.9375rem;color:var(--muted)}
+.bank{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.tile{background:#fff;border:1px solid var(--line);border-radius:16px;transition:border-color .15s,box-shadow .15s}
+.tile:hover{border-color:var(--indigo-border);box-shadow:var(--shadow-sm)}
+.tile[open]{grid-column:1 / -1;border-color:var(--indigo);box-shadow:var(--shadow-md)}
+.tile summary{display:flex;align-items:center;gap:14px;padding:16px 18px;cursor:pointer;list-style:none}
+.tile summary::-webkit-details-marker{display:none}
+.tile-letter{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--indigo-tint);color:var(--indigo-deep);font-size:1.125rem;font-weight:800;flex-shrink:0;transition:background .15s,color .15s}
+.tile[open] .tile-letter{background:var(--indigo);color:#fff}
+.tile-name{flex:1;font-size:1rem;font-weight:600;line-height:1.35;color:var(--ink)}
+.tile-chev{width:10px;height:10px;border-right:2px solid var(--indigo);border-bottom:2px solid var(--indigo);transform:rotate(45deg);transition:transform .2s;flex-shrink:0;margin-right:4px}
+.tile[open] .tile-chev{transform:rotate(-135deg)}
+.tile-body{border-top:1px solid var(--line);padding:18px 20px 22px}
+.tile-list{columns:2;column-gap:48px;padding-left:2.25rem}
+.tile-list li{break-inside:avoid;padding:6px 0 6px 4px;font-size:1rem;line-height:1.5;color:var(--ink-2)}
+.tile-list li::marker{color:var(--indigo);font-weight:700;font-variant-numeric:tabular-nums}
+
+/* Rules */
+.panels{display:grid;gap:16px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:20px;transition:border-color .15s,box-shadow .15s}
+.panel[open]{border-color:var(--indigo-border);box-shadow:var(--shadow-md)}
+.panel > summary{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:8px 20px;padding:24px 28px;cursor:pointer;list-style:none}
+.panel > summary::-webkit-details-marker{display:none}
+.panel-tag{grid-column:1;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-bottom:4px}
+.panel-title{grid-column:1;font-size:1.25rem;font-weight:700;letter-spacing:-0.02em;color:var(--ink);line-height:1.3}
+.panel-meta{grid-column:2;grid-row:1 / span 2;font-size:13px;font-weight:600;color:var(--muted);white-space:nowrap}
+.panel-chev{grid-column:3;grid-row:1 / span 2;width:11px;height:11px;border-right:2px solid var(--indigo);border-bottom:2px solid var(--indigo);transform:rotate(45deg);transition:transform .2s;margin-right:4px}
+.panel[open] .panel-chev{transform:rotate(-135deg)}
+.panel-body{border-top:1px solid var(--line);padding:24px 28px 32px}
+.panel-note{padding:12px 16px;border-radius:12px;background:var(--teal-tint);border:1px solid var(--teal-border);color:var(--teal);font-size:0.9375rem;font-weight:600;line-height:1.5}
+.rule-cols{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,0.92fr);gap:40px;margin-top:28px}
+.col-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.col-head h3{font-size:1.125rem;font-weight:800;letter-spacing:-0.015em;color:var(--ink)}
+.pill{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.pill--rules{background:var(--indigo-tint);color:var(--indigo-deep);border:1px solid var(--indigo-border)}
+.pill--guide{background:var(--teal-tint);color:var(--teal);border:1px solid var(--teal-border)}
+.pill--judge{background:var(--bg-2);color:var(--ink-2);border:1px solid var(--line)}
+.col-note{margin:6px 0 20px;font-size:0.9375rem;color:var(--muted)}
+.rule-block{margin-bottom:24px}
+.rule-block:last-child{margin-bottom:0}
+.rule-block h4{font-size:1rem;font-weight:700;color:var(--ink);margin-bottom:8px}
+.rule-block ul{padding-left:1.25rem;display:grid;gap:6px}
+.rule-block li{font-size:1rem;line-height:1.55;color:var(--ink-2)}
+.rule-col--rules li::marker{color:var(--indigo)}
+.rule-col--guide li::marker{color:var(--teal)}
+.rule-block a{color:var(--indigo);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.judging{margin-top:8px;padding:24px;background:var(--bg-2);border:1px solid var(--line);border-radius:16px}
+.judging-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,0.85fr);gap:32px}
+.weights{list-style:none;padding:0;display:grid;gap:14px}
+.weights li{display:grid;gap:8px;font-size:1rem;font-weight:600;color:var(--ink);line-height:1.45}
+.wbar{display:block;height:6px;border-radius:999px;background:var(--indigo-tint);overflow:hidden}
+.wbar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--indigo),var(--indigo-light))}
+
+/* FAQ */
+.faq-grid{display:grid;grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr);gap:56px;align-items:start}
+.faq-head{position:sticky;top:calc(var(--header-h) + var(--jump-h) + 32px)}
+.faq-head .lead{margin-top:14px}
+.faq-head a{color:var(--indigo);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.faq-list{display:grid;gap:10px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;transition:border-color .15s,box-shadow .15s}
+.faq-item[open]{border-color:var(--indigo-border);box-shadow:var(--shadow-sm)}
+.faq-item summary{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:18px 20px;cursor:pointer;list-style:none;font-size:1.0625rem;font-weight:600;line-height:1.4;color:var(--ink)}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-icon{position:relative;width:18px;height:18px;flex-shrink:0;margin-top:3px}
+.faq-icon::before,.faq-icon::after{content:"";position:absolute;background:var(--indigo);border-radius:2px;transition:transform .2s,opacity .2s}
+.faq-icon::before{left:0;top:8px;width:18px;height:2px}
+.faq-icon::after{left:8px;top:0;width:2px;height:18px}
+.faq-item[open] .faq-icon::after{transform:rotate(90deg);opacity:0}
+.faq-item p{padding:0 20px 20px;font-size:1rem;line-height:1.65;color:var(--ink-2);max-width:68ch}
+.faq-item p a{color:var(--indigo);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+
+/* Contact */
+.contact{padding:88px 0}
+.contact-card{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr);gap:40px;align-items:center;padding:48px;background:var(--indigo-tint);border:1px solid var(--indigo-border);border-radius:24px}
+.contact-card h2{font-size:clamp(1.75rem,3.2vw,2.5rem);font-weight:800;letter-spacing:-0.03em;line-height:1.12;color:var(--indigo-deep);text-wrap:balance}
+.contact-card p{margin-top:14px;font-size:1.0625rem;line-height:1.65;color:var(--ink-2);max-width:52ch}
+.contact-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
+
+/* Footer */
+.site-footer{border-top:1px solid var(--line);background:#fff}
+.footer-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,0.7fr) minmax(0,1fr);gap:48px;padding-top:64px;padding-bottom:40px}
+.footer-org{font-size:1.125rem;font-weight:800;letter-spacing:-0.02em;color:var(--ink)}
+.footer-op{margin-top:8px;font-size:0.9375rem;line-height:1.6;color:var(--muted);max-width:42ch}
+.footer-address{margin-top:12px;font-style:normal;font-size:0.9375rem;line-height:1.6;color:var(--muted)}
+.footer-h{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin-bottom:12px}
+.footer-h--second{margin-top:24px}
+.footer-grid ul{list-style:none;display:grid;gap:8px}
+.footer-grid li a{font-size:0.9375rem;color:var(--ink-2);text-decoration:none}
+.footer-grid li a:hover{color:var(--indigo);text-decoration:underline;text-underline-offset:2px}
+.footer-bottom{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;padding-top:24px;padding-bottom:40px;border-top:1px solid var(--line)}
+.footer-notice{font-size:0.875rem;line-height:1.6;color:var(--muted);max-width:72ch}
+.footer-copy{font-size:0.875rem;color:var(--muted);white-space:nowrap}
+
+/* Responsive */
+@media (max-width:1100px){
+  .hero-grid{gap:40px}
+}
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:40px}
+  .hero{padding:56px 0 64px}
+  .why-grid{grid-template-columns:minmax(0,1fr);gap:40px}
+  .prizes-grid{grid-template-columns:minmax(0,1fr);gap:40px}
+  .faq-grid{grid-template-columns:minmax(0,1fr);gap:32px}
+  .contact-card{grid-template-columns:minmax(0,1fr);gap:28px}
+  .contact-actions{justify-content:flex-start}
+  .section-head{grid-template-columns:minmax(0,1fr);gap:14px;align-items:start}
+  .section-head .lead{justify-self:start}
+  .bank{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-id{grid-column:1 / -1}
+}
+@media (max-width:960px){
+  .menu-btn{display:inline-flex}
+  .site-nav{position:absolute;top:var(--header-h);left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:2px;padding:12px var(--pad) 16px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 24px 40px -24px rgba(17,24,39,.25)}
+  .site-nav.is-open{display:flex}
+  .site-nav a{padding:12px 14px;font-size:16px}
+}
+@media (max-width:900px){
+  .rule-cols{grid-template-columns:minmax(0,1fr);gap:32px}
+  .faq-head{position:static}
+}
+@media (max-width:860px){
+  .steps{grid-template-columns:minmax(0,1fr);gap:28px;padding-top:0}
+  .steps::before{top:0;bottom:0;left:20px;right:auto;width:2px;height:auto}
+  .step{padding-top:0;padding-left:60px}
+  .step-num{top:0;left:0}
+}
+@media (max-width:760px){
+  .tile-list{columns:1}
+  .judging-grid{grid-template-columns:minmax(0,1fr);gap:24px}
+  .tool-inner{grid-template-columns:minmax(0,1fr);gap:8px}
+}
+@media (max-width:640px){
+  :root{--header-h:64px;--pad:20px}
+  .brand img{height:38px}
+  .section{padding:64px 0}
+  .contact{padding:64px 0}
+  .hero{padding:44px 0 52px}
+  .hero h1{font-size:clamp(2.4rem,11vw,3.2rem)}
+  .name-sep{display:none}
+  .name-lockup{gap:2px 12px}
+  .specimen{padding:22px 20px 18px}
+  .specimen-ghost{font-size:7rem;right:-2px;top:-10px}
+  .facts-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fact{padding:20px 16px}
+  .fact:nth-child(odd){border-left:0;padding-left:0}
+  .fact:nth-child(n+3){border-top:1px solid var(--indigo-border)}
+  .bank{grid-template-columns:minmax(0,1fr)}
+  .dates{grid-template-columns:minmax(0,1fr)}
+  .panel > summary{grid-template-columns:minmax(0,1fr) auto;padding:20px}
+  .panel-meta{display:none}
+  .panel-body{padding:20px 20px 24px}
+  .judging{padding:20px}
+  .contact-card{padding:28px 24px}
+  .footer-grid{grid-template-columns:minmax(0,1fr);gap:32px;padding-top:48px}
+  .footer-bottom{flex-direction:column;gap:12px}
+  .footer-copy{white-space:normal}
+  .q-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:420px){
+  .hero h1{font-size:2.35rem}
+  .total-box{padding:22px 24px}
+  .prize-amt{font-size:1.25rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:0.01ms !important;animation-iteration-count:1 !important;transition-duration:0.01ms !important}
+  .caret{animation:none}
+}
+</style>
 </head>
 <body>
-  <a class="skip-link" href="#content">Skip to content</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="/" aria-label="PlacementHub home">
-        <img class="brand-logo" src="/images/logo-gpt-guru.png" alt="PlacementHub" width="480" height="92" />
-      </a>
-      <div class="header-actions">
-        <nav class="nav-links" aria-label="Primary">
-          <a href="/platform/">Platform</a>
-          <a href="/about/">About</a>
-          <a href="/students/">Students</a>
-          <a href="/colleges/">Colleges</a>
-          <a href="/employers/">Employers</a>
-          <a href="/resources/">Resources</a>
-          <a href="/competition/">Bizathon</a>
-          <a href="/ai-chat-guru/" aria-current="page">AI Chat Guru</a>
-          <a href="/contact/">Contact</a>
-        </nav>
-      </div>
-    </div>
-  </header>
+<a class="skip-link" href="#content">Skip to content</a>
 
-  <main id="content" class="gg-page">
-    <section class="gg-hero">
-      <div class="gg-hero-inner">
-        <div class="gg-hero-copy">
-          <p class="gg-kicker">Free · Individual participation · AI challenge</p>
-          <h1 class="gg-hero-title">
-            <span class="gg-hero-name">AI Chat Guru</span>
-            <span class="gg-hero-sub">AI-Powered Problem-Solving Challenge</span>
-          </h1>
-          <p class="gg-hero-hook">You use ChatGPT. But how well can you really use it?</p>
-          <p class="gg-hero-lead">
-            AI Chat Guru is a free AI challenge where students pick a real-world problem, push ChatGPT hard, and ship a sharper solution through better questions — not shortcuts.
-          </p>
-          <div class="gg-hero-actions">
-            <a class="btn btn-primary" href="#rules">Challenge rules <span aria-hidden="true">↓</span></a>
-          </div>
-        </div>
-        <div class="gg-hero-visual-col">
-          <div class="gg-hero-visual">
-            <img
-              src="/images/gpt-guru-hero.jpg"
-              alt="Student using an AI chat on a laptop to research and solve a problem"
-              width="1536"
-              height="1024"
-              fetchpriority="high"
-            />
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <nav class="gg-jump" id="gg-jump" aria-label="On this page">
-      <div class="gg-jump-inner">
-        <a href="#why">Why</a>
-        <a href="#participate">How it works</a>
-        <a href="#prizes">Prizes</a>
-        <a href="#topics">Problems</a>
-        <a href="#rules">Rules</a>
-        <a href="#faq">FAQ</a>
-      </div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/" aria-label="PlacementHub home">
+      <img src="/images/logo-trimmed.png" alt="PlacementHub" width="820" height="210">
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
+      <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span>Menu</span>
+    </button>
+    <nav class="site-nav" id="site-menu" aria-label="Primary">
+      <a href="/platform/">Platform</a>
+      <a href="/about/">About</a>
+      <a href="/students/">Students</a>
+      <a href="/colleges/">Colleges</a>
+      <a href="/employers/">Employers</a>
+      <a href="/resources/">Resources</a>
+      <a href="/competition/">Bizathon</a>
+      <a href="/ai-chat-guru/" aria-current="page">AI Chat Guru</a>
+      <a href="/contact/">Contact</a>
     </nav>
+  </div>
+</header>
 
-    <section class="gg-section gg-section--tool" id="tool" aria-labelledby="tool-heading">
-      <div class="gg-wrap gg-tool-inner">
-        <div class="gg-tool-copy">
-          <h2 class="gg-title" id="tool-heading">Your tool: ChatGPT</h2>
-          <p class="gg-lead" style="margin-bottom: 0;">
-            In this challenge, ChatGPT is your primary tool — ask sharper questions, challenge weak answers, and iterate until the solution holds up.
-          </p>
+<main id="content">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">Free · Individual participation · AI challenge</p>
+        <p class="name-lockup">
+          <span class="name">AI Chat Guru</span>
+          <span class="name-sep" aria-hidden="true"></span>
+          <span class="subname">AI-Powered Problem-Solving Challenge</span>
+        </p>
+        <h1 id="hero-title">Think beyond <span class="hl">the prompt<span class="caret" aria-hidden="true"></span></span></h1>
+        <p class="hook">You use ChatGPT. But how well can you really use it?</p>
+        <p class="lead">AI Chat Guru is a free AI challenge where students pick a real-world problem, push ChatGPT hard, and ship a sharper solution through better questions — not shortcuts.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">Explore the 180 problems
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+          </a>
+          <a class="link-arrow" href="#rules">Read the challenge rules <span aria-hidden="true">→</span></a>
         </div>
       </div>
-    </section>
 
-    <section class="gg-section" id="why">
-      <div class="gg-wrap">
-        <h2 class="gg-title">Why this challenge</h2>
-        <div class="gg-prose">
-          <p>
-            Most students today are familiar with ChatGPT — but familiarity is not the same as proficiency.
-            AI Chat Guru turns that gap into a real test of skill: use AI as a professional problem-solving partner, not a copy-paste shortcut.
-          </p>
-          <p>Before you join, ask yourself:</p>
+      <aside class="specimen" aria-label="Sample challenge problem">
+        <div class="specimen-top">
+          <span class="specimen-label">Challenge prompt</span>
+          <span class="specimen-count"><span aria-hidden="true">54 / 180</span><span class="sr-only">Problem 54 of 180</span></span>
         </div>
-        <ul class="gg-questions">
-          <li>Can you tell a convincing but wrong answer from a correct one?</li>
-          <li>Can you challenge AI output and explore different angles on the problem?</li>
-          <li>Can you keep probing and iterate until the solution is stronger?</li>
-          <li>Can you run an open-ended discussion, think critically and land on your own conclusion?</li>
-        </ul>
-        <blockquote class="gg-pull">
+        <div class="specimen-body">
+          <span class="specimen-ghost" aria-hidden="true">D</span>
+          <p class="specimen-cat">Category D · Public healthcare and wellbeing</p>
+          <p class="specimen-q">How can hospital queues be managed more efficiently?</p>
+        </div>
+        <div class="specimen-foot">
+          <span class="specimen-dot" aria-hidden="true"></span>
+          <span>Pick one problem for the challenge.</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <nav class="jump" id="jump" aria-label="On this page">
+    <div class="wrap jump-inner">
+      <a href="#why">Why</a>
+      <a href="#participate">How it works</a>
+      <a href="#prizes">Prizes</a>
+      <a href="#topics">Problems</a>
+      <a href="#rules">Rules</a>
+      <a href="#faq">FAQ</a>
+    </div>
+  </nav>
+
+  <section class="facts" aria-label="Challenge facts">
+    <div class="wrap facts-grid">
+      <div class="fact"><strong>180</strong><span>Problems</span></div>
+      <div class="fact"><strong>15</strong><span>Categories</span></div>
+      <div class="fact"><strong>₹35,000</strong><span>Total prize pool</span></div>
+      <div class="fact"><strong>Solo</strong><span>Individual participation</span></div>
+    </div>
+  </section>
+
+  <section class="tool" aria-labelledby="tool-title">
+    <div class="wrap tool-inner">
+      <h2 class="tool-label" id="tool-title">Your tool: ChatGPT</h2>
+      <p>In this challenge, ChatGPT is your primary tool — ask sharper questions, challenge weak answers, and iterate until the solution holds up.</p>
+    </div>
+  </section>
+
+  <section class="section" id="why" aria-labelledby="why-title">
+    <div class="wrap why-grid">
+      <div class="why-copy">
+        <p class="eyebrow">Why</p>
+        <h2 class="h2" id="why-title">Why this challenge</h2>
+        <p class="prose">Most students today are familiar with ChatGPT — but familiarity is not the same as proficiency. AI Chat Guru turns that gap into a real test of skill: use AI as a professional problem-solving partner, not a copy-paste shortcut.</p>
+        <blockquote class="pull">
+          <span class="pull-mark" aria-hidden="true">“</span>
           <p>Using ChatGPT is easy. Solving a real problem with it — thinking, investigating and shipping a solid solution — is the skill this challenge builds.</p>
         </blockquote>
       </div>
-    </section>
-
-    <section class="gg-section gg-section--muted" id="highlights">
-      <div class="gg-wrap">
-        <h2 class="gg-title">Challenge highlights</h2>
-        <p class="gg-lead">Built for colleges and students who want an AI challenge that rewards critical thinking, research and real problem-solving.</p>
-        <div class="gg-highlights">
-          <article class="gg-hl">
-            <span class="gg-hl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><path d="M8 9h8"/><path d="M8 13h5"/></svg></span>
-            <strong>180</strong>
-            <em>Problems</em>
-            <span>15 categories of real-world challenges.</span>
-          </article>
-          <article class="gg-hl">
-            <span class="gg-hl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.2"/><path d="M5 19c1.4-3 3.8-4.5 7-4.5s5.6 1.5 7 4.5"/></svg></span>
-            <strong>Solo</strong>
-            <em>Individual participation</em>
-            <span>Your investigation. Your solution.</span>
-          </article>
-          <article class="gg-hl gg-hl--prize">
-            <span class="gg-hl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0V4z"/><path d="M8 6H5a3 3 0 0 0 3 4"/><path d="M16 6h3a3 3 0 0 1-3 4"/><path d="M12 12v3"/><path d="M9 19h6"/><path d="M10 15h4v4h-4z"/></svg></span>
-            <strong>₹35,000</strong>
-            <em>Total prize pool</em>
-            <span>₹10,000 first prize, ₹5,000 second prize and 10 winners at ₹2,000 each.</span>
-          </article>
-          <article class="gg-hl">
-            <span class="gg-hl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7 10 17l-5-5"/></svg></span>
-            <strong>Free</strong>
-            <em>No participation fees</em>
-            <span>For students and colleges.</span>
-          </article>
-        </div>
-        <p class="gg-section-action">
-          <a class="btn btn-primary" href="#topics">Explore the problem bank</a>
-        </p>
-      </div>
-    </section>
-
-    <section class="gg-section" id="topics">
-      <div class="gg-wrap">
-        <h2 class="gg-title">Problem bank</h2>
-        <p class="gg-lead">This edition covers everyday civic and public-service challenges in India. Select a category below to browse all 180 problems.</p>
-
-        <div class="gg-bank" id="problem-bank">
-            <p class="gg-topics-intro">Pick one problem for the challenge. Each topic is intended for a single participant.</p>
-            <div class="gg-topic-grid">
-            <details class="gg-topic-tile" id="topic-cat-A">
-              <summary>
-                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16h16"/><path d="M6 16V9l3-4h6l3 4v7"/><circle cx="8" cy="16" r="1.6"/><circle cx="16" cy="16" r="1.6"/></svg></span>
-                <span class="gg-topic-meta">
-                  <span class="gg-topic-letter">A</span>
-                  <span class="gg-topic-name">Transport, traffic and road safety</span>
-                </span>
-              </summary>
-              <ol class="gg-topic-list" start="1">
-                <li>How can traffic congestion outside schools and colleges be reduced?</li>
-                <li>How can cities improve the punctuality of public buses?</li>
-                <li>How can commuters get accurate information about bus arrival times without expensive infrastructure?</li>
-                <li>How can pedestrian crossings be made safer for senior citizens?</li>
-                <li>How can illegal parking be reduced in crowded market areas?</li>
-                <li>How can potholes be reported, tracked and repaired more efficiently?</li>
-                <li>How can road users be encouraged to follow lane discipline?</li>
-                <li>How can cities make cycling safer for daily commuters?</li>
-                <li>How can last-mile connectivity between railway stations and residential areas be improved?</li>
-                <li>How can traffic congestion caused by roadside vendors and delivery vehicles be managed?</li>
-                <li>How can school buses and private vans be made safer for children?</li>
-                <li>How can public transport become more attractive to people who own two-wheelers?</li>
-                <li>How can citizens identify dangerous road junctions and bring them to the attention of authorities?</li>
-                <li>How can emergency vehicles get through congested urban roads more quickly?</li>
-                <li>How can public parking spaces be allocated and used more efficiently?</li>
-              </ol>
-            </details>
-            <details class="gg-topic-tile" id="topic-cat-B">
-              <summary>
-                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"/><path d="M9 7V5h6v2"/><path d="M6 7l1 13h10l1-13"/></svg></span>
-                <span class="gg-topic-meta">
-                  <span class="gg-topic-letter">B</span>
-                  <span class="gg-topic-name">Waste management and cleanliness</span>
-                </span>
-              </summary>
-              <ol class="gg-topic-list" start="16">
-                <li>How can households be encouraged to segregate wet and dry waste?</li>
-                <li>How can municipal authorities improve door-to-door garbage collection?</li>
-                <li>How can overflowing public dustbins be identified and addressed before they become a nuisance?</li>
-                <li>How can plastic waste generated by street food vendors be reduced?</li>
-                <li>How can public places be kept clean without depending entirely on additional sanitation workers?</li>
-                <li>How can societies and apartments manage their own wet waste?</li>
-                <li>How can discarded electronic products be collected safely from households?</li>
-                <li>How can construction debris dumping on public roads be prevented?</li>
-                <li>How can public awareness about recycling be converted into actual participation?</li>
-                <li>How can restaurants and supermarkets reduce food wastage?</li>
-                <li>How can discarded clothes and household items be collected and redistributed?</li>
-                <li>How can municipal markets improve waste disposal?</li>
-                <li>How can public toilets be kept clean and functional throughout the day?</li>
-                <li>How can citizens be encouraged to stop littering in parks and tourist locations?</li>
-                <li>How can waste collection be made more efficient in informal settlements?</li>
-              </ol>
-            </details>
-            <details class="gg-topic-tile" id="topic-cat-C">
-              <summary>
-                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.2 6 10a6 6 0 1 1-12 0c0-3.8 6-10 6-10z"/></svg></span>
-                <span class="gg-topic-meta">
-                  <span class="gg-topic-letter">C</span>
-                  <span class="gg-topic-name">Water, sanitation and environment</span>
-                </span>
-              </summary>
-              <ol class="gg-topic-list" start="31">
-                <li>How can residential societies reduce water wastage?</li>
-                <li>How can water leakages in public pipelines be identified faster?</li>
-                <li>How can rainwater harvesting be encouraged in existing residential buildings?</li>
-                <li>How can cities improve the maintenance of public drinking water facilities?</li>
-                <li>How can water bodies and local lakes be protected from dumping?</li>
-                <li>How can households reduce excessive consumption of groundwater?</li>
-                <li>How can local authorities improve the maintenance of stormwater drains?</li>
-                <li>How can urban flooding caused by blocked drains be prevented?</li>
-                <li>How can public parks reduce their dependence on drinking water for irrigation?</li>
-                <li>How can communities participate in protecting urban trees?</li>
-                <li>How can noise pollution around hospitals and schools be reduced?</li>
-                <li>How can citizens help monitor air pollution in their neighbourhoods?</li>
-                <li>How can disposable plastic bottles be reduced at public events?</li>
-                <li>How can water conservation be encouraged in government institutions?</li>
-                <li>How can local communities prevent sewage from entering lakes and rivers?</li>
-              </ol>
-            </details>
-            <details class="gg-topic-tile" id="topic-cat-D">
-              <summary>
-                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10z"/></svg></span>
-                <span class="gg-topic-meta">
-                  <span class="gg-topic-letter">D</span>
-                  <span class="gg-topic-name">Public healthcare and wellbeing</span>
-                </span>
-              </summary>
-              <ol class="gg-topic-list" start="46">
-                <li>How can government hospitals reduce waiting times for outpatient consultations?</li>
-                <li>How can patients find information about available facilities in government hospitals?</li>
-                <li>How can hospital appointment systems become easier for people without smartphones?</li>
-                <li>How can medicine availability in government healthcare centres be communicated to patients?</li>
-                <li>How can patients avoid unnecessary visits to hospitals for routine administrative work?</li>
-                <li>How can blood donation availability be coordinated with emergency requirements?</li>
-                <li>How can public awareness about preventive health check-ups be improved?</li>
-                <li>How can government health centres reach people in remote villages more effectively?</li>
-                <li>How can hospital queues be managed more efficiently?</li>
-                <li>How can healthcare information be made easier to understand for people with limited literacy?</li>
-                <li>How can public spaces become more accessible to people with disabilities?</li>
-                <li>How can elderly citizens living alone access essential public services?</li>
-                <li>How can awareness of mental health support services be improved among college students?</li>
-                <li>How can emergency first-aid awareness be increased in residential communities?</li>
-                <li>How can patients and attendants receive better guidance inside large government hospitals?</li>
-              </ol>
-            </details>
-            <details class="gg-topic-tile" id="topic-cat-E">
-              <summary>
-                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V6l8-3 8 3v13"/><path d="M9 19v-6h6v6"/></svg></span>
-                <span class="gg-topic-meta">
-                  <span class="gg-topic-letter">E</span>
-                  <span class="gg-topic-name">Government education and student services</span>
-                </span>
-              </summary>
-              <ol class="gg-topic-list" start="61">
-                <li>How can government schools improve student attendance?</li>
-                <li>How can students in rural schools get access to quality digital learning resources?</li>
-                <li>How can school dropouts be identified and supported before they leave education?</li>
-                <li>How can government schools make better use of their existing computer laboratories?</li>
-                <li>How can students from low-income families discover available scholarships?</li>
-                <li>How can scholarship application processes be made easier for students?</li>
-                <li>How can government school libraries encourage greater student participation?</li>
-                <li>How can schools improve communication with parents who do not use smartphones?</li>
-                <li>How can students access career guidance in schools with limited counselling resources?</li>
-                <li>How can college students find internships and apprenticeships in their local areas?</li>
-                <li>How can public colleges improve the utilisation of their existing infrastructure?</li>
-                <li>How can students with disabilities access educational facilities more easily?</li>
-                <li>How can students in rural areas access information about entrance examinations?</li>
-                <li>How can public libraries attract more young readers?</li>
-                <li>How can college students participate in solving local community problems as part of their education?</li>
-              </ol>
-            </details>
-            <details class="gg-topic-tile" id="topic-cat-F">
-              <summary>
-                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V9l6-4 6 4v11"/><path d="M10 20v-5h4v5"/></svg></span>
-                <span class="gg-topic-meta">
-                  <span class="gg-topic-letter">F</span>
-                  <span class="gg-topic-name">Government services and administration</span>
-                </span>
-              </summary>
-              <ol class="gg-topic-list" start="76">
-                <li>How can citizens find the correct government office for a particular service?</li>
-                <li>How can people track the status of government applications without repeatedly visiting offices?</li>
-                <li>How can government forms be simplified for ordinary citizens?</li>
-                <li>How can citizens avoid making multiple visits to government offices for routine services?</li>
-                <li>How can government service centres reduce waiting times?</li>
-                <li>How can people in rural areas access government services without travelling long distances?</li>
-                <li>How can citizens be informed about documents required before applying for government services?</li>
-                <li>How can complaints submitted to municipal authorities be tracked until resolution?</li>
-                <li>How can government websites become easier to use on mobile phones?</li>
-                <li>How can senior citizens get assistance with online government services?</li>
-                <li>How can public authorities communicate changes in service timings and procedures more effectively?</li>
-                <li>How can people report damaged public infrastructure and receive updates?</li>
-                <li>How can local governments make information about public expenditure easier to understand?</li>
-                <li>How can citizens discover government schemes for which they may be eligible?</li>
-                <li>How can public grievance systems become more accessible to people who are not digitally literate?</li>
-              </ol>
-            </details>
-            <details class="gg-topic-tile" id="topic-cat-G">
-              <summary>
-                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.5 3 7.4 7 9 4-1.6 7-4.5 7-9V6l-7-3z"/></svg></span>
-                <span class="gg-topic-meta">
-                  <span class="gg-topic-letter">G</span>
-                  <span class="gg-topic-name">Women, children and public safety</span>
-                </span>
-              </summary>
-              <ol class="gg-topic-list" start="91">
-                <li>How can women feel safer while using public transport after dark?</li>
-                <li>How can poorly lit streets and public areas be identified and reported?</li>
-                <li>How can schoolchildren be protected from unsafe road crossings?</li>
-                <li>How can missing children be reported and information circulated responsibly?</li>
-                <li>How can women access information about local support services?</li>
-                <li>How can public spaces become more accessible for parents with infants?</li>
-                <li>How can public transport improve accessibility for pregnant women?</li>
-                <li>How can communities prevent children from being exposed to unsafe online content?</li>
-                <li>How can citizens help improve safety around isolated bus stops?</li>
-                <li>How can public authorities improve the accessibility of emergency helplines?</li>
-              </ol>
-            </details>
-            <details class="gg-topic-tile" id="topic-cat-H">
-              <summary>
-                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V9"/><path d="M12 9c-4 0-7-2.5-7-6 4 0 7 2.5 7 6z"/><path d="M12 13c4 0 7-2.5 7-6-4 0-7 2.5-7 6z"/></svg></span>
-                <span class="gg-topic-meta">
-                  <span class="gg-topic-letter">H</span>
-                  <span class="gg-topic-name">Agriculture and rural development</span>
-                </span>
-              </summary>
-              <ol class="gg-topic-list" start="101">
-                <li>How can small farmers get timely information about market prices?</li>
-                <li>How can farmers reduce post-harvest wastage of perishable produce?</li>
-                <li>How can small farmers find buyers without depending entirely on intermediaries?</li>
-                <li>How can farmers identify genuine agricultural information and avoid misleading advice?</li>
-                <li>How can rural communities improve access to agricultural equipment?</li>
-                <li>How can farmers get better access to information about government support schemes?</li>
-                <li>How can village-level water resources be managed more effectively?</li>
-                <li>How can rural artisans find customers outside their immediate geographical areas?</li>
-                <li>How can rural students access online educational resources with limited internet connectivity?</li>
-                <li>How can villages improve the collection and disposal of agricultural waste?</li>
-              </ol>
-            </details>
-            <details class="gg-topic-tile" id="topic-cat-I">
-              <summary>
-                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V8l8-4 8 4v12"/><path d="M9 20v-6h6v6"/><path d="M4 20h16"/></svg></span>
-                <span class="gg-topic-meta">
-                  <span class="gg-topic-letter">I</span>
-                  <span class="gg-topic-name">Public infrastructure and urban development</span>
-                </span>
-              </summary>
-              <ol class="gg-topic-list" start="111">
-                <li>How can public parks be maintained better with limited municipal budgets?</li>
-                <li>How can unused government buildings be put to productive public use?</li>
-                <li>How can footpaths be made accessible to pedestrians and wheelchair users?</li>
-                <li>How can public seating and resting facilities be improved for elderly citizens?</li>
-                <li>How can railway stations improve passenger navigation and information?</li>
-                <li>How can public bus stops be made more comfortable during extreme weather?</li>
-                <li>How can public streetlights be monitored and repaired more quickly?</li>
-                <li>How can community sports facilities be made accessible to more young people?</li>
-                <li>How can public spaces be made more welcoming to people with disabilities?</li>
-                <li>How can municipal authorities identify and prioritise neglected neighbourhood infrastructure?</li>
-              </ol>
-            </details>
-            <details class="gg-topic-tile" id="topic-cat-J">
-              <summary>
-                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/><path d="M7 14h4"/></svg></span>
-                <span class="gg-topic-meta">
-                  <span class="gg-topic-letter">J</span>
-                  <span class="gg-topic-name">Consumer protection and financial inclusion</span>
-                </span>
-              </summary>
-              <ol class="gg-topic-list" start="121">
-                <li>How can ordinary citizens identify fraudulent online payment requests?</li>
-                <li>How can senior citizens be protected from digital banking fraud?</li>
-                <li>How can people report misleading advertisements and consumer complaints?</li>
-                <li>How can citizens find the correct consumer grievance redressal channel?</li>
-                <li>How can small vendors adopt digital payments without being dependent on expensive technology?</li>
-                <li>How can people in rural areas access basic banking services more easily?</li>
-                <li>How can consumers compare the actual cost of loans and financial products?</li>
-                <li>How can citizens become more aware of their consumer rights?</li>
-                <li>How can people avoid fraudulent job advertisements and recruitment scams?</li>
-                <li>How can consumers report overcharging for essential public services?</li>
-              </ol>
-            </details>
-            <details class="gg-topic-tile" id="topic-cat-K">
-              <summary>
-                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.2"/></svg></span>
-                <span class="gg-topic-meta">
-                  <span class="gg-topic-letter">K</span>
-                  <span class="gg-topic-name">Tourism, heritage and public culture</span>
-                </span>
-              </summary>
-              <ol class="gg-topic-list" start="131">
-                <li>How can smaller Indian tourist destinations attract visitors without excessive commercialisation?</li>
-                <li>How can historical monuments be better maintained through community participation?</li>
-                <li>How can tourists find reliable information about local public facilities?</li>
-                <li>How can tourist locations reduce littering during peak seasons?</li>
-                <li>How can local handicraft businesses benefit more from tourism?</li>
-                <li>How can public museums attract more students?</li>
-                <li>How can cities improve accessibility for tourists with disabilities?</li>
-                <li>How can local languages and cultural heritage be preserved among younger generations?</li>
-                <li>How can public authorities manage crowds at popular tourist locations?</li>
-                <li>How can tourism create more employment opportunities for local communities?</li>
-              </ol>
-            </details>
-            <details class="gg-topic-tile" id="topic-cat-L">
-              <summary>
-                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="12" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></span>
-                <span class="gg-topic-meta">
-                  <span class="gg-topic-letter">L</span>
-                  <span class="gg-topic-name">Digital inclusion and technology for public good</span>
-                </span>
-              </summary>
-              <ol class="gg-topic-list" start="141">
-                <li>How can citizens without smartphones access essential digital government services?</li>
-                <li>How can digital literacy be improved among senior citizens?</li>
-                <li>How can people identify fake news circulating through WhatsApp?</li>
-                <li>How can government information be made accessible in regional languages?</li>
-                <li>How can visually impaired citizens access public websites more easily?</li>
-                <li>How can rural communities access reliable internet connectivity?</li>
-                <li>How can citizens protect their personal information when using public digital services?</li>
-                <li>How can public authorities use AI to answer routine citizen queries?</li>
-                <li>How can people with limited digital skills access online employment services?</li>
-                <li>How can public libraries become centres for digital learning and assistance?</li>
-              </ol>
-            </details>
-            <details class="gg-topic-tile" id="topic-cat-M">
-              <summary>
-                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3"/><path d="M12 18v3"/><path d="M4.9 6.5 7 8.6"/><path d="M17 15.4l2.1 2.1"/><path d="M3 12h3"/><path d="M18 12h3"/><circle cx="12" cy="12" r="3.2"/></svg></span>
-                <span class="gg-topic-meta">
-                  <span class="gg-topic-letter">M</span>
-                  <span class="gg-topic-name">Disaster management and emergency preparedness</span>
-                </span>
-              </summary>
-              <ol class="gg-topic-list" start="151">
-                <li>How can residents receive timely warnings about local flooding?</li>
-                <li>How can communities prepare for heatwaves, particularly for outdoor workers?</li>
-                <li>How can emergency shelters be identified and communicated to citizens?</li>
-                <li>How can local communities coordinate assistance during urban flooding?</li>
-                <li>How can citizens identify unsafe buildings and report structural concerns?</li>
-                <li>How can fire safety awareness be improved in crowded residential areas?</li>
-                <li>How can emergency evacuation plans be communicated in schools and colleges?</li>
-                <li>How can local authorities identify vulnerable people who may need assistance during disasters?</li>
-                <li>How can communities improve preparedness for power outages during extreme weather?</li>
-                <li>How can disaster relief materials be distributed more efficiently at the local level?</li>
-              </ol>
-            </details>
-            <details class="gg-topic-tile" id="topic-cat-N">
-              <summary>
-                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5h8v2"/><path d="M3 12h18"/></svg></span>
-                <span class="gg-topic-meta">
-                  <span class="gg-topic-letter">N</span>
-                  <span class="gg-topic-name">Employment and public livelihood</span>
-                </span>
-              </summary>
-              <ol class="gg-topic-list" start="161">
-                <li>How can unemployed graduates find information about government employment opportunities?</li>
-                <li>How can ITI and vocational students connect with local employers?</li>
-                <li>How can public employment exchanges become more useful to young jobseekers?</li>
-                <li>How can informal workers access information about government welfare schemes?</li>
-                <li>How can street vendors access government support without complicated procedures?</li>
-                <li>How can persons with disabilities find suitable employment opportunities?</li>
-                <li>How can government apprenticeship programmes attract more students?</li>
-                <li>How can migrant workers access essential services in the cities where they work?</li>
-                <li>How can local authorities help traditional artisans preserve their livelihoods?</li>
-                <li>How can young people in smaller towns discover self-employment opportunities?</li>
-              </ol>
-            </details>
-            <details class="gg-topic-tile" id="topic-cat-O">
-              <summary>
-                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 10-14h-7l0-6z"/></svg></span>
-                <span class="gg-topic-meta">
-                  <span class="gg-topic-letter">O</span>
-                  <span class="gg-topic-name">Energy and sustainable public services</span>
-                </span>
-              </summary>
-              <ol class="gg-topic-list" start="171">
-                <li>How can government offices reduce electricity consumption?</li>
-                <li>How can public buildings make better use of rooftop solar energy?</li>
-                <li>How can streetlights reduce electricity consumption without compromising safety?</li>
-                <li>How can residential communities be encouraged to adopt energy-efficient appliances?</li>
-                <li>How can public EV charging facilities be made more accessible?</li>
-                <li>How can government schools reduce their electricity bills?</li>
-                <li>How can citizens report electricity distribution problems more effectively?</li>
-                <li>How can solar-powered facilities improve services in remote villages?</li>
-                <li>How can public institutions reduce their dependence on diesel generators?</li>
-                <li>How can awareness about responsible energy consumption be improved?</li>
-              </ol>
-            </details>
-            </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="gg-section gg-section--muted" id="participate">
-      <div class="gg-wrap">
-        <h2 class="gg-title">How to participate</h2>
-        <p class="gg-lead">Four steps take a student from topic selection to a complete ChatGPT submission.</p>
-        <ol class="gg-steps">
-          <li>
-            <span class="gg-step-num">01</span>
-            <strong>Choose one topic</strong>
-            <span>Select a single problem from the official bank of 180 topics.</span>
-          </li>
-          <li>
-            <span class="gg-step-num">02</span>
-            <strong>Investigate with ChatGPT</strong>
-            <span>Conduct the discussion in ChatGPT and question each response.</span>
-          </li>
-          <li>
-            <span class="gg-step-num">03</span>
-            <strong>Submit the conversation</strong>
-            <span>Share the complete ChatGPT conversation link as the sole submission.</span>
-          </li>
-          <li>
-            <span class="gg-step-num">04</span>
-            <strong>Evaluation</strong>
-            <span>Entries are scored on five weighted criteria. See <a href="#judging">Judging</a> in the rules.</span>
-          </li>
+      <div class="why-questions">
+        <p class="q-label">Before you join, ask yourself:</p>
+        <ol class="q-grid">
+          <li><span class="q-num" aria-hidden="true">1</span><p>Can you tell a convincing but wrong answer from a correct one?</p></li>
+          <li><span class="q-num" aria-hidden="true">2</span><p>Can you challenge AI output and explore different angles on the problem?</p></li>
+          <li><span class="q-num" aria-hidden="true">3</span><p>Can you keep probing and iterate until the solution is stronger?</p></li>
+          <li><span class="q-num" aria-hidden="true">4</span><p>Can you run an open-ended discussion, think critically and land on your own conclusion?</p></li>
         </ol>
-        <div class="gg-dates">
-          <div class="gg-date">
-            <span class="gg-date-label">Submission deadline</span>
-            <strong>7 January</strong>
-          </div>
-          <div class="gg-date">
-            <span class="gg-date-label">Results announced</span>
-            <strong>21 January</strong>
-          </div>
-        </div>
       </div>
-    </section>
-
-    <section class="gg-section" id="prizes">
-      <div class="gg-wrap">
-        <h2 class="gg-title">Prizes</h2>
-        <p class="gg-lead">Winning students receive cash prizes. Certificates are provided to all participants.</p>
-        <div class="gg-prizes">
-          <article class="gg-prize gg-prize--first">
-            <span class="gg-prize-rank">First prize</span>
-            <strong>₹10,000</strong>
-          </article>
-          <article class="gg-prize">
-            <span class="gg-prize-rank">Second prize</span>
-            <strong>₹5,000</strong>
-          </article>
-          <article class="gg-prize">
-            <span class="gg-prize-rank">10 additional winners</span>
-            <strong>₹2,000 each</strong>
-          </article>
-        </div>
-        <p class="gg-section-action">
-          <a class="btn btn-primary" href="#rules">Read the challenge rules</a>
-        </p>
-      </div>
-    </section>
-
-    <section class="gg-section gg-section--muted" id="rules">
-      <div class="gg-wrap">
-        <h2 class="gg-title">Challenge rules</h2>
-        <p class="gg-lead">Expand a section below for the full brief. Each section starts collapsed. Rules are mandatory. Guidelines are recommended practice.</p>
-
-        <div class="gg-rules-grid">
-        <details class="gg-panel gg-panel--students" id="rules-students">
-          <summary>
-            <span class="gg-panel-summary">
-              <span class="gg-panel-kicker">For students</span>
-              <span class="gg-panel-title">AI Chat Guru — Student rules and guidelines</span>
-            </span>
-          </summary>
-          <div class="gg-panel-body">
-            <p class="gg-free">100% free challenge — no registration or participation fee. Certificates for all participants</p>
-
-            <div class="gg-split">
-              <h3 class="gg-split-title">Rules</h3>
-              <p class="gg-split-note">These requirements must be followed.</p>
-
-              <div class="gg-rule-block">
-                <h3>1. Participation</h3>
-                <ul>
-                  <li>The challenge is open to individual students only.</li>
-                  <li>Team entries are not permitted.</li>
-                  <li>Each student must select one problem from the official set of 180 topics.</li>
-                  <li>Students from the same college must select distinct topics.</li>
-                  <li>Duplicate topic selection is not permitted.</li>
-                  <li>Each topic may be chosen by only one participant in the challenge.</li>
-                </ul>
-              </div>
-
-              <div class="gg-rule-block">
-                <h3>2. Use of ChatGPT</h3>
-                <ul>
-                  <li>ChatGPT must be the primary AI tool for the challenge.</li>
-                  <li>The investigation must be conducted through discussion in ChatGPT.</li>
-                  <li>Participants must not upload documents, files, or other attachments.</li>
-                  <li>External sources may be cited only as links within the conversation.</li>
-                  <li>Participants must not assume that ChatGPT&rsquo;s answers are correct.</li>
-                  <li>Each response should be examined before it is accepted or used.</li>
-                  <li>Questions should be framed neutrally.</li>
-                  <li>Leading or loaded questions should be avoided.</li>
-                  <li>Contributions should be written in complete sentences.</li>
-                  <li>Contributions should be written in formal written English.</li>
-                  <li>Abbreviations, sentence fragments, and conversational phrasing should be avoided.</li>
-                </ul>
-              </div>
-
-              <div class="gg-rule-block">
-                <h3>3. Discussion and Submission — Important</h3>
-                <ul>
-                  <li>The complete ChatGPT conversation will be the sole submission.</li>
-                  <li>Separate documents, reports, files, or external links will not be accepted as the submission.</li>
-                  <li>Students must submit their work by sharing the ChatGPT conversation link.</li>
-                  <li>The conversation must contain the complete discussion and the final solution.</li>
-                  <li>Once the link has been shared, no further discussion or additions will be considered.</li>
-                  <li>The discussion should stay within a length that ChatGPT can continue reliably.</li>
-                  <li>If ChatGPT requires a new thread before a conclusion, the participant may open a fresh conversation.</li>
-                  <li>The new thread must restate the principal findings of the earlier discussion.</li>
-                  <li>The new thread must complete the remaining investigation and present the final solution.</li>
-                  <li>That new conversation is the one to be submitted.</li>
-                </ul>
-              </div>
-
-              <div class="gg-rule-block">
-                <h3>4. Prizes</h3>
-                <ul>
-                  <li>First Prize: ₹10,000</li>
-                  <li>Second Prize: ₹5,000</li>
-                  <li>10 additional winners: ₹2,000 each</li>
-                </ul>
-              </div>
-
-              <div class="gg-rule-block">
-                <h3>5. General Conditions</h3>
-                <ul>
-                  <li>Participation must be individual and independent.</li>
-                  <li>Plagiarism, copying or submitting another participant&rsquo;s work is not permitted.</li>
-                  <li>The submission deadline is 7 January and results will be announced on 21 January. Further instructions will be communicated by PlacementHub.</li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="gg-split gg-split--guide">
-              <h3 class="gg-split-title">Guidelines</h3>
-              <p class="gg-split-note">These points are recommended practice for a stronger investigation.</p>
-
-              <div class="gg-rule-block">
-                <h3>1. Working with ChatGPT</h3>
-                <ul>
-                  <li>Students are encouraged to ask open-ended questions.</li>
-                  <li>Students are encouraged to explore unfamiliar areas and different perspectives.</li>
-                  <li>AI responses should be questioned, and assumptions should be challenged.</li>
-                  <li>Further lines of enquiry should be pursued, and solutions refined iteratively.</li>
-                  <li>Participants should be prepared to counter-question ChatGPT.</li>
-                  <li>Weak reasoning should be tested with critical thinking.</li>
-                  <li>The discussion should be guided towards a logical conclusion.</li>
-                  <li>Simply accepting or reproducing the first AI answer is discouraged.</li>
-                </ul>
-              </div>
-
-              <div class="gg-rule-block">
-                <h3>2. Preparation and pacing</h3>
-                <ul>
-                  <li>Participants are encouraged to consult stakeholders relevant to the chosen problem.</li>
-                  <li>This may include public officials and others with first-hand knowledge of the issue.</li>
-                  <li>The discussion should not be completed in a single sitting.</li>
-                  <li>Participants are expected to spread the work over a couple of days.</li>
-                  <li>Returning to the conversation with time to reflect will strengthen the solution.</li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="gg-split gg-split--judge" id="judging">
-              <h3 class="gg-split-title">Judging</h3>
-              <p class="gg-split-note">How entries are scored. Each criterion carries the weight shown.</p>
-
-              <div class="gg-rule-block">
-                <h3>1. Criteria and weights</h3>
-                <ul>
-                  <li>Understanding of the problem: 15%</li>
-                  <li>Research and depth of analysis: 20%</li>
-                  <li>Critical thinking and exploration of different perspectives: 20%</li>
-                  <li>Effective and iterative use of ChatGPT: 20%</li>
-                  <li>Originality, practicality and quality of the proposed solution: 25%</li>
-                </ul>
-              </div>
-
-              <div class="gg-rule-block">
-                <h3>2. Decision</h3>
-                <ul>
-                  <li>Results will be announced on 21 January.</li>
-                  <li>The organisers&rsquo; decision regarding evaluation and winners will be final.</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </details>
-
-        <details class="gg-panel gg-panel--colleges" id="rules-colleges">
-          <summary>
-            <span class="gg-panel-summary">
-              <span class="gg-panel-kicker">For colleges</span>
-              <span class="gg-panel-title">AI Chat Guru — College rules and guidelines</span>
-            </span>
-          </summary>
-          <div class="gg-panel-body">
-            <p class="gg-free">100% free AI challenge. Research results are the intellectual property of the participating college.</p>
-
-            <div class="gg-split">
-              <h3 class="gg-split-title">Rules</h3>
-              <p class="gg-split-note">Colleges should ensure that participating students observe these requirements.</p>
-
-              <div class="gg-rule-block">
-                <h3>1. Participation</h3>
-                <ul>
-                  <li>Participation is completely free for colleges and students.</li>
-                  <li>There are no registration fees, participation charges, or other costs.</li>
-                  <li>The challenge is open to individual students only.</li>
-                  <li>Team entries are not permitted.</li>
-                </ul>
-              </div>
-
-              <div class="gg-rule-block">
-                <h3>2. Topic Selection</h3>
-                <ul>
-                  <li>Each student must select one problem from the official set of 180 topics.</li>
-                  <li>Students from the same college must select distinct topics.</li>
-                  <li>Duplicate topic selection is not permitted.</li>
-                  <li>Colleges are expected to ensure that this requirement is observed.</li>
-                  <li>Each topic may be chosen by only one participant in the challenge.</li>
-                  <li>Colleges should ensure students follow the topic-selection process set by PlacementHub.</li>
-                </ul>
-              </div>
-
-              <div class="gg-rule-block">
-                <h3>3. ChatGPT Discussion and Submission — Important</h3>
-                <ul>
-                  <li>The investigation must be conducted through discussion in ChatGPT.</li>
-                  <li>Participants must not upload documents or other attachments.</li>
-                  <li>External sources may be cited only as links.</li>
-                  <li>Participants must not assume that ChatGPT&rsquo;s answers are correct.</li>
-                  <li>Questions should be framed neutrally.</li>
-                  <li>The complete ChatGPT conversation will be the sole submission.</li>
-                  <li>Separate documents, reports, files, or external links will not be accepted as the submission.</li>
-                  <li>Students must submit their work by sharing the ChatGPT conversation link.</li>
-                  <li>The conversation must be complete before the link is shared.</li>
-                  <li>No further discussion or additions after submission will be considered.</li>
-                  <li>Contributions should be in complete sentences and in formal written English.</li>
-                  <li>Abbreviations and sentence fragments should be avoided.</li>
-                  <li>If a conversation becomes too long for ChatGPT to continue, a new thread may be started.</li>
-                  <li>The new thread must restate the principal points of the earlier discussion.</li>
-                  <li>The new thread is the one to be submitted.</li>
-                </ul>
-              </div>
-
-              <div class="gg-rule-block">
-                <h3>4. Prizes</h3>
-                <ul>
-                  <li>First Prize: ₹10,000</li>
-                  <li>Second Prize: ₹5,000</li>
-                  <li>10 additional winners: ₹2,000 each</li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="gg-split gg-split--guide">
-              <h3 class="gg-split-title">Guidelines</h3>
-              <p class="gg-split-note">These points are recommended practice for colleges supporting the challenge.</p>
-
-              <div class="gg-rule-block">
-                <h3>1. Role of the College</h3>
-                <ul>
-                  <li>Circulate the challenge announcement among students.</li>
-                  <li>Encourage participation across departments and academic years.</li>
-                  <li>Share the <a href="#rules-students">student rules and guidelines</a> with interested students.</li>
-                  <li>Ensure that students read those rules before participating.</li>
-                  <li>Nominate a faculty member or institutional contact to coordinate with PlacementHub, if required.</li>
-                  <li>Draw students&rsquo; attention to critical questioning of ChatGPT.</li>
-                  <li>Encourage students to spread the discussion over a couple of days.</li>
-                </ul>
-              </div>
-
-              <div class="gg-rule-block">
-                <h3>2. Coordination</h3>
-                <ul>
-                  <li>PlacementHub will communicate registration, deadlines, and other relevant information to colleges.</li>
-                  <li>Colleges are encouraged to maximise student participation.</li>
-                  <li>Colleges are encouraged to make AI Chat Guru a meaningful campus AI challenge.</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </details>
-        </div>
-      </div>
-    </section>
-
-    <section class="gg-section" id="faq">
-      <div class="gg-wrap">
-        <h2 class="gg-title">Frequently asked questions</h2>
-        <p class="gg-lead">Quick answers drawn from the rules above. If your question is not here, write to us.</p>
-        <div class="gg-faq">
-          <details class="gg-faq-item">
-            <summary>Who can take part?</summary>
-            <p>Individual students. Team entries are not permitted, and participation must be individual and independent.</p>
-          </details>
-          <details class="gg-faq-item">
-            <summary>Does it cost anything?</summary>
-            <p>No. There is no registration fee, participation charge or other cost for students or colleges.</p>
-          </details>
-          <details class="gg-faq-item">
-            <summary>How do I choose a problem?</summary>
-            <p>Pick one of the 180 topics in the problem bank. Students from the same college must choose different topics, and each topic can be chosen by only one participant. Follow the topic-selection process set by PlacementHub.</p>
-          </details>
-          <details class="gg-faq-item">
-            <summary>What do I submit?</summary>
-            <p>The complete ChatGPT conversation, shared as a link. It is the only submission. Separate documents, reports or files are not accepted, and the conversation must contain the full discussion and your final solution.</p>
-          </details>
-          <details class="gg-faq-item">
-            <summary>Can I upload files or documents to ChatGPT?</summary>
-            <p>No. Do not upload documents, files or other attachments. External sources can be cited only as links inside the conversation.</p>
-          </details>
-          <details class="gg-faq-item">
-            <summary>What if the conversation becomes too long for ChatGPT?</summary>
-            <p>You may open a fresh conversation. Restate the main findings of the earlier discussion, finish the investigation there and present the final solution. The new conversation is the one you submit.</p>
-          </details>
-          <details class="gg-faq-item">
-            <summary>Can I keep working after I share the link?</summary>
-            <p>No. Once the link is shared, no further discussion or additions will be considered.</p>
-          </details>
-          <details class="gg-faq-item">
-            <summary>When is the deadline, and when are the results?</summary>
-            <p>The submission deadline is 7 January. Results will be announced on 21 January.</p>
-          </details>
-          <details class="gg-faq-item">
-            <summary>How are entries judged?</summary>
-            <p>Entries are scored on five weighted criteria: understanding of the problem, research and depth of analysis, critical thinking, effective and iterative use of ChatGPT, and the quality of the solution. See <a href="#judging">Judging</a> for the weights.</p>
-          </details>
-          <details class="gg-faq-item">
-            <summary>What can I win?</summary>
-            <p>First prize is ₹10,000, second prize is ₹5,000 and ten more winners receive ₹2,000 each. Certificates are provided to all participants.</p>
-          </details>
-          <details class="gg-faq-item">
-            <summary>Who owns the research?</summary>
-            <p>Research results are the intellectual property of the participating college.</p>
-          </details>
-          <details class="gg-faq-item">
-            <summary>Who do I contact with a question?</summary>
-            <p>Email <a href="mailto:support@PlacementHub.online">support@PlacementHub.online</a> or message PlacementHub on WhatsApp. Both links are at the bottom of this page.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <section class="gg-cta" id="contact">
-      <div class="gg-wrap gg-cta-inner">
-        <div>
-          <h2>Bring this AI challenge to your campus</h2>
-          <p>
-            Encourage students to join AI Chat Guru and build a skill that stands out in placements and careers.
-            For queries or campus coordination, contact PlacementHub.
-          </p>
-        </div>
-        <div class="gg-cta-actions">
-          <a class="btn btn-primary gg-cta-btn" href="mailto:support@PlacementHub.online">
-            <span class="gg-cta-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
-            Email
-          </a>
-          <a class="btn btn-secondary gg-cta-btn" href="https://wa.me/917249072620">
-            <span class="gg-cta-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></span>
-            WhatsApp
-          </a>
-          <a class="btn btn-secondary gg-cta-btn" href="https://www.linkedin.com/company/placementhubonline/" target="_blank" rel="noopener noreferrer">
-            <span class="gg-cta-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.28v1.56h.05c.46-.87 1.58-1.79 3.25-1.79 3.48 0 4.12 2.29 4.12 5.27v6.41zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.23 0z"/></svg></span>
-            LinkedIn
-          </a>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div class="footer-identity">
-        <p class="footer-org">PlacementHub Solutions</p>
-        <p class="footer-operated">PlacementHub is a platform operated by PlacementHub Solutions, Pune, Maharashtra, India.</p>
-        <address class="footer-address">
-          Que Spaces, Awfis<br />
-          Magarpatta, Pune – 411028<br />
-          Maharashtra, India
-        </address>
-        <p class="footer-contact-links">
-          <a href="tel:+917249072620">+91 724 907 2620</a>
-          ·
-          <a href="mailto:support@PlacementHub.online">support@PlacementHub.online</a>
-          ·
-          <a href="https://www.linkedin.com/company/placementhubonline/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        </p>
-      </div>
-      <nav class="footer-nav" aria-label="Footer">
-        <a href="/platform/">Platform</a>
-        <a href="/about/">About</a>
-        <a href="/students/">Students</a>
-        <a href="/colleges/">Colleges</a>
-        <a href="/employers/">Employers</a>
-        <a href="/resources/">Resources</a>
-        <a href="/competition/">Bizathon</a>
-        <a href="/ai-chat-guru/">AI Chat Guru</a>
-        <a href="/contact/">Contact</a>
-        <a href="https://placementhubsupport-coder.github.io/PlacementHub-AI-Lab/" target="_blank" rel="noopener noreferrer">AI Roadmap</a>
-        <a href="/privacy.html">Privacy Policy</a>
-        <a href="/terms.html">Terms &amp; Conditions</a>
-      </nav>
-      <p class="footer-notice">AI Chat Guru is an independent PlacementHub initiative. It is not affiliated with, endorsed by or sponsored by OpenAI. ChatGPT is a trademark of OpenAI.</p>
-      <p class="footer-copy">&copy; 2026 PlacementHub Solutions. All rights reserved.</p>
     </div>
-  </footer>
-  <script>
-    (function () {
-      var h = document.querySelector('.site-header');
-      function set() { if (h) document.documentElement.style.setProperty('--gg-header-h', h.offsetHeight + 'px'); }
-      set(); window.addEventListener('resize', set); window.addEventListener('load', set);
-      if (window.ResizeObserver && h) { new ResizeObserver(set).observe(h); }
-    })();
-  </script>
+  </section>
+
+  <section class="section section--muted" id="participate" aria-labelledby="participate-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">How it works</p>
+          <h2 class="h2" id="participate-title">How to participate</h2>
+        </div>
+        <p class="lead">Four steps take a student from topic selection to a complete ChatGPT submission.</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num" aria-hidden="true">01</span>
+          <h3>Choose one topic</h3>
+          <p>Select a single problem from the official bank of 180 topics.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">02</span>
+          <h3>Investigate with ChatGPT</h3>
+          <p>Conduct the discussion in ChatGPT and question each response.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">03</span>
+          <h3>Submit the conversation</h3>
+          <p>Share the complete ChatGPT conversation link as the sole submission.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">04</span>
+          <h3>Evaluation</h3>
+          <p>Entries are scored on five weighted criteria. See <a href="#judging">Judging</a> in the rules.</p>
+        </li>
+      </ol>
+      <div class="dates">
+        <div class="date-card">
+          <span class="date-label">Submission deadline</span>
+          <strong>7 January</strong>
+        </div>
+        <div class="date-card">
+          <span class="date-label">Results announced</span>
+          <strong>21 January</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="prizes" aria-labelledby="prizes-title">
+    <div class="wrap prizes-grid">
+      <div>
+        <p class="eyebrow">Prizes</p>
+        <h2 class="h2" id="prizes-title">Prizes</h2>
+        <p class="lead" style="margin-top:14px">Winning students receive cash prizes. Certificates are provided to all participants.</p>
+        <div class="total-box">
+          <span class="total-label">Total prize pool</span>
+          <strong class="total-figure">₹35,000</strong>
+        </div>
+      </div>
+      <div class="prize-list">
+        <div class="prize-row"><span class="prize-rank">First prize</span><strong class="prize-amt">₹10,000</strong></div>
+        <div class="prize-row"><span class="prize-rank">Second prize</span><strong class="prize-amt">₹5,000</strong></div>
+        <div class="prize-row"><span class="prize-rank">10 additional winners</span><strong class="prize-amt">₹2,000 each</strong></div>
+        <a class="btn btn-primary" href="#rules">Read the challenge rules</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--muted" id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Problems</p>
+          <h2 class="h2" id="topics-title">Problem bank</h2>
+        </div>
+        <p class="lead">The problem bank covers everyday civic and public-service challenges in India. Select a category below to browse all 180 problems.</p>
+      </div>
+      <p class="bank-note">Pick one problem for the challenge. Each topic is intended for a single participant.</p>
+      <div class="bank" id="problem-bank">
+        <details class="tile" id="topic-cat-A">
+          <summary>
+            <span class="tile-letter" aria-hidden="true">A</span>
+            <span class="tile-name">Transport, traffic and road safety</span>
+            <span class="tile-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="tile-body">
+            <ol class="tile-list" start="1">
+          <li>How can traffic congestion outside schools and colleges be reduced?</li>
+          <li>How can cities improve the punctuality of public buses?</li>
+          <li>How can commuters get accurate information about bus arrival times without expensive infrastructure?</li>
+          <li>How can pedestrian crossings be made safer for senior citizens?</li>
+          <li>How can illegal parking be reduced in crowded market areas?</li>
+          <li>How can potholes be reported, tracked and repaired more efficiently?</li>
+          <li>How can road users be encouraged to follow lane discipline?</li>
+          <li>How can cities make cycling safer for daily commuters?</li>
+          <li>How can last-mile connectivity between railway stations and residential areas be improved?</li>
+          <li>How can traffic congestion caused by roadside vendors and delivery vehicles be managed?</li>
+          <li>How can school buses and private vans be made safer for children?</li>
+          <li>How can public transport become more attractive to people who own two-wheelers?</li>
+          <li>How can citizens identify dangerous road junctions and bring them to the attention of authorities?</li>
+          <li>How can emergency vehicles get through congested urban roads more quickly?</li>
+          <li>How can public parking spaces be allocated and used more efficiently?</li>
+            </ol>
+          </div>
+        </details>
+        <details class="tile" id="topic-cat-B">
+          <summary>
+            <span class="tile-letter" aria-hidden="true">B</span>
+            <span class="tile-name">Waste management and cleanliness</span>
+            <span class="tile-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="tile-body">
+            <ol class="tile-list" start="16">
+          <li>How can households be encouraged to segregate wet and dry waste?</li>
+          <li>How can municipal authorities improve door-to-door garbage collection?</li>
+          <li>How can overflowing public dustbins be identified and addressed before they become a nuisance?</li>
+          <li>How can plastic waste generated by street food vendors be reduced?</li>
+          <li>How can public places be kept clean without depending entirely on additional sanitation workers?</li>
+          <li>How can societies and apartments manage their own wet waste?</li>
+          <li>How can discarded electronic products be collected safely from households?</li>
+          <li>How can construction debris dumping on public roads be prevented?</li>
+          <li>How can public awareness about recycling be converted into actual participation?</li>
+          <li>How can restaurants and supermarkets reduce food wastage?</li>
+          <li>How can discarded clothes and household items be collected and redistributed?</li>
+          <li>How can municipal markets improve waste disposal?</li>
+          <li>How can public toilets be kept clean and functional throughout the day?</li>
+          <li>How can citizens be encouraged to stop littering in parks and tourist locations?</li>
+          <li>How can waste collection be made more efficient in informal settlements?</li>
+            </ol>
+          </div>
+        </details>
+        <details class="tile" id="topic-cat-C">
+          <summary>
+            <span class="tile-letter" aria-hidden="true">C</span>
+            <span class="tile-name">Water, sanitation and environment</span>
+            <span class="tile-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="tile-body">
+            <ol class="tile-list" start="31">
+          <li>How can residential societies reduce water wastage?</li>
+          <li>How can water leakages in public pipelines be identified faster?</li>
+          <li>How can rainwater harvesting be encouraged in existing residential buildings?</li>
+          <li>How can cities improve the maintenance of public drinking water facilities?</li>
+          <li>How can water bodies and local lakes be protected from dumping?</li>
+          <li>How can households reduce excessive consumption of groundwater?</li>
+          <li>How can local authorities improve the maintenance of stormwater drains?</li>
+          <li>How can urban flooding caused by blocked drains be prevented?</li>
+          <li>How can public parks reduce their dependence on drinking water for irrigation?</li>
+          <li>How can communities participate in protecting urban trees?</li>
+          <li>How can noise pollution around hospitals and schools be reduced?</li>
+          <li>How can citizens help monitor air pollution in their neighbourhoods?</li>
+          <li>How can disposable plastic bottles be reduced at public events?</li>
+          <li>How can water conservation be encouraged in government institutions?</li>
+          <li>How can local communities prevent sewage from entering lakes and rivers?</li>
+            </ol>
+          </div>
+        </details>
+        <details class="tile" id="topic-cat-D">
+          <summary>
+            <span class="tile-letter" aria-hidden="true">D</span>
+            <span class="tile-name">Public healthcare and wellbeing</span>
+            <span class="tile-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="tile-body">
+            <ol class="tile-list" start="46">
+          <li>How can government hospitals reduce waiting times for outpatient consultations?</li>
+          <li>How can patients find information about available facilities in government hospitals?</li>
+          <li>How can hospital appointment systems become easier for people without smartphones?</li>
+          <li>How can medicine availability in government healthcare centres be communicated to patients?</li>
+          <li>How can patients avoid unnecessary visits to hospitals for routine administrative work?</li>
+          <li>How can blood donation availability be coordinated with emergency requirements?</li>
+          <li>How can public awareness about preventive health check-ups be improved?</li>
+          <li>How can government health centres reach people in remote villages more effectively?</li>
+          <li>How can hospital queues be managed more efficiently?</li>
+          <li>How can healthcare information be made easier to understand for people with limited literacy?</li>
+          <li>How can public spaces become more accessible to people with disabilities?</li>
+          <li>How can elderly citizens living alone access essential public services?</li>
+          <li>How can awareness of mental health support services be improved among college students?</li>
+          <li>How can emergency first-aid awareness be increased in residential communities?</li>
+          <li>How can patients and attendants receive better guidance inside large government hospitals?</li>
+            </ol>
+          </div>
+        </details>
+        <details class="tile" id="topic-cat-E">
+          <summary>
+            <span class="tile-letter" aria-hidden="true">E</span>
+            <span class="tile-name">Government education and student services</span>
+            <span class="tile-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="tile-body">
+            <ol class="tile-list" start="61">
+          <li>How can government schools improve student attendance?</li>
+          <li>How can students in rural schools get access to quality digital learning resources?</li>
+          <li>How can school dropouts be identified and supported before they leave education?</li>
+          <li>How can government schools make better use of their existing computer laboratories?</li>
+          <li>How can students from low-income families discover available scholarships?</li>
+          <li>How can scholarship application processes be made easier for students?</li>
+          <li>How can government school libraries encourage greater student participation?</li>
+          <li>How can schools improve communication with parents who do not use smartphones?</li>
+          <li>How can students access career guidance in schools with limited counselling resources?</li>
+          <li>How can college students find internships and apprenticeships in their local areas?</li>
+          <li>How can public colleges improve the utilisation of their existing infrastructure?</li>
+          <li>How can students with disabilities access educational facilities more easily?</li>
+          <li>How can students in rural areas access information about entrance examinations?</li>
+          <li>How can public libraries attract more young readers?</li>
+          <li>How can college students participate in solving local community problems as part of their education?</li>
+            </ol>
+          </div>
+        </details>
+        <details class="tile" id="topic-cat-F">
+          <summary>
+            <span class="tile-letter" aria-hidden="true">F</span>
+            <span class="tile-name">Government services and administration</span>
+            <span class="tile-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="tile-body">
+            <ol class="tile-list" start="76">
+          <li>How can citizens find the correct government office for a particular service?</li>
+          <li>How can people track the status of government applications without repeatedly visiting offices?</li>
+          <li>How can government forms be simplified for ordinary citizens?</li>
+          <li>How can citizens avoid making multiple visits to government offices for routine services?</li>
+          <li>How can government service centres reduce waiting times?</li>
+          <li>How can people in rural areas access government services without travelling long distances?</li>
+          <li>How can citizens be informed about documents required before applying for government services?</li>
+          <li>How can complaints submitted to municipal authorities be tracked until resolution?</li>
+          <li>How can government websites become easier to use on mobile phones?</li>
+          <li>How can senior citizens get assistance with online government services?</li>
+          <li>How can public authorities communicate changes in service timings and procedures more effectively?</li>
+          <li>How can people report damaged public infrastructure and receive updates?</li>
+          <li>How can local governments make information about public expenditure easier to understand?</li>
+          <li>How can citizens discover government schemes for which they may be eligible?</li>
+          <li>How can public grievance systems become more accessible to people who are not digitally literate?</li>
+            </ol>
+          </div>
+        </details>
+        <details class="tile" id="topic-cat-G">
+          <summary>
+            <span class="tile-letter" aria-hidden="true">G</span>
+            <span class="tile-name">Women, children and public safety</span>
+            <span class="tile-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="tile-body">
+            <ol class="tile-list" start="91">
+          <li>How can women feel safer while using public transport after dark?</li>
+          <li>How can poorly lit streets and public areas be identified and reported?</li>
+          <li>How can schoolchildren be protected from unsafe road crossings?</li>
+          <li>How can missing children be reported and information circulated responsibly?</li>
+          <li>How can women access information about local support services?</li>
+          <li>How can public spaces become more accessible for parents with infants?</li>
+          <li>How can public transport improve accessibility for pregnant women?</li>
+          <li>How can communities prevent children from being exposed to unsafe online content?</li>
+          <li>How can citizens help improve safety around isolated bus stops?</li>
+          <li>How can public authorities improve the accessibility of emergency helplines?</li>
+            </ol>
+          </div>
+        </details>
+        <details class="tile" id="topic-cat-H">
+          <summary>
+            <span class="tile-letter" aria-hidden="true">H</span>
+            <span class="tile-name">Agriculture and rural development</span>
+            <span class="tile-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="tile-body">
+            <ol class="tile-list" start="101">
+          <li>How can small farmers get timely information about market prices?</li>
+          <li>How can farmers reduce post-harvest wastage of perishable produce?</li>
+          <li>How can small farmers find buyers without depending entirely on intermediaries?</li>
+          <li>How can farmers identify genuine agricultural information and avoid misleading advice?</li>
+          <li>How can rural communities improve access to agricultural equipment?</li>
+          <li>How can farmers get better access to information about government support schemes?</li>
+          <li>How can village-level water resources be managed more effectively?</li>
+          <li>How can rural artisans find customers outside their immediate geographical areas?</li>
+          <li>How can rural students access online educational resources with limited internet connectivity?</li>
+          <li>How can villages improve the collection and disposal of agricultural waste?</li>
+            </ol>
+          </div>
+        </details>
+        <details class="tile" id="topic-cat-I">
+          <summary>
+            <span class="tile-letter" aria-hidden="true">I</span>
+            <span class="tile-name">Public infrastructure and urban development</span>
+            <span class="tile-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="tile-body">
+            <ol class="tile-list" start="111">
+          <li>How can public parks be maintained better with limited municipal budgets?</li>
+          <li>How can unused government buildings be put to productive public use?</li>
+          <li>How can footpaths be made accessible to pedestrians and wheelchair users?</li>
+          <li>How can public seating and resting facilities be improved for elderly citizens?</li>
+          <li>How can railway stations improve passenger navigation and information?</li>
+          <li>How can public bus stops be made more comfortable during extreme weather?</li>
+          <li>How can public streetlights be monitored and repaired more quickly?</li>
+          <li>How can community sports facilities be made accessible to more young people?</li>
+          <li>How can public spaces be made more welcoming to people with disabilities?</li>
+          <li>How can municipal authorities identify and prioritise neglected neighbourhood infrastructure?</li>
+            </ol>
+          </div>
+        </details>
+        <details class="tile" id="topic-cat-J">
+          <summary>
+            <span class="tile-letter" aria-hidden="true">J</span>
+            <span class="tile-name">Consumer protection and financial inclusion</span>
+            <span class="tile-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="tile-body">
+            <ol class="tile-list" start="121">
+          <li>How can ordinary citizens identify fraudulent online payment requests?</li>
+          <li>How can senior citizens be protected from digital banking fraud?</li>
+          <li>How can people report misleading advertisements and consumer complaints?</li>
+          <li>How can citizens find the correct consumer grievance redressal channel?</li>
+          <li>How can small vendors adopt digital payments without being dependent on expensive technology?</li>
+          <li>How can people in rural areas access basic banking services more easily?</li>
+          <li>How can consumers compare the actual cost of loans and financial products?</li>
+          <li>How can citizens become more aware of their consumer rights?</li>
+          <li>How can people avoid fraudulent job advertisements and recruitment scams?</li>
+          <li>How can consumers report overcharging for essential public services?</li>
+            </ol>
+          </div>
+        </details>
+        <details class="tile" id="topic-cat-K">
+          <summary>
+            <span class="tile-letter" aria-hidden="true">K</span>
+            <span class="tile-name">Tourism, heritage and public culture</span>
+            <span class="tile-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="tile-body">
+            <ol class="tile-list" start="131">
+          <li>How can smaller Indian tourist destinations attract visitors without excessive commercialisation?</li>
+          <li>How can historical monuments be better maintained through community participation?</li>
+          <li>How can tourists find reliable information about local public facilities?</li>
+          <li>How can tourist locations reduce littering during peak seasons?</li>
+          <li>How can local handicraft businesses benefit more from tourism?</li>
+          <li>How can public museums attract more students?</li>
+          <li>How can cities improve accessibility for tourists with disabilities?</li>
+          <li>How can local languages and cultural heritage be preserved among younger generations?</li>
+          <li>How can public authorities manage crowds at popular tourist locations?</li>
+          <li>How can tourism create more employment opportunities for local communities?</li>
+            </ol>
+          </div>
+        </details>
+        <details class="tile" id="topic-cat-L">
+          <summary>
+            <span class="tile-letter" aria-hidden="true">L</span>
+            <span class="tile-name">Digital inclusion and technology for public good</span>
+            <span class="tile-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="tile-body">
+            <ol class="tile-list" start="141">
+          <li>How can citizens without smartphones access essential digital government services?</li>
+          <li>How can digital literacy be improved among senior citizens?</li>
+          <li>How can people identify fake news circulating through WhatsApp?</li>
+          <li>How can government information be made accessible in regional languages?</li>
+          <li>How can visually impaired citizens access public websites more easily?</li>
+          <li>How can rural communities access reliable internet connectivity?</li>
+          <li>How can citizens protect their personal information when using public digital services?</li>
+          <li>How can public authorities use AI to answer routine citizen queries?</li>
+          <li>How can people with limited digital skills access online employment services?</li>
+          <li>How can public libraries become centres for digital learning and assistance?</li>
+            </ol>
+          </div>
+        </details>
+        <details class="tile" id="topic-cat-M">
+          <summary>
+            <span class="tile-letter" aria-hidden="true">M</span>
+            <span class="tile-name">Disaster management and emergency preparedness</span>
+            <span class="tile-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="tile-body">
+            <ol class="tile-list" start="151">
+          <li>How can residents receive timely warnings about local flooding?</li>
+          <li>How can communities prepare for heatwaves, particularly for outdoor workers?</li>
+          <li>How can emergency shelters be identified and communicated to citizens?</li>
+          <li>How can local communities coordinate assistance during urban flooding?</li>
+          <li>How can citizens identify unsafe buildings and report structural concerns?</li>
+          <li>How can fire safety awareness be improved in crowded residential areas?</li>
+          <li>How can emergency evacuation plans be communicated in schools and colleges?</li>
+          <li>How can local authorities identify vulnerable people who may need assistance during disasters?</li>
+          <li>How can communities improve preparedness for power outages during extreme weather?</li>
+          <li>How can disaster relief materials be distributed more efficiently at the local level?</li>
+            </ol>
+          </div>
+        </details>
+        <details class="tile" id="topic-cat-N">
+          <summary>
+            <span class="tile-letter" aria-hidden="true">N</span>
+            <span class="tile-name">Employment and public livelihood</span>
+            <span class="tile-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="tile-body">
+            <ol class="tile-list" start="161">
+          <li>How can unemployed graduates find information about government employment opportunities?</li>
+          <li>How can ITI and vocational students connect with local employers?</li>
+          <li>How can public employment exchanges become more useful to young jobseekers?</li>
+          <li>How can informal workers access information about government welfare schemes?</li>
+          <li>How can street vendors access government support without complicated procedures?</li>
+          <li>How can persons with disabilities find suitable employment opportunities?</li>
+          <li>How can government apprenticeship programmes attract more students?</li>
+          <li>How can migrant workers access essential services in the cities where they work?</li>
+          <li>How can local authorities help traditional artisans preserve their livelihoods?</li>
+          <li>How can young people in smaller towns discover self-employment opportunities?</li>
+            </ol>
+          </div>
+        </details>
+        <details class="tile" id="topic-cat-O">
+          <summary>
+            <span class="tile-letter" aria-hidden="true">O</span>
+            <span class="tile-name">Energy and sustainable public services</span>
+            <span class="tile-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="tile-body">
+            <ol class="tile-list" start="171">
+          <li>How can government offices reduce electricity consumption?</li>
+          <li>How can public buildings make better use of rooftop solar energy?</li>
+          <li>How can streetlights reduce electricity consumption without compromising safety?</li>
+          <li>How can residential communities be encouraged to adopt energy-efficient appliances?</li>
+          <li>How can public EV charging facilities be made more accessible?</li>
+          <li>How can government schools reduce their electricity bills?</li>
+          <li>How can citizens report electricity distribution problems more effectively?</li>
+          <li>How can solar-powered facilities improve services in remote villages?</li>
+          <li>How can public institutions reduce their dependence on diesel generators?</li>
+          <li>How can awareness about responsible energy consumption be improved?</li>
+            </ol>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="rules" aria-labelledby="rules-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Rules</p>
+          <h2 class="h2" id="rules-title">Challenge rules</h2>
+        </div>
+        <p class="lead">Expand a section below for the full brief. Each section starts collapsed. Rules are mandatory. Guidelines are recommended practice.</p>
+      </div>
+      <div class="panels">
+
+        <details class="panel" id="rules-students">
+          <summary>
+            <span class="panel-tag">For students</span>
+            <span class="panel-title">AI Chat Guru — Student rules and guidelines</span>
+            <span class="panel-meta" aria-hidden="true">Rules · Guidelines · Judging</span>
+            <span class="panel-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="panel-body">
+            <p class="panel-note">100% free challenge — no registration or participation fee. Certificates for all participants</p>
+            <div class="rule-cols">
+              <div class="rule-col rule-col--rules">
+                <div class="col-head"><h3>Rules</h3><span class="pill pill--rules">Mandatory</span></div>
+                <p class="col-note">These requirements must be followed.</p>
+                <div class="rule-block">
+                  <h4>1. Participation</h4>
+                  <ul>
+                    <li>The challenge is open to individual students only.</li>
+                    <li>Team entries are not permitted.</li>
+                    <li>Each student must select one problem from the official set of 180 topics.</li>
+                    <li>Students from the same college must select distinct topics.</li>
+                    <li>Duplicate topic selection is not permitted.</li>
+                    <li>Each topic may be chosen by only one participant in the challenge.</li>
+                  </ul>
+                </div>
+                <div class="rule-block">
+                  <h4>2. Use of ChatGPT</h4>
+                  <ul>
+                    <li>ChatGPT must be the primary AI tool for the challenge.</li>
+                    <li>The investigation must be conducted through discussion in ChatGPT.</li>
+                    <li>Participants must not upload documents, files, or other attachments.</li>
+                    <li>External sources may be cited only as links within the conversation.</li>
+                    <li>Participants must not assume that ChatGPT’s answers are correct.</li>
+                    <li>Each response should be examined before it is accepted or used.</li>
+                    <li>Questions should be framed neutrally.</li>
+                    <li>Leading or loaded questions should be avoided.</li>
+                    <li>Contributions should be written in complete sentences.</li>
+                    <li>Contributions should be written in formal written English.</li>
+                    <li>Abbreviations, sentence fragments, and conversational phrasing should be avoided.</li>
+                  </ul>
+                </div>
+                <div class="rule-block">
+                  <h4>3. Discussion and Submission — Important</h4>
+                  <ul>
+                    <li>The complete ChatGPT conversation will be the sole submission.</li>
+                    <li>Separate documents, reports, files, or external links will not be accepted as the submission.</li>
+                    <li>Students must submit their work by sharing the ChatGPT conversation link.</li>
+                    <li>The conversation must contain the complete discussion and the final solution.</li>
+                    <li>Once the link has been shared, no further discussion or additions will be considered.</li>
+                    <li>The discussion should stay within a length that ChatGPT can continue reliably.</li>
+                    <li>If ChatGPT requires a new thread before a conclusion, the participant may open a fresh conversation.</li>
+                    <li>The new thread must restate the principal findings of the earlier discussion.</li>
+                    <li>The new thread must complete the remaining investigation and present the final solution.</li>
+                    <li>That new conversation is the one to be submitted.</li>
+                  </ul>
+                </div>
+                <div class="rule-block">
+                  <h4>4. Prizes</h4>
+                  <ul>
+                    <li>First Prize: ₹10,000</li>
+                    <li>Second Prize: ₹5,000</li>
+                    <li>10 additional winners: ₹2,000 each</li>
+                  </ul>
+                </div>
+                <div class="rule-block">
+                  <h4>5. General Conditions</h4>
+                  <ul>
+                    <li>Participation must be individual and independent.</li>
+                    <li>Plagiarism, copying or submitting another participant’s work is not permitted.</li>
+                    <li>The submission deadline is 7 January and results will be announced on 21 January. Further instructions will be communicated by PlacementHub.</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="rule-col rule-col--guide">
+                <div class="col-head"><h3>Guidelines</h3><span class="pill pill--guide">Recommended</span></div>
+                <p class="col-note">These points are recommended practice for a stronger investigation.</p>
+                <div class="rule-block">
+                  <h4>1. Working with ChatGPT</h4>
+                  <ul>
+                    <li>Students are encouraged to ask open-ended questions.</li>
+                    <li>Students are encouraged to explore unfamiliar areas and different perspectives.</li>
+                    <li>AI responses should be questioned, and assumptions should be challenged.</li>
+                    <li>Further lines of enquiry should be pursued, and solutions refined iteratively.</li>
+                    <li>Participants should be prepared to counter-question ChatGPT.</li>
+                    <li>Weak reasoning should be tested with critical thinking.</li>
+                    <li>The discussion should be guided towards a logical conclusion.</li>
+                    <li>Simply accepting or reproducing the first AI answer is discouraged.</li>
+                  </ul>
+                </div>
+                <div class="rule-block">
+                  <h4>2. Preparation and pacing</h4>
+                  <ul>
+                    <li>Participants are encouraged to consult stakeholders relevant to the chosen problem.</li>
+                    <li>This may include public officials and others with first-hand knowledge of the issue.</li>
+                    <li>The discussion should not be completed in a single sitting.</li>
+                    <li>Participants are expected to spread the work over a couple of days.</li>
+                    <li>Returning to the conversation with time to reflect will strengthen the solution.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="judging" id="judging">
+              <div class="col-head"><h3>Judging</h3><span class="pill pill--judge">Scored</span></div>
+              <p class="col-note">How entries are scored. Each criterion carries the weight shown.</p>
+              <div class="judging-grid">
+                <div class="rule-block">
+                  <h4>1. Criteria and weights</h4>
+                  <ul class="weights">
+                    <li><span>Understanding of the problem: 15%</span><span class="wbar" aria-hidden="true"><i style="width:15%"></i></span></li>
+                    <li><span>Research and depth of analysis: 20%</span><span class="wbar" aria-hidden="true"><i style="width:20%"></i></span></li>
+                    <li><span>Critical thinking and exploration of different perspectives: 20%</span><span class="wbar" aria-hidden="true"><i style="width:20%"></i></span></li>
+                    <li><span>Effective and iterative use of ChatGPT: 20%</span><span class="wbar" aria-hidden="true"><i style="width:20%"></i></span></li>
+                    <li><span>Originality, practicality and quality of the proposed solution: 25%</span><span class="wbar" aria-hidden="true"><i style="width:25%"></i></span></li>
+                  </ul>
+                </div>
+                <div class="rule-block">
+                  <h4>2. Decision</h4>
+                  <ul>
+                    <li>Results will be announced on 21 January.</li>
+                    <li>The organisers’ decision regarding evaluation and winners will be final.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="panel" id="rules-colleges">
+          <summary>
+            <span class="panel-tag">For colleges</span>
+            <span class="panel-title">AI Chat Guru — College rules and guidelines</span>
+            <span class="panel-meta" aria-hidden="true">Rules · Guidelines</span>
+            <span class="panel-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="panel-body">
+            <p class="panel-note">100% free AI challenge. Research results are the intellectual property of the participating college.</p>
+            <div class="rule-cols">
+              <div class="rule-col rule-col--rules">
+                <div class="col-head"><h3>Rules</h3><span class="pill pill--rules">Mandatory</span></div>
+                <p class="col-note">Colleges should ensure that participating students observe these requirements.</p>
+                <div class="rule-block">
+                  <h4>1. Participation</h4>
+                  <ul>
+                    <li>Participation is completely free for colleges and students.</li>
+                    <li>There are no registration fees, participation charges, or other costs.</li>
+                    <li>The challenge is open to individual students only.</li>
+                    <li>Team entries are not permitted.</li>
+                  </ul>
+                </div>
+                <div class="rule-block">
+                  <h4>2. Topic Selection</h4>
+                  <ul>
+                    <li>Each student must select one problem from the official set of 180 topics.</li>
+                    <li>Students from the same college must select distinct topics.</li>
+                    <li>Duplicate topic selection is not permitted.</li>
+                    <li>Colleges are expected to ensure that this requirement is observed.</li>
+                    <li>Each topic may be chosen by only one participant in the challenge.</li>
+                    <li>Colleges should ensure students follow the topic-selection process set by PlacementHub.</li>
+                  </ul>
+                </div>
+                <div class="rule-block">
+                  <h4>3. ChatGPT Discussion and Submission — Important</h4>
+                  <ul>
+                    <li>The investigation must be conducted through discussion in ChatGPT.</li>
+                    <li>Participants must not upload documents or other attachments.</li>
+                    <li>External sources may be cited only as links.</li>
+                    <li>Participants must not assume that ChatGPT’s answers are correct.</li>
+                    <li>Questions should be framed neutrally.</li>
+                    <li>The complete ChatGPT conversation will be the sole submission.</li>
+                    <li>Separate documents, reports, files, or external links will not be accepted as the submission.</li>
+                    <li>Students must submit their work by sharing the ChatGPT conversation link.</li>
+                    <li>The conversation must be complete before the link is shared.</li>
+                    <li>No further discussion or additions after submission will be considered.</li>
+                    <li>Contributions should be in complete sentences and in formal written English.</li>
+                    <li>Abbreviations and sentence fragments should be avoided.</li>
+                    <li>If a conversation becomes too long for ChatGPT to continue, a new thread may be started.</li>
+                    <li>The new thread must restate the principal points of the earlier discussion.</li>
+                    <li>The new thread is the one to be submitted.</li>
+                  </ul>
+                </div>
+                <div class="rule-block">
+                  <h4>4. Prizes</h4>
+                  <ul>
+                    <li>First Prize: ₹10,000</li>
+                    <li>Second Prize: ₹5,000</li>
+                    <li>10 additional winners: ₹2,000 each</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="rule-col rule-col--guide">
+                <div class="col-head"><h3>Guidelines</h3><span class="pill pill--guide">Recommended</span></div>
+                <p class="col-note">These points are recommended practice for colleges supporting the challenge.</p>
+                <div class="rule-block">
+                  <h4>1. Role of the College</h4>
+                  <ul>
+                    <li>Circulate the challenge announcement among students.</li>
+                    <li>Encourage participation across departments and academic years.</li>
+                    <li>Share the <a href="#rules-students">student rules and guidelines</a> with interested students.</li>
+                    <li>Ensure that students read those rules before participating.</li>
+                    <li>Nominate a faculty member or institutional contact to coordinate with PlacementHub, if required.</li>
+                    <li>Draw students’ attention to critical questioning of ChatGPT.</li>
+                    <li>Encourage students to spread the discussion over a couple of days.</li>
+                  </ul>
+                </div>
+                <div class="rule-block">
+                  <h4>2. Coordination</h4>
+                  <ul>
+                    <li>PlacementHub will communicate registration, deadlines, and other relevant information to colleges.</li>
+                    <li>Colleges are encouraged to maximise student participation.</li>
+                    <li>Colleges are encouraged to make AI Chat Guru a meaningful campus AI challenge.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--muted" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq-grid">
+      <div class="faq-head">
+        <p class="eyebrow">FAQ</p>
+        <h2 class="h2" id="faq-title">Frequently asked questions</h2>
+        <p class="lead">Quick answers drawn from the rules above. If your question is not here, <a href="mailto:support@PlacementHub.online">write to us</a>.</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Who can take part?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <p>Individual students. Team entries are not permitted, and participation must be individual and independent.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Does it cost anything?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <p>No. There is no registration fee, participation charge or other cost for students or colleges.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do I choose a problem?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <p>Pick one of the 180 topics in the problem bank. Students from the same college must choose different topics, and each topic can be chosen by only one participant. Follow the topic-selection process set by PlacementHub.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What do I submit?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <p>The complete ChatGPT conversation, shared as a link. It is the only submission. Separate documents, reports or files are not accepted, and the conversation must contain the full discussion and your final solution.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I upload files or documents to ChatGPT?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <p>No. Do not upload documents, files or other attachments. External sources can be cited only as links inside the conversation.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What if the conversation becomes too long for ChatGPT?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <p>You may open a fresh conversation. Restate the main findings of the earlier discussion, finish the investigation there and present the final solution. The new conversation is the one you submit.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I keep working after I share the link?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <p>No. Once the link is shared, no further discussion or additions will be considered.</p>
+        </details>
+        <details class="faq-item">
+          <summary>When is the deadline, and when are the results?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <p>The submission deadline is 7 January. Results will be announced on 21 January.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How are entries judged?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <p>Entries are scored on five weighted criteria: understanding of the problem, research and depth of analysis, critical thinking, effective and iterative use of ChatGPT, and the quality of the solution. See <a href="#judging">Judging</a> for the weights.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What can I win?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <p>First prize is ₹10,000, second prize is ₹5,000 and ten more winners receive ₹2,000 each. Certificates are provided to all participants.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Who owns the research?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <p>Research results are the intellectual property of the participating college.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Who do I contact with a question?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <p>Email <a href="mailto:support@PlacementHub.online">support@PlacementHub.online</a> or message PlacementHub on WhatsApp. Both links are at the bottom of this page.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-card">
+        <div>
+          <h2 id="contact-title">Bring this AI challenge to your campus</h2>
+          <p>Encourage students to join AI Chat Guru and build a skill that stands out in placements and careers. For queries or campus coordination, contact PlacementHub.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:support@PlacementHub.online">Email
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
+          </a>
+          <a class="btn btn-ghost" href="https://wa.me/917249072620" target="_blank" rel="noopener noreferrer">WhatsApp
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-5.2A8.5 8.5 0 1 1 21 11.5z"></path></svg>
+          </a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/company/placementhubonline/" target="_blank" rel="noopener noreferrer">LinkedIn
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10v7"></path><path d="M7 7v.01"></path><path d="M11 17v-4a3 3 0 0 1 6 0v4"></path><path d="M11 10v7"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-id">
+      <p class="footer-org">PlacementHub Solutions</p>
+      <p class="footer-op">PlacementHub is a platform operated by PlacementHub Solutions, Pune, Maharashtra, India.</p>
+      <address class="footer-address">Que Spaces, Awfis, Magarpatta, Pune - 411028, Maharashtra, India</address>
+    </div>
+    <div>
+      <h2 class="footer-h">Contact</h2>
+      <ul>
+        <li><a href="mailto:support@PlacementHub.online">support@PlacementHub.online</a></li>
+        <li><a href="tel:+917249072620">+91 724 907 2620</a></li>
+        <li><a href="https://wa.me/917249072620" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+        <li><a href="https://www.linkedin.com/company/placementhubonline/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+    </div>
+    <nav aria-label="Footer">
+      <h2 class="footer-h">Explore</h2>
+      <ul>
+        <li><a href="/platform/">Platform</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/students/">Students</a></li>
+        <li><a href="/colleges/">Colleges</a></li>
+        <li><a href="/employers/">Employers</a></li>
+        <li><a href="/resources/">Resources</a></li>
+        <li><a href="/competition/">Bizathon</a></li>
+        <li><a href="/ai-chat-guru/">AI Chat Guru</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+      <h2 class="footer-h footer-h--second">More</h2>
+      <ul>
+        <li><a href="https://placementhubsupport-coder.github.io/PlacementHub-AI-Lab/" target="_blank" rel="noopener noreferrer">AI Roadmap</a></li>
+        <li><a href="/privacy.html">Privacy Policy</a></li>
+        <li><a href="/terms.html">Terms &amp; Conditions</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p class="footer-notice">AI Chat Guru is an independent PlacementHub initiative. It is not affiliated with, endorsed by or sponsored by OpenAI. ChatGPT is a trademark of OpenAI.</p>
+    <p class="footer-copy">© 2026 PlacementHub Solutions. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var header = document.querySelector('.site-header');
+  var menuBtn = document.querySelector('.menu-btn');
+  var nav = document.getElementById('site-menu');
+
+  function setMenu(open) {
+    nav.classList.toggle('is-open', open);
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+
+  menuBtn.addEventListener('click', function () {
+    setMenu(!nav.classList.contains('is-open'));
+  });
+
+  nav.addEventListener('click', function (e) {
+    if (e.target.closest('a')) setMenu(false);
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('is-open')) {
+      setMenu(false);
+      menuBtn.focus();
+    }
+  });
+
+  document.addEventListener('click', function (e) {
+    if (nav.classList.contains('is-open') && !header.contains(e.target)) setMenu(false);
+  });
+
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 960) setMenu(false);
+  });
+
+  var jump = document.querySelector('.jump-inner');
+  var jumpLinks = Array.prototype.slice.call(document.querySelectorAll('.jump a'));
+  var jumpTargets = jumpLinks.map(function (a) {
+    return document.querySelector(a.getAttribute('href'));
+  });
+
+  function updateJump() {
+    var headerH = header.offsetHeight;
+    var jumpH = document.querySelector('.jump').offsetHeight;
+    var line = window.scrollY + headerH + jumpH + 48;
+    var current = null;
+    jumpTargets.forEach(function (section) {
+      if (section && section.getBoundingClientRect().top + window.scrollY <= line) current = section;
+    });
+    jumpLinks.forEach(function (a) {
+      var on = current && a.getAttribute('href') === '#' + current.id;
+      a.classList.toggle('is-active', !!on);
+      if (on) a.setAttribute('aria-current', 'location');
+      else a.removeAttribute('aria-current');
+    });
+  }
+
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function () {
+      updateJump();
+      ticking = false;
+    });
+  }, { passive: true });
+  updateJump();
+
+  function accordion(selector) {
+    var items = Array.prototype.slice.call(document.querySelectorAll(selector));
+    items.forEach(function (item) {
+      item.addEventListener('toggle', function () {
+        if (!item.open) return;
+        items.forEach(function (other) {
+          if (other !== item) other.open = false;
+        });
+      });
+    });
+  }
+  accordion('.tile');
+  accordion('.faq-item');
+
+  function openAncestors(target) {
+    var el = target;
+    while (el) {
+      if (el.tagName === 'DETAILS') el.open = true;
+      el = el.parentElement;
+    }
+  }
+
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('a[href^="#"]');
+    if (!link) return;
+    var id = link.getAttribute('href').slice(1);
+    var target = id && document.getElementById(id);
+    if (target) openAncestors(target);
+  });
+
+  if (location.hash) {
+    var initial = document.getElementById(location.hash.slice(1));
+    if (initial) openAncestors(initial);
+  }
+})();
+</script>
 </body>
 </html>
