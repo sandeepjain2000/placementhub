@@ -337,6 +337,30 @@
   color: var(--gg-accent);
   font-size: 0.95rem;
 }
+.gg-split {
+  margin: 0 0 1.5rem;
+  padding: 1rem 1.05rem 0.35rem;
+  border: 1px solid var(--gg-line);
+  border-radius: 10px;
+  background: #fff;
+}
+.gg-split--guide {
+  background: #f7fbfa;
+  border-color: #d7ebe7;
+}
+.gg-split-title {
+  margin: 0 0 0.3rem;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--gg-ink);
+}
+.gg-split-note {
+  margin: 0 0 1rem;
+  color: var(--gg-muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
 .gg-rule-block { margin: 0 0 1.25rem; }
 .gg-rule-block:last-child { margin-bottom: 0; }
 .gg-rule-block h3 {
