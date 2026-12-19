@@ -343,6 +343,8 @@
   line-height: 1.55;
 }
 .gg-rule-block li { margin: 0 0 0.4rem; }
+.gg-rule-block li:nth-child(odd) { color: #2c3848; }
+.gg-rule-block li:nth-child(even) { color: #465466; }
 .gg-rule-block a {
   color: var(--gg-accent);
   text-decoration: underline;
