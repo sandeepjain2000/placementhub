@@ -250,6 +250,10 @@
   color: var(--gg-body);
   line-height: 1.5;
 }
+.gg-questions li:nth-child(even) {
+  background: var(--gg-tint);
+  border-color: #99f6e4;
+}
 
 .gg-panel {
   border: 1px solid var(--gg-line);
