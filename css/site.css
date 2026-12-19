@@ -838,11 +838,11 @@
 .nav-links a[href="/competition/"]:hover {
   color: var(--primary-700);
 }
-.nav-links a[href="/gpt-guru/"] {
+.nav-links a[href="/ai-chat-guru/"] {
   color: #0f766e;
   font-size: 1rem;
 }
-.nav-links a[href="/gpt-guru/"]:hover {
+.nav-links a[href="/ai-chat-guru/"]:hover {
   color: #115e59;
 }
 .nav-links a[aria-current="page"] {
@@ -850,7 +850,7 @@
   text-decoration: underline;
   text-underline-offset: 3px;
 }
-.nav-links a[href="/gpt-guru/"][aria-current="page"] {
+.nav-links a[href="/ai-chat-guru/"][aria-current="page"] {
   color: #115e59;
 }
 
