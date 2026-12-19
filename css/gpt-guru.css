@@ -203,8 +203,17 @@
   font-size: 0.95rem;
 }
 .gg-topic-list li {
-  margin: 0 0 0.4rem;
-  padding-left: 0.15rem;
+  margin: 0 0 0.15rem;
+  padding: 0.28rem 0.45rem 0.28rem 0.15rem;
+  border-radius: 6px;
+}
+.gg-topic-list li:nth-child(odd) {
+  color: #2c3848;
+  background: transparent;
+}
+.gg-topic-list li:nth-child(even) {
+  color: #465466;
+  background: #f4fbf9;
 }
 .gg-topic-list li::marker {
   color: var(--gg-accent);
