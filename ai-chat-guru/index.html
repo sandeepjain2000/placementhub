@@ -351,6 +351,11 @@ section[id],#judging,.panel[id],.tile[id]{scroll-margin-top:calc(var(--header-h)
   *,*::before,*::after{animation-duration:0.01ms !important;animation-iteration-count:1 !important;transition-duration:0.01ms !important}
   .caret{animation:none}
 }
+
+/* Footer links flow in rows instead of one long column */
+.footer-grid nav ul{display:flex;flex-wrap:wrap;gap:8px 22px}
+.footer-h--second{margin-top:18px}
+@media(max-width:640px){.footer-grid ul{display:flex;flex-wrap:wrap;gap:8px 22px}.footer-grid{gap:24px}}
 </style>
 </head>
 <body>
