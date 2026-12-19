@@ -375,9 +375,22 @@
   color: var(--gg-body);
   line-height: 1.55;
 }
-.gg-rule-block li { margin: 0 0 0.35rem; }
-.gg-rule-block li:nth-child(odd) { color: #2c3848; }
-.gg-rule-block li:nth-child(even) { color: #465466; }
+.gg-rule-block li {
+  margin: 0 0 0.18rem;
+  padding: 0.28rem 0.5rem 0.28rem 0.2rem;
+  border-radius: 6px;
+}
+.gg-rule-block li:nth-child(odd) {
+  color: #2c3848;
+  background: transparent;
+}
+.gg-rule-block li:nth-child(even) {
+  color: #3f4d5c;
+  background: #eef8f5;
+}
+.gg-split--guide .gg-rule-block li:nth-child(even) {
+  background: #e3f3ef;
+}
 @media (min-width: 981px) {
   .gg-rule-block li,
   .gg-questions li,
