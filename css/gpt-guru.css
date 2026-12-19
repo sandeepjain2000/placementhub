@@ -222,6 +222,10 @@
   background: #fff;
   padding: 1.1rem 1.15rem;
 }
+.gg-hl:nth-child(even) {
+  background: var(--gg-tint);
+  border-color: #99f6e4;
+}
 .gg-hl strong {
   display: block;
   margin: 0 0 0.35rem;
