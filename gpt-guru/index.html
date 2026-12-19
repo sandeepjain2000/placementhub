@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/css/site.css?v=20261219j" />
-  <link rel="stylesheet" href="/css/gpt-guru.css?v=20261219l" />
+  <link rel="stylesheet" href="/css/gpt-guru.css?v=20261219n" />
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
@@ -48,9 +48,12 @@
       <div class="gg-hero-inner">
         <div class="gg-hero-copy">
           <p class="gg-kicker">AI hackathon · 100% free</p>
-          <h1>GPT Guru — <span>The AI Problem-Solving Hackathon</span></h1>
+          <h1 class="gg-hero-title">
+            <span class="gg-hero-name">GPT Guru</span>
+            <span class="gg-hero-sub">The AI Problem-Solving Hackathon</span>
+          </h1>
+          <p class="gg-hero-hook">You use ChatGPT. But how well can you really use it?</p>
           <p class="gg-hero-lead">
-            You use ChatGPT. But how well can you really use it?
             GPT Guru is a free AI hackathon where students pick a real-world problem, push ChatGPT hard, and ship a sharper solution through better questions — not shortcuts.
           </p>
           <div class="gg-hero-actions">
@@ -126,22 +129,33 @@
         <p class="gg-lead">Built for colleges and students who want an AI hackathon that rewards critical thinking, research and real problem-solving.</p>
         <div class="gg-highlights">
           <article class="gg-hl">
-            <strong>180 problem tracks</strong>
-            <span>Choose from 180 civic and public-service problems across 15 categories — then go deep.</span>
+            <span class="gg-hl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><path d="M8 9h8"/><path d="M8 13h5"/></svg></span>
+            <strong>180</strong>
+            <em>Problem tracks</em>
+            <span>15 categories of real-world challenges.</span>
           </article>
           <article class="gg-hl">
-            <strong>Solo hackathon</strong>
-            <span>Individual participation only — you own the problem end to end.</span>
+            <span class="gg-hl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.2"/><path d="M5 19c1.4-3 3.8-4.5 7-4.5s5.6 1.5 7 4.5"/></svg></span>
+            <strong>Solo</strong>
+            <em>Individual participation</em>
+            <span>Your investigation. Your solution.</span>
+          </article>
+          <article class="gg-hl gg-hl--prize">
+            <span class="gg-hl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0V4z"/><path d="M8 6H5a3 3 0 0 0 3 4"/><path d="M16 6h3a3 3 0 0 1-3 4"/><path d="M12 12v3"/><path d="M9 19h6"/><path d="M10 15h4v4h-4z"/></svg></span>
+            <strong>₹10,000</strong>
+            <em>First prize</em>
+            <span>Plus additional winners.</span>
           </article>
           <article class="gg-hl">
-            <strong>First prize ₹10,000</strong>
-            <span>Plus second prize and additional winners — see the hackathon rules.</span>
-          </article>
-          <article class="gg-hl">
-            <strong>100% free</strong>
-            <span>No registration fee and no hidden charges for colleges or students.</span>
+            <span class="gg-hl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7 10 17l-5-5"/></svg></span>
+            <strong>Free</strong>
+            <em>No participation fees</em>
+            <span>For students and colleges.</span>
           </article>
         </div>
+        <p class="gg-section-action">
+          <a class="btn btn-primary" href="#topics">Explore the problem bank</a>
+        </p>
       </div>
     </section>
 
@@ -158,9 +172,17 @@
             </span>
           </summary>
           <div class="gg-panel-body">
-            <p class="gg-topics-intro">Pick one problem for the hackathon. Each topic is intended for a single participant.</p>
-            <div class="gg-topic-cat" id="topic-cat-A">
-              <h3 class="gg-topic-cat-title">A. Transport, traffic and road safety <span>(15)</span></h3>
+            <p class="gg-topics-intro">Pick one problem for the hackathon. Each topic is intended for a single participant. Select a category to view its problems.</p>
+            <div class="gg-topic-grid">
+            <details class="gg-topic-tile" id="topic-cat-A">
+              <summary>
+                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16h16"/><path d="M6 16V9l3-4h6l3 4v7"/><circle cx="8" cy="16" r="1.6"/><circle cx="16" cy="16" r="1.6"/></svg></span>
+                <span class="gg-topic-meta">
+                  <span class="gg-topic-letter">A</span>
+                  <span class="gg-topic-name">Transport, traffic and road safety</span>
+                </span>
+                <span class="gg-topic-count">15 problems</span>
+              </summary>
               <ol class="gg-topic-list" start="1">
                 <li>How can traffic congestion outside schools and colleges be reduced?</li>
                 <li>How can cities improve the punctuality of public buses?</li>
@@ -178,9 +200,16 @@
                 <li>How can emergency vehicles get through congested urban roads more quickly?</li>
                 <li>How can public parking spaces be allocated and used more efficiently?</li>
               </ol>
-            </div>
-            <div class="gg-topic-cat" id="topic-cat-B">
-              <h3 class="gg-topic-cat-title">B. Waste management and cleanliness <span>(15)</span></h3>
+            </details>
+            <details class="gg-topic-tile" id="topic-cat-B">
+              <summary>
+                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"/><path d="M9 7V5h6v2"/><path d="M6 7l1 13h10l1-13"/></svg></span>
+                <span class="gg-topic-meta">
+                  <span class="gg-topic-letter">B</span>
+                  <span class="gg-topic-name">Waste management and cleanliness</span>
+                </span>
+                <span class="gg-topic-count">15 problems</span>
+              </summary>
               <ol class="gg-topic-list" start="16">
                 <li>How can households be encouraged to segregate wet and dry waste?</li>
                 <li>How can municipal authorities improve door-to-door garbage collection?</li>
@@ -198,9 +227,16 @@
                 <li>How can citizens be encouraged to stop littering in parks and tourist locations?</li>
                 <li>How can waste collection be made more efficient in informal settlements?</li>
               </ol>
-            </div>
-            <div class="gg-topic-cat" id="topic-cat-C">
-              <h3 class="gg-topic-cat-title">C. Water, sanitation and environment <span>(15)</span></h3>
+            </details>
+            <details class="gg-topic-tile" id="topic-cat-C">
+              <summary>
+                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.2 6 10a6 6 0 1 1-12 0c0-3.8 6-10 6-10z"/></svg></span>
+                <span class="gg-topic-meta">
+                  <span class="gg-topic-letter">C</span>
+                  <span class="gg-topic-name">Water, sanitation and environment</span>
+                </span>
+                <span class="gg-topic-count">15 problems</span>
+              </summary>
               <ol class="gg-topic-list" start="31">
                 <li>How can residential societies reduce water wastage?</li>
                 <li>How can water leakages in public pipelines be identified faster?</li>
@@ -218,9 +254,16 @@
                 <li>How can water conservation be encouraged in government institutions?</li>
                 <li>How can local communities prevent sewage from entering lakes and rivers?</li>
               </ol>
-            </div>
-            <div class="gg-topic-cat" id="topic-cat-D">
-              <h3 class="gg-topic-cat-title">D. Public healthcare and wellbeing <span>(15)</span></h3>
+            </details>
+            <details class="gg-topic-tile" id="topic-cat-D">
+              <summary>
+                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10z"/></svg></span>
+                <span class="gg-topic-meta">
+                  <span class="gg-topic-letter">D</span>
+                  <span class="gg-topic-name">Public healthcare and wellbeing</span>
+                </span>
+                <span class="gg-topic-count">15 problems</span>
+              </summary>
               <ol class="gg-topic-list" start="46">
                 <li>How can government hospitals reduce waiting times for outpatient consultations?</li>
                 <li>How can patients find information about available facilities in government hospitals?</li>
@@ -238,9 +281,16 @@
                 <li>How can emergency first-aid awareness be increased in residential communities?</li>
                 <li>How can patients and attendants receive better guidance inside large government hospitals?</li>
               </ol>
-            </div>
-            <div class="gg-topic-cat" id="topic-cat-E">
-              <h3 class="gg-topic-cat-title">E. Government education and student services <span>(15)</span></h3>
+            </details>
+            <details class="gg-topic-tile" id="topic-cat-E">
+              <summary>
+                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V6l8-3 8 3v13"/><path d="M9 19v-6h6v6"/></svg></span>
+                <span class="gg-topic-meta">
+                  <span class="gg-topic-letter">E</span>
+                  <span class="gg-topic-name">Government education and student services</span>
+                </span>
+                <span class="gg-topic-count">15 problems</span>
+              </summary>
               <ol class="gg-topic-list" start="61">
                 <li>How can government schools improve student attendance?</li>
                 <li>How can students in rural schools get access to quality digital learning resources?</li>
@@ -258,9 +308,16 @@
                 <li>How can public libraries attract more young readers?</li>
                 <li>How can college students participate in solving local community problems as part of their education?</li>
               </ol>
-            </div>
-            <div class="gg-topic-cat" id="topic-cat-F">
-              <h3 class="gg-topic-cat-title">F. Government services and administration <span>(15)</span></h3>
+            </details>
+            <details class="gg-topic-tile" id="topic-cat-F">
+              <summary>
+                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V9l6-4 6 4v11"/><path d="M10 20v-5h4v5"/></svg></span>
+                <span class="gg-topic-meta">
+                  <span class="gg-topic-letter">F</span>
+                  <span class="gg-topic-name">Government services and administration</span>
+                </span>
+                <span class="gg-topic-count">15 problems</span>
+              </summary>
               <ol class="gg-topic-list" start="76">
                 <li>How can citizens find the correct government office for a particular service?</li>
                 <li>How can people track the status of government applications without repeatedly visiting offices?</li>
@@ -278,9 +335,16 @@
                 <li>How can citizens discover government schemes for which they may be eligible?</li>
                 <li>How can public grievance systems become more accessible to people who are not digitally literate?</li>
               </ol>
-            </div>
-            <div class="gg-topic-cat" id="topic-cat-G">
-              <h3 class="gg-topic-cat-title">G. Women, children and public safety <span>(10)</span></h3>
+            </details>
+            <details class="gg-topic-tile" id="topic-cat-G">
+              <summary>
+                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.5 3 7.4 7 9 4-1.6 7-4.5 7-9V6l-7-3z"/></svg></span>
+                <span class="gg-topic-meta">
+                  <span class="gg-topic-letter">G</span>
+                  <span class="gg-topic-name">Women, children and public safety</span>
+                </span>
+                <span class="gg-topic-count">10 problems</span>
+              </summary>
               <ol class="gg-topic-list" start="91">
                 <li>How can women feel safer while using public transport after dark?</li>
                 <li>How can poorly lit streets and public areas be identified and reported?</li>
@@ -293,9 +357,16 @@
                 <li>How can citizens help improve safety around isolated bus stops?</li>
                 <li>How can public authorities improve the accessibility of emergency helplines?</li>
               </ol>
-            </div>
-            <div class="gg-topic-cat" id="topic-cat-H">
-              <h3 class="gg-topic-cat-title">H. Agriculture and rural development <span>(10)</span></h3>
+            </details>
+            <details class="gg-topic-tile" id="topic-cat-H">
+              <summary>
+                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V9"/><path d="M12 9c-4 0-7-2.5-7-6 4 0 7 2.5 7 6z"/><path d="M12 13c4 0 7-2.5 7-6-4 0-7 2.5-7 6z"/></svg></span>
+                <span class="gg-topic-meta">
+                  <span class="gg-topic-letter">H</span>
+                  <span class="gg-topic-name">Agriculture and rural development</span>
+                </span>
+                <span class="gg-topic-count">10 problems</span>
+              </summary>
               <ol class="gg-topic-list" start="101">
                 <li>How can small farmers get timely information about market prices?</li>
                 <li>How can farmers reduce post-harvest wastage of perishable produce?</li>
@@ -308,9 +379,16 @@
                 <li>How can rural students access online educational resources with limited internet connectivity?</li>
                 <li>How can villages improve the collection and disposal of agricultural waste?</li>
               </ol>
-            </div>
-            <div class="gg-topic-cat" id="topic-cat-I">
-              <h3 class="gg-topic-cat-title">I. Public infrastructure and urban development <span>(10)</span></h3>
+            </details>
+            <details class="gg-topic-tile" id="topic-cat-I">
+              <summary>
+                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V8l8-4 8 4v12"/><path d="M9 20v-6h6v6"/><path d="M4 20h16"/></svg></span>
+                <span class="gg-topic-meta">
+                  <span class="gg-topic-letter">I</span>
+                  <span class="gg-topic-name">Public infrastructure and urban development</span>
+                </span>
+                <span class="gg-topic-count">10 problems</span>
+              </summary>
               <ol class="gg-topic-list" start="111">
                 <li>How can public parks be maintained better with limited municipal budgets?</li>
                 <li>How can unused government buildings be put to productive public use?</li>
@@ -323,9 +401,16 @@
                 <li>How can public spaces be made more welcoming to people with disabilities?</li>
                 <li>How can municipal authorities identify and prioritise neglected neighbourhood infrastructure?</li>
               </ol>
-            </div>
-            <div class="gg-topic-cat" id="topic-cat-J">
-              <h3 class="gg-topic-cat-title">J. Consumer protection and financial inclusion <span>(10)</span></h3>
+            </details>
+            <details class="gg-topic-tile" id="topic-cat-J">
+              <summary>
+                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/><path d="M7 14h4"/></svg></span>
+                <span class="gg-topic-meta">
+                  <span class="gg-topic-letter">J</span>
+                  <span class="gg-topic-name">Consumer protection and financial inclusion</span>
+                </span>
+                <span class="gg-topic-count">10 problems</span>
+              </summary>
               <ol class="gg-topic-list" start="121">
                 <li>How can ordinary citizens identify fraudulent online payment requests?</li>
                 <li>How can senior citizens be protected from digital banking fraud?</li>
@@ -338,9 +423,16 @@
                 <li>How can people avoid fraudulent job advertisements and recruitment scams?</li>
                 <li>How can consumers report overcharging for essential public services?</li>
               </ol>
-            </div>
-            <div class="gg-topic-cat" id="topic-cat-K">
-              <h3 class="gg-topic-cat-title">K. Tourism, heritage and public culture <span>(10)</span></h3>
+            </details>
+            <details class="gg-topic-tile" id="topic-cat-K">
+              <summary>
+                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.2"/></svg></span>
+                <span class="gg-topic-meta">
+                  <span class="gg-topic-letter">K</span>
+                  <span class="gg-topic-name">Tourism, heritage and public culture</span>
+                </span>
+                <span class="gg-topic-count">10 problems</span>
+              </summary>
               <ol class="gg-topic-list" start="131">
                 <li>How can smaller Indian tourist destinations attract visitors without excessive commercialisation?</li>
                 <li>How can historical monuments be better maintained through community participation?</li>
@@ -353,9 +445,16 @@
                 <li>How can public authorities manage crowds at popular tourist locations?</li>
                 <li>How can tourism create more employment opportunities for local communities?</li>
               </ol>
-            </div>
-            <div class="gg-topic-cat" id="topic-cat-L">
-              <h3 class="gg-topic-cat-title">L. Digital inclusion and technology for public good <span>(10)</span></h3>
+            </details>
+            <details class="gg-topic-tile" id="topic-cat-L">
+              <summary>
+                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="12" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></span>
+                <span class="gg-topic-meta">
+                  <span class="gg-topic-letter">L</span>
+                  <span class="gg-topic-name">Digital inclusion and technology for public good</span>
+                </span>
+                <span class="gg-topic-count">10 problems</span>
+              </summary>
               <ol class="gg-topic-list" start="141">
                 <li>How can citizens without smartphones access essential digital government services?</li>
                 <li>How can digital literacy be improved among senior citizens?</li>
@@ -368,9 +467,16 @@
                 <li>How can people with limited digital skills access online employment services?</li>
                 <li>How can public libraries become centres for digital learning and assistance?</li>
               </ol>
-            </div>
-            <div class="gg-topic-cat" id="topic-cat-M">
-              <h3 class="gg-topic-cat-title">M. Disaster management and emergency preparedness <span>(10)</span></h3>
+            </details>
+            <details class="gg-topic-tile" id="topic-cat-M">
+              <summary>
+                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3"/><path d="M12 18v3"/><path d="M4.9 6.5 7 8.6"/><path d="M17 15.4l2.1 2.1"/><path d="M3 12h3"/><path d="M18 12h3"/><circle cx="12" cy="12" r="3.2"/></svg></span>
+                <span class="gg-topic-meta">
+                  <span class="gg-topic-letter">M</span>
+                  <span class="gg-topic-name">Disaster management and emergency preparedness</span>
+                </span>
+                <span class="gg-topic-count">10 problems</span>
+              </summary>
               <ol class="gg-topic-list" start="151">
                 <li>How can residents receive timely warnings about local flooding?</li>
                 <li>How can communities prepare for heatwaves, particularly for outdoor workers?</li>
@@ -383,9 +489,16 @@
                 <li>How can communities improve preparedness for power outages during extreme weather?</li>
                 <li>How can disaster relief materials be distributed more efficiently at the local level?</li>
               </ol>
-            </div>
-            <div class="gg-topic-cat" id="topic-cat-N">
-              <h3 class="gg-topic-cat-title">N. Employment and public livelihood <span>(10)</span></h3>
+            </details>
+            <details class="gg-topic-tile" id="topic-cat-N">
+              <summary>
+                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5h8v2"/><path d="M3 12h18"/></svg></span>
+                <span class="gg-topic-meta">
+                  <span class="gg-topic-letter">N</span>
+                  <span class="gg-topic-name">Employment and public livelihood</span>
+                </span>
+                <span class="gg-topic-count">10 problems</span>
+              </summary>
               <ol class="gg-topic-list" start="161">
                 <li>How can unemployed graduates find information about government employment opportunities?</li>
                 <li>How can ITI and vocational students connect with local employers?</li>
@@ -398,9 +511,16 @@
                 <li>How can local authorities help traditional artisans preserve their livelihoods?</li>
                 <li>How can young people in smaller towns discover self-employment opportunities?</li>
               </ol>
-            </div>
-            <div class="gg-topic-cat" id="topic-cat-O">
-              <h3 class="gg-topic-cat-title">O. Energy and sustainable public services <span>(10)</span></h3>
+            </details>
+            <details class="gg-topic-tile" id="topic-cat-O">
+              <summary>
+                <span class="gg-topic-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 10-14h-7l0-6z"/></svg></span>
+                <span class="gg-topic-meta">
+                  <span class="gg-topic-letter">O</span>
+                  <span class="gg-topic-name">Energy and sustainable public services</span>
+                </span>
+                <span class="gg-topic-count">10 problems</span>
+              </summary>
               <ol class="gg-topic-list" start="171">
                 <li>How can government offices reduce electricity consumption?</li>
                 <li>How can public buildings make better use of rooftop solar energy?</li>
@@ -413,9 +533,63 @@
                 <li>How can public institutions reduce their dependence on diesel generators?</li>
                 <li>How can awareness about responsible energy consumption be improved?</li>
               </ol>
+            </details>
             </div>
           </div>
         </details>
+      </div>
+    </section>
+
+    <section class="gg-section" id="participate">
+      <div class="gg-wrap">
+        <h2 class="gg-title">How to participate</h2>
+        <p class="gg-lead">Four steps take a student from topic selection to a complete ChatGPT submission.</p>
+        <ol class="gg-steps">
+          <li>
+            <span class="gg-step-num">01</span>
+            <strong>Choose one topic</strong>
+            <span>Select a single problem from the official bank of 180 topics.</span>
+          </li>
+          <li>
+            <span class="gg-step-num">02</span>
+            <strong>Investigate with ChatGPT</strong>
+            <span>Conduct the discussion in ChatGPT and question each response.</span>
+          </li>
+          <li>
+            <span class="gg-step-num">03</span>
+            <strong>Submit the conversation</strong>
+            <span>Share the complete ChatGPT conversation link as the sole submission.</span>
+          </li>
+          <li>
+            <span class="gg-step-num">04</span>
+            <strong>Evaluation</strong>
+            <span>Entries are judged on understanding, analysis, critical thinking and solution quality.</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="gg-section gg-section--muted" id="prizes">
+      <div class="gg-wrap">
+        <h2 class="gg-title">Prizes</h2>
+        <p class="gg-lead">Winning students receive cash prizes. Certificates are provided to all participants.</p>
+        <div class="gg-prizes">
+          <article class="gg-prize gg-prize--first">
+            <span class="gg-prize-rank">First prize</span>
+            <strong>₹10,000</strong>
+          </article>
+          <article class="gg-prize">
+            <span class="gg-prize-rank">Second prize</span>
+            <strong>₹5,000</strong>
+          </article>
+          <article class="gg-prize">
+            <span class="gg-prize-rank">10 additional winners</span>
+            <strong>₹2,000 each</strong>
+          </article>
+        </div>
+        <p class="gg-section-action">
+          <a class="btn btn-primary" href="#rules">Read the hackathon rules</a>
+        </p>
       </div>
     </section>
 
@@ -424,7 +598,8 @@
         <h2 class="gg-title">Hackathon rules</h2>
         <p class="gg-lead">Expand a section below for the full brief. Each section starts collapsed. Rules are mandatory. Guidelines are recommended practice.</p>
 
-        <details class="gg-panel" id="rules-students">
+        <div class="gg-rules-grid">
+        <details class="gg-panel gg-panel--students" id="rules-students">
           <summary>
             <span class="gg-panel-summary">
               <span class="gg-panel-kicker">For students</span>
@@ -546,7 +721,7 @@
           </div>
         </details>
 
-        <details class="gg-panel" id="rules-colleges">
+        <details class="gg-panel gg-panel--colleges" id="rules-colleges">
           <summary>
             <span class="gg-panel-summary">
               <span class="gg-panel-kicker">For colleges</span>
@@ -641,6 +816,7 @@
             </div>
           </div>
         </details>
+        </div>
       </div>
     </section>
 
