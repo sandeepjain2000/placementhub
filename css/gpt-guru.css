@@ -781,6 +781,5 @@
 }
 .gg-faq-item > p a { color: var(--gg-accent); text-decoration: underline; text-underline-offset: 3px; }
 
-/* Trademark notice */
-.gg-notice { padding: 1.25rem 0 1.75rem; background: #fff; border-top: 1px solid var(--gg-line); }
-.gg-notice p { margin: 0; max-width: var(--gg-measure); font-size: 0.85rem; line-height: 1.55; color: var(--gg-muted); }
+
+.footer-notice { margin: 0 0 0.6rem; font-size: 0.875rem; line-height: 1.5; color: var(--text-secondary); text-align: center; }
