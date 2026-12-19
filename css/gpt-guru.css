@@ -13,8 +13,8 @@
   --gg-gold-soft: #fff7ed;
   --gg-measure: 70ch;
 }
-.gg-page section[id] { scroll-margin-top: 8.5rem; }
-@media (max-width: 800px) { .gg-page section[id] { scroll-margin-top: 15rem; } }
+.gg-page section[id] { scroll-margin-top: calc(var(--gg-header-h, 7.5rem) + 3.25rem); }
+
 
 .gg-wrap {
   max-width: var(--content-max);
@@ -115,7 +115,7 @@
   max-width: none;
 }
 .gg-page .btn-primary {
-  background: linear-gradient(135deg, var(--gg-accent-dark), var(--gg-accent-mid));
+  background: linear-gradient(135deg, var(--gg-accent-dark), var(--gg-accent));
   color: #fff;
   border: none;
 }
@@ -144,15 +144,6 @@
   border: 1px solid var(--gg-line);
   box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1);
   background: #0f172a;
-}
-.gg-hero-brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.75rem;
-  padding: 0.55rem 0.9rem;
-  border: 1px solid var(--gg-line);
-  border-radius: 12px;
-  background: #fff;
 }
 .gg-hero-visual img {
   display: block;
@@ -183,16 +174,6 @@
 .gg-tool-copy .gg-title {
   margin-bottom: 0.55rem;
   font-size: clamp(1.25rem, 2.2vw, 1.55rem);
-}
-.gg-tool-blossom {
-  width: 2.4rem;
-  height: 2.4rem;
-  display: block;
-}
-.gg-tool-wordmark {
-  width: 7.5rem;
-  height: auto;
-  display: block;
 }
 
 .gg-topics-intro {
@@ -691,3 +672,33 @@
   .gg-hero { padding-top: 2rem; }
   .gg-hero-name { font-size: clamp(2.3rem, 12vw, 3.1rem); }
 }
+
+/* In-page jump menu: sticks under the site header, scrolls sideways on small screens */
+.gg-jump {
+  position: sticky;
+  top: var(--gg-header-h, 4.5rem);
+  z-index: 30;
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid var(--gg-line);
+}
+.gg-jump-inner {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 var(--content-pad);
+  display: flex;
+  gap: 0.35rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.gg-jump-inner::-webkit-scrollbar { display: none; }
+.gg-jump a {
+  flex: none;
+  padding: 0.7rem 0.85rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--gg-body);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+.gg-jump a:hover { color: var(--gg-accent-dark); border-bottom-color: var(--gg-accent-mid); }
+.gg-jump a:focus-visible { outline: 2px solid var(--gg-accent); outline-offset: -2px; }
