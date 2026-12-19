@@ -29,3 +29,6 @@ decks/build-csr-sustainability.js
 decks/build-csr-units.js
 decks/extract-csr-content.py
 decks/slide-layout-catalog.html
+
+# OpenAI brand assets: keep locally, do not publish
+images/openai/
