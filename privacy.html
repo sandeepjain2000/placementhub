@@ -329,8 +329,97 @@
     }
     @media (max-width: 560px) {
       .toc ol { grid-template-columns: 1fr; }
-      .brand-logo { height: 4.25rem; }
       .policy-section h2 { scroll-margin-top: 7.5rem; }
+    }
+
+    .nav-toggle {
+      display: none;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 0.75rem;
+      border: 1px solid var(--border-default);
+      border-radius: 0.65rem;
+      background: #fff;
+      color: var(--text-primary);
+      font: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      line-height: 1;
+      cursor: pointer;
+    }
+    .nav-toggle-bars {
+      display: inline-flex;
+      flex-direction: column;
+      gap: 4px;
+      width: 18px;
+    }
+    .nav-toggle-bars span {
+      display: block;
+      height: 2px;
+      border-radius: 2px;
+      background: currentColor;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+    .nav-toggle[aria-expanded="true"] .nav-toggle-bars span:nth-child(1) {
+      transform: translateY(6px) rotate(45deg);
+    }
+    .nav-toggle[aria-expanded="true"] .nav-toggle-bars span:nth-child(2) { opacity: 0; }
+    .nav-toggle[aria-expanded="true"] .nav-toggle-bars span:nth-child(3) {
+      transform: translateY(-6px) rotate(-45deg);
+    }
+    .nav-toggle:focus-visible {
+      outline: 2px solid var(--primary-500);
+      outline-offset: 2px;
+    }
+    @media (max-width: 1199px) {
+      .header-inner {
+        position: relative;
+        flex-wrap: nowrap;
+        align-items: center;
+        padding-top: 0.7rem;
+        padding-bottom: 0.7rem;
+      }
+      .brand-logo {
+        height: 2.85rem;
+        max-width: min(240px, 58vw);
+      }
+      .header-actions {
+        flex-wrap: nowrap;
+        margin-left: auto;
+      }
+      .nav-toggle { display: inline-flex; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        z-index: 45;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        flex-wrap: nowrap;
+        padding: 0.35rem 1.5rem 0.75rem;
+        background: #fff;
+        border-bottom: 1px solid var(--border-default);
+        box-shadow: 0 16px 28px rgba(15, 23, 42, 0.12);
+        max-height: calc(100dvh - 4.25rem);
+        overflow-y: auto;
+      }
+      .nav-links.is-open { display: flex; }
+      .nav-links a {
+        padding: 0.8rem 0.15rem;
+        font-size: 1rem;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+      }
+      .nav-links a:last-child { border-bottom: 0; }
+      body.nav-open { overflow: hidden; }
+    }
+    @media (max-width: 640px) {
+      .brand-logo { height: 2.5rem; }
+      .header-inner { padding-left: 1.15rem; padding-right: 1.15rem; }
+      .nav-links { padding-left: 1.15rem; padding-right: 1.15rem; }
+      .policy-section h2 { scroll-margin-top: 5rem; }
     }
   </style>
 </head>
@@ -342,7 +431,11 @@
         <img class="brand-logo" src="/images/logo.png" alt="PlacementHub" width="480" height="92" />
       </a>
       <div class="header-actions">
-        <nav class="nav-links" aria-label="Primary">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+          <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="nav-toggle-label">Menu</span>
+        </button>
+        <nav class="nav-links" id="primary-nav" aria-label="Primary">
           <a href="/platform/">Platform</a>
           <a href="/about/">About</a>
           <a href="/students/">Students</a>
@@ -654,5 +747,6 @@
       <p class="footer-copy">© 2026 PlacementHub Solutions. All rights reserved.</p>
     </div>
   </footer>
+  <script src="/js/site.js?v=20261224a" defer></script>
 </body>
 </html>
