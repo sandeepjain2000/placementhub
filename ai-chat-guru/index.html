@@ -164,7 +164,7 @@ section[id],#judging,.panel[id],.tile[id]{scroll-margin-top:calc(var(--header-h)
 .step h3{font-size:1.125rem;font-weight:700;letter-spacing:-0.015em;color:var(--ink);margin-bottom:6px}
 .step p{font-size:1rem;line-height:1.55;color:var(--muted)}
 .step a{color:var(--indigo);font-weight:600;text-decoration:underline;text-underline-offset:2px}
-.dates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:640px;margin-top:48px}
+.dates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:780px;margin-top:48px}
 .date-card{display:flex;flex-direction:column;gap:4px;padding:20px 24px;background:#fff;border:1px solid var(--indigo-border);border-radius:16px;box-shadow:var(--shadow-sm)}
 .date-label{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
 .date-card strong{font-size:1.75rem;font-weight:800;letter-spacing:-0.025em;color:var(--ink);line-height:1.15}
@@ -313,6 +313,7 @@ section[id],#judging,.panel[id],.tile[id]{scroll-margin-top:calc(var(--header-h)
   .tile-list{columns:1}
   .judging-grid{grid-template-columns:minmax(0,1fr);gap:24px}
   .tool-inner{grid-template-columns:minmax(0,1fr);gap:8px}
+  .dates{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:640px){
   :root{--header-h:64px;--pad:20px}
@@ -507,12 +508,16 @@ section[id],#judging,.panel[id],.tile[id]{scroll-margin-top:calc(var(--header-h)
       </ol>
       <div class="dates">
         <div class="date-card">
-          <span class="date-label">Submission deadline</span>
+          <span class="date-label">Registration deadline</span>
           <strong>7 January</strong>
         </div>
         <div class="date-card">
-          <span class="date-label">Results announced</span>
+          <span class="date-label">Submission deadline</span>
           <strong>21 January</strong>
+        </div>
+        <div class="date-card">
+          <span class="date-label">Results announced</span>
+          <strong>1 February</strong>
         </div>
       </div>
     </div>
@@ -977,7 +982,7 @@ section[id],#judging,.panel[id],.tile[id]{scroll-margin-top:calc(var(--header-h)
                   <ul>
                     <li>Participation must be individual and independent.</li>
                     <li>Plagiarism, copying or submitting another participant’s work is not permitted.</li>
-                    <li>The submission deadline is 7 January and results will be announced on 21 January. Further instructions will be communicated by PlacementHub.</li>
+                    <li>The registration deadline is 7 January and the submission deadline is 21 January. Results will be announced on 1 February. Further instructions will be communicated by PlacementHub.</li>
                   </ul>
                 </div>
               </div>
@@ -1026,7 +1031,7 @@ section[id],#judging,.panel[id],.tile[id]{scroll-margin-top:calc(var(--header-h)
                 <div class="rule-block">
                   <h4>2. Decision</h4>
                   <ul>
-                    <li>Results will be announced on 21 January.</li>
+                    <li>Results will be announced on 1 February.</li>
                     <li>The organisers’ decision regarding evaluation and winners will be final.</li>
                   </ul>
                 </div>
@@ -1166,8 +1171,8 @@ section[id],#judging,.panel[id],.tile[id]{scroll-margin-top:calc(var(--header-h)
           <p>No. Once the link is shared, no further discussion or additions will be considered.</p>
         </details>
         <details class="faq-item">
-          <summary>When is the deadline, and when are the results?<span class="faq-icon" aria-hidden="true"></span></summary>
-          <p>The submission deadline is 7 January. Results will be announced on 21 January.</p>
+          <summary>When are the deadlines, and when are the results?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <p>The registration deadline is 7 January. The submission deadline is 21 January. Results will be announced on 1 February.</p>
         </details>
         <details class="faq-item">
           <summary>How are entries judged?<span class="faq-icon" aria-hidden="true"></span></summary>
