@@ -151,6 +151,17 @@
 }
 .cx-crumb a:hover { text-decoration-thickness: 2px; }
 
+/* Series logo. Multiply lets its white background blend into tinted sections. */
+.cx-logo-heading.cx-logo-heading { margin: 0.25rem 0 1.5rem; line-height: 0; }
+.cx-logo {
+  display: block;
+  width: 100%;
+  max-width: 30rem;
+  height: auto;
+  mix-blend-mode: multiply;
+}
+.cx-logo--sm { max-width: 22rem; }
+
 /* Hub page */
 .cx-hub { --ph-muted: #475569; }
 .cx-hub section[id] { scroll-margin-top: 8rem; }
