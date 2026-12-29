@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Chat Guru — AI-Powered Problem-Solving Challenge — PlacementHub</title>
-<meta name="description" content="AI Chat Guru is PlacementHub’s free AI problem-solving challenge. Students use ChatGPT to tackle real-world problems, think critically and build solutions. First prize ₹10,000.">
+<title>AI Chat Guru — CampusX Challenge Series — PlacementHub</title>
+<meta name="description" content="AI Chat Guru is the free AI problem-solving challenge in PlacementHub’s CampusX Challenge Series. Students use ChatGPT to tackle real-world problems, think critically and build solutions. First prize ₹10,000.">
 <link rel="canonical" href="https://placementhub.online/ai-chat-guru/">
-<meta property="og:title" content="AI Chat Guru — AI-Powered Problem-Solving Challenge">
+<meta property="og:title" content="AI Chat Guru — CampusX Challenge Series — PlacementHub">
 <meta property="og:description" content="You use ChatGPT. But how well can you really use it? Free AI problem-solving challenge for college students — 180 real-world topics, individual participation.">
 <meta property="og:url" content="https://placementhub.online/ai-chat-guru/">
 <meta property="og:type" content="website">
@@ -293,7 +293,7 @@ section[id],#judging,.panel[id],.tile[id]{scroll-margin-top:calc(var(--header-h)
   .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .footer-id{grid-column:1 / -1}
 }
-@media (max-width:960px){
+@media (max-width:1099px){
   .menu-btn{display:inline-flex}
   .site-nav{position:absolute;top:var(--header-h);left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:2px;padding:12px var(--pad) 16px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 24px 40px -24px rgba(17,24,39,.25)}
   .site-nav.is-open{display:flex}
@@ -358,6 +358,7 @@ section[id],#judging,.panel[id],.tile[id]{scroll-margin-top:calc(var(--header-h)
 .footer-h--second{margin-top:18px}
 @media(max-width:640px){.footer-grid ul{display:flex;flex-wrap:wrap;gap:8px 22px}.footer-grid{gap:24px}}
 </style>
+<link rel="stylesheet" href="/css/campusx.css?v=20261229a" />
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to content</a>
@@ -378,8 +379,16 @@ section[id],#judging,.panel[id],.tile[id]{scroll-margin-top:calc(var(--header-h)
       <a href="/colleges/">Colleges</a>
       <a href="/employers/">Employers</a>
       <a href="/resources/">Resources</a>
-      <a href="/competition/">Bizathon</a>
-      <a href="/ai-chat-guru/" aria-current="page">AI Chat Guru</a>
+      <div class="cx-nav is-current">
+        <a class="cx-nav-link" href="/campusx/">CampusX Challenge Series</a>
+        <button class="cx-nav-toggle" type="button" aria-expanded="false" aria-controls="cx-sub" aria-label="Show CampusX Challenge Series competitions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="cx-sub" id="cx-sub">
+          <div class="cx-sub-inner">
+            <a href="/competition/">Bizathon <small>Business case competition</small></a>
+            <a href="/ai-chat-guru/" aria-current="page">AI Chat Guru <small>AI problem-solving challenge</small></a>
+          </div>
+        </div>
+      </div>
       <a href="/contact/">Contact</a>
     </nav>
   </div>
@@ -390,6 +399,7 @@ section[id],#judging,.panel[id],.tile[id]{scroll-margin-top:calc(var(--header-h)
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap hero-grid">
       <div class="hero-copy">
+        <nav class="cx-crumb" aria-label="Breadcrumb"><a href="/campusx/">CampusX Challenge Series</a><span aria-hidden="true">/</span><span aria-current="page">AI Chat Guru</span></nav>
         <p class="kicker">Free · Individual participation · AI challenge</p>
         <p class="name-lockup">
           <span class="name">AI Chat Guru</span>
@@ -398,7 +408,7 @@ section[id],#judging,.panel[id],.tile[id]{scroll-margin-top:calc(var(--header-h)
         </p>
         <h1 id="hero-title">Think beyond <span class="hl">the prompt<span class="caret" aria-hidden="true"></span></span></h1>
         <p class="hook">You use ChatGPT. But how well can you really use it?</p>
-        <p class="lead">AI Chat Guru is a free AI challenge where students pick a real-world problem, push ChatGPT hard, and ship a sharper solution through better questions — not shortcuts.</p>
+        <p class="lead">AI Chat Guru is a free AI challenge in the CampusX Challenge Series, where students pick a real-world problem, push ChatGPT hard, and ship a sharper solution through better questions — not shortcuts.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#topics">Explore the 180 problems
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
@@ -1243,8 +1253,7 @@ section[id],#judging,.panel[id],.tile[id]{scroll-margin-top:calc(var(--header-h)
         <li><a href="/colleges/">Colleges</a></li>
         <li><a href="/employers/">Employers</a></li>
         <li><a href="/resources/">Resources</a></li>
-        <li><a href="/competition/">Bizathon</a></li>
-        <li><a href="/ai-chat-guru/">AI Chat Guru</a></li>
+        <li><a href="/campusx/">CampusX Challenge Series</a></li>
         <li><a href="/contact/">Contact</a></li>
       </ul>
       <h2 class="footer-h footer-h--second">More</h2>
@@ -1293,7 +1302,7 @@ section[id],#judging,.panel[id],.tile[id]{scroll-margin-top:calc(var(--header-h)
   });
 
   window.addEventListener('resize', function () {
-    if (window.innerWidth > 960) setMenu(false);
+    if (window.innerWidth > 1099) setMenu(false);
   });
 
   var jump = document.querySelector('.jump-inner');
@@ -1365,5 +1374,6 @@ section[id],#judging,.panel[id],.tile[id]{scroll-margin-top:calc(var(--header-h)
   }
 })();
 </script>
+<script src="/js/campusx.js?v=20261229a" defer></script>
 </body>
 </html>

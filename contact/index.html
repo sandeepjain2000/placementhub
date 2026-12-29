@@ -14,6 +14,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/css/site.css?v=20261224c" />
   <link rel="stylesheet" href="/css/pages.css?v=20261121j" />
+<link rel="stylesheet" href="/css/campusx.css?v=20261229a" />
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
@@ -34,8 +35,16 @@
           <a href="/colleges/">Colleges</a>
           <a href="/employers/">Employers</a>
           <a href="/resources/">Resources</a>
-          <a href="/competition/">Bizathon</a>
-          <a href="/ai-chat-guru/">AI Chat Guru</a>
+          <div class="cx-nav">
+            <a class="cx-nav-link" href="/campusx/">CampusX Challenge Series</a>
+            <button class="cx-nav-toggle" type="button" aria-expanded="false" aria-controls="cx-sub" aria-label="Show CampusX Challenge Series competitions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="cx-sub" id="cx-sub">
+              <div class="cx-sub-inner">
+                <a href="/competition/">Bizathon <small>Business case competition</small></a>
+                <a href="/ai-chat-guru/">AI Chat Guru <small>AI problem-solving challenge</small></a>
+              </div>
+            </div>
+          </div>
           <a href="/contact/" aria-current="page">Contact</a>
         </nav>
       </div>
@@ -83,7 +92,7 @@
       <div class="ph-wrap ph-grid-3">
         <article class="ph-card">
           <h3>Colleges</h3>
-          <p>Ask about a campus pilot, TPO workflows, or bringing the competition to your institution.</p>
+          <p>Ask about a campus pilot, TPO workflows, or bringing the CampusX Challenge Series to your institution.</p>
         </article>
         <article class="ph-card">
           <h3>Employers</h3>
@@ -91,7 +100,7 @@
         </article>
         <article class="ph-card">
           <h3>Students &amp; partners</h3>
-          <p>Questions about resources, the competition, or how PlacementHub works on your campus.</p>
+          <p>Questions about resources, the CampusX Challenge Series, or how PlacementHub works on your campus.</p>
         </article>
       </div>
     </section>
@@ -122,8 +131,7 @@
         <a href="/colleges/">Colleges</a>
         <a href="/employers/">Employers</a>
         <a href="/resources/">Resources</a>
-        <a href="/competition/">Bizathon</a>
-          <a href="/ai-chat-guru/">AI Chat Guru</a>
+        <a href="/campusx/">CampusX Challenge Series</a>
           <a href="/contact/">Contact</a>
         <a href="https://placementhubsupport-coder.github.io/PlacementHub-AI-Lab/" target="_blank" rel="noopener noreferrer">AI Roadmap</a>
         <a href="/privacy.html">Privacy Policy</a>
@@ -133,5 +141,6 @@
     </div>
   </footer>
   <script src="/js/site.js?v=20261224a" defer></script>
+<script src="/js/campusx.js?v=20261229a" defer></script>
 </body>
 </html>

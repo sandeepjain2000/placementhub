@@ -1,0 +1,210 @@
+/* CampusX Challenge Series — shared navigation group, breadcrumb and hub page */
+
+.cx-nav {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+}
+.site-header .cx-nav > a.cx-nav-link {
+  color: #4f46e5;
+  font-size: 1rem;
+  white-space: nowrap;
+}
+.site-header .cx-nav > a.cx-nav-link:hover { color: #4338ca; }
+.site-header .cx-nav.is-current > a.cx-nav-link {
+  color: #4338ca;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.cx-nav-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.6rem;
+  height: 1.9rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0.4rem;
+  background: none;
+  color: #4f46e5;
+  cursor: pointer;
+}
+.cx-nav-toggle svg {
+  width: 1rem;
+  height: 1rem;
+  transition: transform 0.15s ease-out;
+}
+.cx-nav-toggle:focus-visible,
+.cx-sub a:focus-visible,
+.cx-crumb a:focus-visible {
+  outline: 2px solid #6366f1;
+  outline-offset: 2px;
+}
+.cx-sub {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: -0.75rem;
+  z-index: 60;
+  min-width: 17rem;
+  padding-top: 0.6rem;
+}
+.cx-sub-inner {
+  display: grid;
+  padding: 0.4rem;
+  background: #fff;
+  border: 1px solid #c7d2fe;
+  border-radius: 0.85rem;
+  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.14);
+}
+.site-header .cx-sub a {
+  display: grid;
+  gap: 0.1rem;
+  padding: 0.65rem 0.85rem;
+  border: 0;
+  border-radius: 0.6rem;
+  background: none;
+  color: #111827;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-decoration: none;
+  white-space: normal;
+}
+.site-header .cx-sub a:hover,
+.site-header .cx-sub a[aria-current="page"] {
+  background: #eef2ff;
+  color: #4338ca;
+  text-decoration: none;
+}
+.cx-sub small {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #475569;
+}
+
+/* Desktop: dropdown. Breakpoints follow each header's own menu. */
+@media (min-width: 1200px) {
+  .nav-links .cx-nav.is-open .cx-sub,
+  .nav-links .cx-nav:not(.is-dismissed):hover .cx-sub { display: block; }
+  .nav-links .cx-nav.is-open .cx-nav-toggle svg,
+  .nav-links .cx-nav:not(.is-dismissed):hover .cx-nav-toggle svg { transform: rotate(180deg); }
+}
+@media (min-width: 1100px) {
+  .site-nav .cx-nav.is-open .cx-sub,
+  .site-nav .cx-nav:not(.is-dismissed):hover .cx-sub { display: block; }
+  .site-nav .cx-nav.is-open .cx-nav-toggle svg,
+  .site-nav .cx-nav:not(.is-dismissed):hover .cx-nav-toggle svg { transform: rotate(180deg); }
+  .site-nav .cx-nav > a.cx-nav-link { font-size: 14px; padding-right: 2px; }
+  .site-nav .cx-nav.is-current > a.cx-nav-link { text-decoration: none; }
+  .site-nav .cx-nav.is-current { background: #eef2ff; border-radius: 8px; }
+  .site-nav .cx-nav.is-current > a.cx-nav-link { color: #312e81; }
+  .site-nav .cx-sub { left: 0; padding-top: 0.5rem; }
+}
+
+/* Mobile: children listed under the series name. */
+@media (max-width: 1199px) {
+  .nav-links .cx-nav {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  }
+  .nav-links .cx-nav > a.cx-nav-link { border-bottom: 0; padding-bottom: 0.35rem; }
+  .nav-links .cx-nav-toggle { display: none; }
+  .nav-links .cx-sub { display: block; position: static; min-width: 0; padding: 0 0 0.5rem 0.75rem; }
+  .nav-links .cx-sub-inner { padding: 0; border: 0; box-shadow: none; }
+  .nav-links .cx-sub a { padding: 0.6rem 0.75rem; }
+  .nav-links .cx-sub small { display: none; }
+}
+@media (max-width: 1099px) {
+  .site-nav.site-nav { max-height: calc(100dvh - var(--header-h)); overflow-y: auto; }
+  .site-nav .cx-nav { flex-direction: column; align-items: stretch; gap: 0; }
+  .site-nav .cx-nav > a.cx-nav-link { padding-bottom: 6px; }
+  .site-nav .cx-nav.is-current > a.cx-nav-link { text-decoration: none; }
+  .site-nav .cx-nav-toggle { display: none; }
+  .site-nav .cx-sub { display: block; position: static; min-width: 0; padding: 0 0 6px 16px; }
+  .site-nav .cx-sub-inner { padding: 0; border: 0; box-shadow: none; }
+  .site-nav .cx-sub a { padding: 10px 14px; }
+  .site-nav .cx-sub small { display: none; }
+}
+
+/* Breadcrumb on each competition page */
+.cx-crumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.6rem;
+  margin: 0 0 1.1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #475569;
+}
+.cx-crumb a {
+  color: #4338ca;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.cx-crumb a:hover { text-decoration-thickness: 2px; }
+
+/* Hub page */
+.cx-hub { --ph-muted: #475569; }
+.cx-hub section[id] { scroll-margin-top: 8rem; }
+.cx-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.85rem 1.75rem;
+}
+.cx-card .ph-kicker { margin-bottom: 1.1rem; }
+.cx-card h3 {
+  margin: 0 0 0.2rem;
+  font-size: 1.6rem;
+  letter-spacing: -0.02em;
+}
+.cx-card .cx-kind {
+  margin: 0 0 0.9rem;
+  color: #4338ca;
+  font-weight: 700;
+}
+.cx-card--ai .ph-kicker { background: #ecfdf8; border-color: #99f6e4; color: #0f766e; }
+.cx-card--ai .cx-kind { color: #0f766e; }
+.cx-facts {
+  width: 100%;
+  margin: 1.25rem 0 1.6rem;
+}
+.cx-facts div {
+  display: grid;
+  grid-template-columns: 10rem minmax(0, 1fr);
+  gap: 0.75rem;
+  padding: 0.65rem 0;
+  border-top: 1px solid var(--ph-line);
+  font-size: 0.95rem;
+}
+.cx-facts dt { color: var(--ph-muted); }
+.cx-facts dd { margin: 0; color: var(--ph-ink); font-weight: 600; }
+.cx-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: auto;
+}
+.cx-card .btn-secondary { border-color: #c7d2fe; }
+.cx-hub .btn { text-align: center; }
+.cx-hub .ph-note { max-width: none; margin-top: 1.25rem; }
+
+@media (max-width: 1199px) {
+  .cx-hub section[id] { scroll-margin-top: 5rem; }
+}
+@media (max-width: 860px) {
+  .cx-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .cx-card { padding: 1.4rem 1.2rem; }
+  .cx-facts div { grid-template-columns: 1fr; gap: 0.1rem; }
+  .cx-actions, .cx-actions .btn, .cx-hub .ph-cta-actions, .cx-hub .ph-cta-actions .btn { width: 100%; }
+}
