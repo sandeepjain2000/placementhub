@@ -312,3 +312,24 @@ section.cx-pw {
   .cx-pw-card { padding: 1.4rem 1.15rem; }
   .cx-pw-how { padding: 1.25rem 1.1rem; }
 }
+
+/* Upcoming and past editions */
+.cx-card .cx-status { background: #ecfdf5; border-color: #a7f3d0; color: #047857; }
+.cx-card--past {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1.25rem 2.5rem;
+}
+.cx-card--past .ph-kicker { background: #f1f5f9; border-color: #cbd5e1; color: #334155; }
+.cx-card--past p { max-width: 44rem; }
+.cx-card--past .cx-actions { flex-direction: column; margin-top: 0; }
+.cx-up-actions { margin-bottom: 0; }
+.cx-up-actions .btn-secondary { border-color: #c7d2fe; }
+@media (max-width: 860px) {
+  .cx-card--past { grid-template-columns: minmax(0, 1fr); }
+  .cx-card--past .cx-actions { flex-direction: row; }
+}
+@media (max-width: 640px) {
+  .cx-up-actions .btn { width: 100%; text-align: center; }
+}
