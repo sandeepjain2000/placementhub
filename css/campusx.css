@@ -369,3 +369,35 @@ section.cx-pw {
   .cx-pw-match div:nth-child(even) { border-left: 0; }
   .cx-pw-match div + div { border-top: 1px solid rgba(255, 255, 255, 0.16); }
 }
+
+/* Predict & Win submission */
+.cx-pw-cta {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem 1.5rem;
+}
+.cx-pw-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2rem;
+  border-radius: 0.7rem;
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
+  transition: filter 0.15s ease-out;
+}
+.cx-pw-btn:hover { filter: brightness(1.08); }
+.cx-pw-btn:focus-visible { outline: 2px solid #6366f1; outline-offset: 3px; }
+.cx-pw .cx-pw-cta p { color: #1e293b; }
+.cx-pw-how a { color: #4338ca; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.cx-pw .cx-pw-foot p:first-child { color: #475569; font-weight: 400; }
+@media (max-width: 640px) {
+  .cx-pw-btn { width: 100%; }
+}
