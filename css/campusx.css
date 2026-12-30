@@ -156,11 +156,11 @@
 .cx-logo {
   display: block;
   width: 100%;
-  max-width: 30rem;
+  max-width: 26rem;
   height: auto;
   mix-blend-mode: multiply;
 }
-.cx-logo--sm { max-width: 22rem; }
+.cx-logo--sm { max-width: 18rem; }
 
 /* Hub page */
 .cx-hub { --ph-muted: #475569; }
