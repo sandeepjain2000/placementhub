@@ -850,6 +850,63 @@
       .contact-layout { grid-template-columns: 1fr; gap: 1.75rem; }
     }
 
+    /* Featured partner link (not a download) */
+    .partner-section { padding-bottom: 0; }
+    .partner-feature {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 2rem;
+      align-items: center;
+      padding: 1.75rem 2rem;
+      border: 1px solid #C7D2FE;
+      border-left: 5px solid #4F46E5;
+      border-radius: 1rem;
+      background: linear-gradient(120deg, #EEF2FF 0%, #FFFFFF 70%);
+      box-shadow: 0 8px 24px rgba(79, 70, 229, 0.08);
+    }
+    .partner-badge {
+      display: inline-block;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      background: #4F46E5;
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .partner-feature h2 {
+      margin: 0.7rem 0 0.2rem;
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #0f172a;
+    }
+    .partner-by { margin: 0 0 0.9rem; font-weight: 600; color: #4338CA; }
+    .partner-points { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+    .partner-points li { display: flex; gap: 0.6rem; color: #475569; line-height: 1.55; }
+    .partner-check {
+      flex: 0 0 auto;
+      width: 1.4rem;
+      height: 1.4rem;
+      margin-top: 0.1rem;
+      border-radius: 50%;
+      background: #E0E7FF;
+      color: #4338CA;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .partner-check svg { width: 0.85rem; height: 0.85rem; }
+    .partner-cta { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; text-align: center; }
+    .partner-cta .btn svg { width: 1rem; height: 1rem; margin-left: 0.4rem; }
+    .partner-domain { font-weight: 700; color: #0f172a; font-size: 0.95rem; }
+    .partner-note { font-size: 0.78rem; color: #64748b; }
+    @media (max-width: 720px) {
+      .partner-feature { grid-template-columns: 1fr; padding: 1.4rem 1.25rem; }
+      .partner-cta { align-items: flex-start; text-align: left; }
+    }
+
     @media (max-width: 560px) {
       .resource-list { grid-template-columns: 1fr; }
     }
