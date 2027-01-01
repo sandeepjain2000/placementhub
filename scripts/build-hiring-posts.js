@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Builds data/hiring-posts.json from campus_contacts_corporates.csv.
-// Usage: node scripts/build-hiring-posts.js [path/to/file.csv] [--max-age-days=180]
+// Usage: node scripts/build-hiring-posts.js path/to/file.csv [--max-age-days=180]
+// The output file is fully replaced on each run; earlier data is not kept.
 // Drops: Record Type, Extracted on, Last seen on, Notes (internal columns).
 // Drops posts older than --max-age-days (default 180) and exact repeats (same post, company, name, date).
 'use strict';
@@ -94,8 +95,11 @@ let droppedBad = 0;
 const posts = [];
 
 for (const r of lines) {
-  const date = (r[idx.date] || '').trim();
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) { droppedBad++; continue; }
+  // Accepts YYYY-MM-DD or DD-MM-YYYY (also with / or .), output is always YYYY-MM-DD.
+  let date = (r[idx.date] || '').trim();
+  const dmy = date.match(/^(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})$/);
+  if (dmy) date = dmy[3] + '-' + dmy[2].padStart(2, '0') + '-' + dmy[1].padStart(2, '0');
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || isNaN(Date.parse(date))) { droppedBad++; continue; }
   if (date < cutoff) { droppedOld++; continue; }
   const postUrl = httpsOnly(r[idx.postUrl]);
   const key = [postUrl || (r[idx.text] || '').slice(0, 80), r[idx.company], r[idx.name], date].join('|');

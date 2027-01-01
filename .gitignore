@@ -35,3 +35,4 @@ images/openai/
 
 # Raw hiring-posts export (has internal notes/phone numbers); publish data/hiring-posts.json via scripts/build-hiring-posts.js
 campus_contacts_corporates.csv
+corporates_website_*.csv

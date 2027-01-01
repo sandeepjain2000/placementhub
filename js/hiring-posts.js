@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var DATA_URL = '/data/hiring-posts.json?v=20270101a';
+  var DATA_URL = '/data/hiring-posts.json?v=20270101b';
   var SNIPPET = 180;
 
   var $ = function (id) { return document.getElementById(id); };
