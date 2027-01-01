@@ -122,6 +122,7 @@
         <p class="ph-lead">Filter by category, then download the materials you need.</p>
         <div class="resource-tabs" role="tablist" aria-label="Resource categories">
           <button type="button" class="resource-tab is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button type="button" class="resource-tab" role="tab" aria-selected="false" data-filter="jobs">Jobs</button>
           <button type="button" class="resource-tab" role="tab" aria-selected="false" data-filter="placementhub">PlacementHub</button>
           <button type="button" class="resource-tab" role="tab" aria-selected="false" data-filter="cybersecurity">Cybersecurity</button>
           <button type="button" class="resource-tab" role="tab" aria-selected="false" data-filter="devops">DevOps</button>
@@ -131,6 +132,35 @@
         </div>
 
         <div class="resource-list">
+          <article class="resource-item" data-resource-id="corporate-hiring-posts" data-category="jobs">
+            <div class="resource-icon resource-icon--roadmap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="7" width="18" height="13" rx="2"/>
+                <path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="resource-info">
+              <span class="resource-type">Online table · Updated regularly</span>
+              <h3>Corporate Campus Hiring Posts</h3>
+              <p class="resource-desc">
+                Recent LinkedIn posts from companies hiring on campus or looking to connect with placement officers.
+                Search, filter by posted date and country, and open the original post.
+              </p>
+              <div class="resource-meta">
+                <span>Search · Filter · Sort</span>
+                <span class="downloads">Last 6 months</span>
+              </div>
+            </div>
+            <div class="resource-actions">
+              <a class="btn btn-primary" href="/hiring-posts/">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M3 5h18M3 12h18M3 19h18M9 5v14" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                View posts
+              </a>
+            </div>
+          </article>
+
           <article class="resource-item" data-resource-id="placementhub-os-campus" data-category="placementhub">
             <div class="resource-icon resource-icon--ph" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">

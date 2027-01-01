@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <title>Corporate Campus Hiring Posts — PlacementHub</title>
+  <meta name="description" content="Recent public LinkedIn posts from companies hiring on campus or looking to connect with placement officers. Search, filter by date and country, and open the original post." />
+  <link rel="canonical" href="https://placementhub.online/hiring-posts/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PlacementHub" />
+  <meta property="og:url" content="https://placementhub.online/hiring-posts/" />
+  <meta property="og:title" content="Corporate Campus Hiring Posts — PlacementHub" />
+  <meta property="og:description" content="Recent public LinkedIn posts from companies hiring on campus or looking to connect with placement officers." />
+  <meta name="twitter:card" content="summary" />
+  <script src="/js/refresh.js?v=20261219k"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/site.css?v=20270101c" />
+  <link rel="stylesheet" href="/css/pages.css?v=20261121j" />
+  <link rel="stylesheet" href="/css/campusx.css?v=20261230f" />
+  <link rel="stylesheet" href="/css/hiring-posts.css?v=20270101a" />
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="PlacementHub home">
+        <img class="brand-logo" src="/images/logo.png" alt="PlacementHub" width="480" height="92" />
+      </a>
+      <div class="header-actions">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+          <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="nav-toggle-label">Menu</span>
+        </button>
+        <nav class="nav-links" id="primary-nav" aria-label="Primary">
+          <a href="/platform/">Platform</a>
+          <a href="/about/">About</a>
+          <a href="/students/">Students</a>
+          <a href="/colleges/">Colleges</a>
+          <a href="/employers/">Employers</a>
+          <a href="/resources/" aria-current="page">Resources</a>
+          <div class="cx-nav">
+            <a class="cx-nav-link" href="/campusx/">CampusX Challenge Series</a>
+            <button class="cx-nav-toggle" type="button" aria-expanded="false" aria-controls="cx-sub" aria-label="Show CampusX Challenge Series competitions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="cx-sub" id="cx-sub">
+              <div class="cx-sub-inner">
+                <a href="/competition/">Bizathon <small>Upcoming January edition</small></a>
+                <a href="/ai-chat-guru/">AI Chat Guru <small>Upcoming AI challenge</small></a>
+              </div>
+            </div>
+          </div>
+          <a href="/contact/">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main id="content" class="ph-page">
+    <section class="hp-head">
+      <div class="ph-wrap">
+        <p class="hp-crumb"><a href="/resources/">Resources</a> <span aria-hidden="true">/</span> Corporate hiring posts</p>
+        <h1>Corporate campus hiring posts</h1>
+        <p class="hp-lead">Recent public LinkedIn posts from companies that are hiring on campus or want to connect with placement officers. Search, filter by posted date or country, and open the original post to respond.</p>
+      </div>
+    </section>
+
+    <section class="hp-section" aria-label="Hiring posts">
+      <div class="ph-wrap">
+        <form class="hp-filters" id="hp-filters" role="search" onsubmit="return false">
+          <div class="hp-field hp-field--search">
+            <label for="hp-search">Search</label>
+            <input id="hp-search" type="search" placeholder="Company, person, role, city…" autocomplete="off" />
+          </div>
+          <div class="hp-field">
+            <label for="hp-range">Posted</label>
+            <select id="hp-range">
+              <option value="all">Any time</option>
+              <option value="7">Last week</option>
+              <option value="30">Last month</option>
+              <option value="90">Last 3 months</option>
+              <option value="custom">Custom range</option>
+            </select>
+          </div>
+          <div class="hp-field">
+            <label for="hp-from">From</label>
+            <input id="hp-from" type="date" />
+          </div>
+          <div class="hp-field">
+            <label for="hp-to">To</label>
+            <input id="hp-to" type="date" />
+          </div>
+          <div class="hp-field">
+            <label for="hp-country">Country</label>
+            <select id="hp-country"><option value="">All countries</option></select>
+          </div>
+          <div class="hp-field hp-field--reset">
+            <button type="button" class="btn btn-secondary" id="hp-reset">Reset</button>
+          </div>
+        </form>
+
+        <div class="hp-toolbar">
+          <p class="hp-count" id="hp-count" aria-live="polite">Loading posts…</p>
+          <div class="hp-field hp-field--inline">
+            <label for="hp-sort">Sort by</label>
+            <select id="hp-sort">
+              <option value="date:desc">Newest first</option>
+              <option value="date:asc">Oldest first</option>
+              <option value="company:asc">Company A–Z</option>
+              <option value="company:desc">Company Z–A</option>
+              <option value="name:asc">Posted by A–Z</option>
+              <option value="country:asc">Country A–Z</option>
+            </select>
+          </div>
+          <div class="hp-field hp-field--inline">
+            <label for="hp-size">Rows</label>
+            <select id="hp-size">
+              <option value="10">10</option>
+              <option value="25" selected>25</option>
+              <option value="50">50</option>
+              <option value="100">100</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="hp-table-wrap">
+          <table class="hp-table">
+            <thead>
+              <tr>
+                <th scope="col" class="hp-col-date"><button type="button" data-sort="date">Posted <span class="hp-sort-ind" aria-hidden="true"></span></button></th>
+                <th scope="col" class="hp-col-company"><button type="button" data-sort="company">Company <span class="hp-sort-ind" aria-hidden="true"></span></button></th>
+                <th scope="col" class="hp-col-name"><button type="button" data-sort="name">Posted by <span class="hp-sort-ind" aria-hidden="true"></span></button></th>
+                <th scope="col" class="hp-col-text">Post</th>
+                <th scope="col" class="hp-col-country"><button type="button" data-sort="country">Country <span class="hp-sort-ind" aria-hidden="true"></span></button></th>
+              </tr>
+            </thead>
+            <tbody id="hp-body"></tbody>
+          </table>
+          <p class="hp-empty" id="hp-empty" hidden>No posts match these filters. Try widening the date range or clearing the search.</p>
+        </div>
+
+        <nav class="hp-pager" id="hp-pager" aria-label="Pagination"></nav>
+
+        <p class="hp-disclaimer">These are public LinkedIn posts collected by PlacementHub and shown for reference. PlacementHub is not the employer and does not verify each opening. Open the original post for current details. Posts older than six months are removed.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-identity">
+        <p class="footer-org">PlacementHub Solutions</p>
+        <p class="footer-operated">PlacementHub is a platform operated by PlacementHub Solutions, Pune, Maharashtra, India.</p>
+        <address class="footer-address">
+          Que Spaces, Awfis<br />
+          Magarpatta, Pune – 411028<br />
+          Maharashtra, India
+        </address>
+        <p class="footer-contact-links">
+          <a href="tel:+917249072620">+91 724 907 2620</a>
+          ·
+          <a href="mailto:support@PlacementHub.online">support@PlacementHub.online</a>
+          ·
+          <a href="https://www.linkedin.com/company/placementhubonline/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/platform/">Platform</a>
+        <a href="/about/">About</a>
+        <a href="/students/">Students</a>
+        <a href="/colleges/">Colleges</a>
+        <a href="/employers/">Employers</a>
+        <a href="/resources/">Resources</a>
+        <a href="/campusx/">CampusX Challenge Series</a>
+          <a href="/contact/">Contact</a>
+        <a href="https://placementhubsupport-coder.github.io/PlacementHub-AI-Lab/" target="_blank" rel="noopener noreferrer">AI Roadmap</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms &amp; Conditions</a>
+      </nav>
+      <p class="footer-copy">&copy; 2026 PlacementHub Solutions. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="/js/site.js?v=20261224a" defer></script>
+  <script src="/js/campusx.js?v=20261229a" defer></script>
+  <script src="/js/hiring-posts.js?v=20270101a" defer></script>
+</body>
+</html>

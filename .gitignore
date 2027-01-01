@@ -32,3 +32,6 @@ decks/slide-layout-catalog.html
 
 # OpenAI brand assets: keep locally, do not publish
 images/openai/
+
+# Raw hiring-posts export (has internal notes/phone numbers); publish data/hiring-posts.json via scripts/build-hiring-posts.js
+campus_contacts_corporates.csv
